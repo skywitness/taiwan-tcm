@@ -301,7 +301,7 @@
  "numbers": [
   {
    "key": "practitioners",
-   "label_zh": "執業中醫師",
+   "label_zh": "執業中醫師（2024年底）",
    "value": 8037,
    "unit": "人",
    "as_of": "2024-12-31",
@@ -323,7 +323,7 @@
   },
   {
    "key": "clinics",
-   "label_zh": "中醫診所",
+   "label_zh": "中醫診所（2024年底）",
    "value": 4249,
    "unit": "家",
    "as_of": "2024-12-31",
@@ -390,8 +390,8 @@
   {
    "key": "other",
    "label_zh": "2026年健保中醫門診總額",
-   "value": 36429.2,
-   "unit": "百萬元",
+   "value": 364.29,
+   "unit": "億元",
    "as_of": "2026",
    "src": [
     "s12",
