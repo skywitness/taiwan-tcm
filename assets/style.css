@@ -64,6 +64,16 @@ th{font-weight:600}th a{white-space:nowrap;font:600 19px/1.4 var(--head);text-de
 .pair td,.pair th{width:42%}.pair tr>*:first-child{width:16%;color:var(--soft);font-weight:400}
 .bars li{display:grid;grid-template-columns:4em minmax(0,1fr) 2.6em;gap:12px;align-items:center;padding:4px 0}.bars div{height:12px}.bars i{display:block;height:100%;background:var(--y2);border-radius:0 6px 6px 0;min-width:2px}.bars b{text-align:end;font-weight:600;font-variant-numeric:tabular-nums}
 @media(min-width:900px){.bars{columns:2;column-gap:56px}.bars li{break-inside:avoid}}
+.bars.wide{columns:1;margin:6px 0 14px}.bars.wide li{grid-template-columns:4.2em minmax(0,1fr) 3.4em}
+@media(min-width:760px){.cols.four{grid-template-columns:repeat(4,minmax(0,1fr));column-gap:36px}}
+h4{font-size:17px;font-weight:600;margin:0}
+.path>li{display:grid;gap:14px 36px;padding:26px 0;border-top:1px solid var(--line)}.path>li:first-child{border-top:0;padding-top:0}.path h3{font:600 21px/1.5 var(--head)}.path h3 b{display:inline-grid;place-items:center;width:34px;height:34px;margin-right:12px;border-radius:50%;background:var(--fill);color:#fff;font:600 17px/1 var(--head)}
+.path>li>div{display:grid;gap:18px 40px}.path p{margin:2px 0 0}
+@media(min-width:760px){.path>li{grid-template-columns:200px minmax(0,1fr)}.path>li>div{grid-template-columns:1fr 1fr}}
+.techs{display:grid;gap:34px 56px}@media(min-width:760px){.techs{grid-template-columns:1fr 1fr}}
+.techs h3{font:600 20px/1.45 var(--head)}.techs p{margin-bottom:8px}dl{margin:0 0 4px}dl div{display:grid;grid-template-columns:3em minmax(0,1fr);padding:5px 0;font-size:16px;line-height:1.65}dt{color:var(--soft)}dd{margin:0}
+.regions li{display:grid;grid-template-columns:3em minmax(0,1fr) 3em;gap:12px}.regions li>:last-child{text-align:end}
+@media(min-width:701px){.train{font-size:15px}.train th,.train td{width:22.5%}.train tr>:first-child{width:10%}}
 .pn{display:flex;justify-content:space-between;gap:12px}
 .src li{padding:8px 0;font-size:15px;line-height:1.55;display:grid;grid-template-columns:2.2em minmax(0,1fr)}
 .none{padding:20px 0}

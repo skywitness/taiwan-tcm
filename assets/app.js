@@ -41,17 +41,25 @@ const art = `<svg class="art" viewBox="0 0 640 460" preserveAspectRatio="xMaxYMi
 ${[[600, 50, 168, .95, 3], [560, 62, 205, 1.05, 1], [520, 68, 150, 1, 2], [470, 84, 20, .8, 3], [452, 120, 128, 1.1, 1], [430, 168, 232, 1, 2], [396, 226, 176, 1.25, 1], [396, 226, 222, 1, 3], [396, 226, 132, 1.05, 2], [372, 122, 338, .85, 1], [330, 146, 196, 1.1, 3], [286, 172, 318, .8, 2], [196, 206, 262, 1.05, 1], [196, 206, 214, .95, 2], [240, 194, 160, .85, 1], [90, 300, 300, .62, 1], [250, 440, 20, .55, 3], [560, 400, 335, .7, 1]].map(v => leaf(...v)).join('')}
 </svg>`;
 
+const lack = (T, c) => `<section class="band${c ? ' cel' : ''}"><h2>還缺什麼</h2><ul class="items">${T.missing.map(x => `<li>${esc(x)}</li>`).join('')}</ul></section>`;
+const bars = (R, u) => `<ul class="bars wide">${R.map(([t, n]) => `<li><span>${esc(t)}</span><div><i style="width:${n / Math.max(...R.map(r => r[1])) * 100}%"></i></div><b>${n}${u}</b></li>`).join('')}</ul>`;
+
 const V = {
 home() {
   const g = Object.keys(STATUS).map(k => `<li><div><h3>${STATUS[k][0]}</h3><small>${STATUS[k][1]}</small></div><div class="chips">${C.filter(c => c.status === k).map(link).join('')}</div></li>`).join('');
-  return `<section class="hero"><div><h1>各國中醫、中醫師與診所</h1><p>19個國家和地區怎麼管中醫、誰可以看診、保險給不給付、診所去哪裡查，每一項都附來源。</p><p class="go"><a href="#compare">比較兩個國家</a><a href="#practitioners">查執照</a></p></div>${art}</section>
+  return `<section class="hero"><div><h1>各國中醫、中醫師與診所</h1><p>19個國家和地區怎麼管中醫、怎麼培養中醫師，還有常見的中醫技術、藥材和器材從哪裡來。每一項都附來源。</p><p class="go"><a href="#compare">比較兩個國家</a><a href="#practitioners">查執照</a></p></div>${art}</section>
 <section class="band places" aria-label="國家和地區目錄">${REGION.map(([t, ids]) => `<div><h2>${t}</h2><ul>${ids.split(' ').map(by).map(c => `<li><a href="#c-${c.id}"><b>${esc(c.name_zh)}</b><small>${STATUS[c.status][0]}</small></a></li>`).join('')}</ul></div>`).join('')}</section>
-<section class="band cel"><h2>同樣叫中醫，管法差很多</h2><ul class="groups">${g}</ul></section>
-<section class="band"><h2>看診前先查三件事</h2><div class="cols">
+<section class="band cel"><h2>從主題看</h2><div class="cols four">
+<div><h3><a href="#training">中醫師怎麼培養</a></h3><p>台灣要讀七年，或大學畢業後再讀五年。其他地方的學制、實習和考試差很多。</p></div>
+<div><h3><a href="#techniques">有哪些中醫技術</a></h3><p>把脈、煎藥、針灸、拔罐到推拿，分別是什麼、有什麼風險、誰可以做。</p></div>
+<div><h3><a href="#herbs">藥材從哪裡來</a></h3><p>台灣2024年進口的中藥材，87.7%來自中國大陸（含香港）。</p></div>
+<div><h3><a href="#devices">器材從哪裡來</a></h3><p>針灸針、電針機和拔罐器的產地、國際標準和各地規定。</p></div></div></section>
+<section class="band"><h2>同樣叫中醫，管法差很多</h2><ul class="groups">${g}</ul></section>
+<section class="band cel"><h2>看診前先查三件事</h2><div class="cols">
 <div><h3>這個人有沒有執照</h3><p>多數地方有公開名冊可以查。名冊上的職稱也要看，例如香港的「註冊中醫」和「表列中醫」不一樣。</p><p><a href="#practitioners">各國查執照的地方</a></p></div>
 <div><h3>這家診所有沒有登記</h3><p>有些地方管診所，有些只管人。能查到的官方名單整理在診所頁。</p><p><a href="#clinics">各國診所資料</a></p></div>
 <div><h3>保險給不給付</h3><p>有的全民健保給付，有的只給付特定病症的針灸，有的要自費。</p><p><a href="#compare">各國保險比較</a></p></div></div></section>
-<section class="band cel"><h2>名字相近，不一定是同一套</h2><div class="cols">
+<section class="band"><h2>名字相近，不一定是同一套</h2><div class="cols">
 <div><h3>韓醫學</h3><p>韓國自己發展的體系，有《東醫寶鑑》和四象體質醫學。和中醫共享古代漢文醫學的源頭，韓醫師另外考照。</p><p><a href="#c-kr">看韓國</a></p></div>
 <div><h3>漢方</h3><p>源自古代中國，在日本發展了一千多年。由一般醫師開立，診斷重視腹診。</p><p><a href="#c-jp">看日本</a></p></div>
 <div><h3>越南傳統醫學</h3><p>深受中國古代醫學影響，又發展出以本地藥材為主的「南藥」。</p><p><a href="#c-vn">看越南</a></p></div></div></section>`;
@@ -69,7 +77,7 @@ practitioners() {
     return p.length ? p.map((n, i) => `<tr><th>${link(c)}</th><td data-l="人數"><span><b>${fmt(n.value)}</b> ${esc(n.unit)}<br>${esc(n.label_zh)}</span></td><td data-l="怎麼算的">${esc(n.note)}</td><td data-l="日期來源"><span>${date(n.as_of)} ${cite(n.src, c.sources)}</span></td></tr>`).join('') : `<tr><th>${link(c)}</th><td data-l="人數">沒有找到全國總人數</td><td data-l="怎麼算的"></td><td data-l="日期來源"></td></tr>`;
   }).join('')}</tbody></table></section>
 <section class="band cel"><h2>怎麼查執照</h2><ul class="groups">${C.map(c => `<li><div><h3>${link(c)}</h3></div><div>${c.check_licence ? `<p>${ext(c.check_licence.url, c.check_licence.name_zh)}</p><p>${esc(c.check_licence.how)}<span class="meta">${cite(c.check_licence.src, c.sources)}</span></p>` : '<p>沒有找到民眾可以用的公開查詢頁。</p>'}</div></li>`).join('')}</ul></section>
-<section class="band"><h2>成為從業者的主要途徑</h2><ul class="groups">${C.map(c => `<li><div><h3>${link(c)}</h3><small>${esc(c.local_term)}</small></div><div>${items(c.sections.qualification.slice(0, 2), c.sources)}</div></li>`).join('')}</ul></section>`;
+<section class="band"><h2>成為從業者的主要途徑</h2><p><a href="#training">各國的學制、實習和考試比較</a></p><ul class="groups">${C.map(c => `<li><div><h3>${link(c)}</h3><small>${esc(c.local_term)}</small></div><div>${items(c.sections.qualification.slice(0, 2), c.sources)}</div></li>`).join('')}</ul></section>`;
 },
 clinics() {
   const tw = by('tw'), hk = by('hk'), B = [...tw.by_county].sort((a, b) => b.clinics - a.clinics), m = B[0].clinics;
@@ -78,6 +86,43 @@ clinics() {
 <section class="band"><h2>各國有沒有官方診所名單</h2><p>能整份下載的很少，多數地方只能逐筆查。</p><ul class="groups">${Object.keys(AVAIL).map(k => C.filter(c => c.clinic_data.availability === k).map((c, i) => `<li><div>${i ? '' : `<h3>${AVAIL[k]}</h3>`}</div><div><p><b>${link(c)}</b>　${esc(c.clinic_data.text)}<span class="meta">${cite(c.clinic_data.src, c.sources)}</span></p>${safe(c.clinic_data.url) ? `<p>${ext(c.clinic_data.url, '打開官方頁面')}</p>` : ''}</div></li>`).join('')).join('')}</ul></section>
 <section class="band cel"><h2>香港18區公營中醫診所</h2><p>名稱和地址取自醫院管理局開放資料。收費和預約方式請看${ext('https://cmk.ha.org.hk/zh-cht/services/GovtSubsidisedCMServices', '醫院管理局的說明')}。</p><table class="stack"><thead><tr><th>地區</th><th>地址</th></tr></thead><tbody>${hk.public_clinics.map(x => `<tr><th>${esc(x.district)}</th><td data-l="地址">${esc(x.address)}</td></tr>`).join('')}</tbody></table><p><small>資料來源：香港醫院管理局，經資料一線通（DATA.GOV.HK）提供。智慧財產權屬香港特別行政區政府及相關機構。<span class="meta">${cite(['s12'], hk.sources)}</span></small></p></section>
 <section class="band"><h2>開診所的規定</h2><ul class="groups">${C.filter(c => c.sections.clinics.length).map(c => `<li><div><h3>${link(c)}</h3></div><div>${items(c.sections.clinics.slice(0, 1), c.sources)}</div></li>`).join('')}</ul></section>`;
+},
+training() {
+  const T = D.topics.training, S = T.sources, f = (v, c) => v ? esc(v) : '沒有查到';
+  return `<section class="band"><h1>中醫師怎麼培養</h1><p>先看台灣從入學到執業的完整過程，再比較19個國家和地區。</p></section>
+<section class="band cel"><h2>台灣的培養過程</h2><ol class="path">${T.steps.map((g, i) => `<li><h3><b>${i + 1}</b>${esc(g.title)}</h3><div>${g.items.map(x => `<div><h4>${esc(x.title)}</h4><p>${esc(x.text)}${meta(x, S)}</p></div>`).join('')}</div></li>`).join('')}</ol></section>
+<section class="band"><h2>各國比較</h2><p>各地的年數和時數算法不同，不能直接比高低。有些地方只管針灸，有些地方把中藥和針灸一起管。</p><table class="stack train"><thead><tr><th>國家和地區</th><th>讀多久</th><th>臨床實習</th><th>考試</th><th>取得資格後</th></tr></thead><tbody>${T.countries.map(c => `<tr><th>${link(by(c.id))}</th><td data-l="讀多久"><span>${f(c.length)}<span class="meta">${cite(c.src, S)}</span></span></td><td data-l="臨床實習">${f(c.clinical)}</td><td data-l="考試">${f(c.exam)}</td><td data-l="之後">${f(c.after)}</td></tr>`).join('')}</tbody></table></section>
+<section class="band cel"><h2>其他途徑和補充</h2>${items(T.extra, S)}</section>${lack(T)}${sources(S)}`;
+},
+techniques() {
+  const T = D.topics.techniques, S = T.sources, row = (t, v) => v ? `<div><dt>${t}</dt><dd>${esc(v)}</dd></div>` : '';
+  return `<section class="band"><h1>有哪些中醫技術</h1><p>這一頁說明每種技術是什麼、有什麼風險、規定怎麼寫，不教怎麼做，也不建議用來治什麼病。</p></section>
+<div class="band toc" style="padding-block:6px">${T.groups.map((g, i) => `<button type="button" data-go="g${i}">${esc(g.title)}</button>`).join('')}<button type="button" data-go="law">台灣的規定</button></div>
+${T.groups.map((g, i) => `<section class="band${i % 2 ? ' cel' : ''}" id="g${i}"><h2>${esc(g.title)}</h2>${g.intro ? `<p>${esc(g.intro.text)}${meta(g.intro, S)}</p>` : ''}<div class="techs">${g.items.map(x => `<article><h3>${esc(x.name)}</h3><p>${esc(x.what)}</p><dl>${row('風險', x.risk)}${row('規定', x.rule)}${row('研究', x.evidence)}</dl>${meta(x, S)}</article>`).join('')}</div></section>`).join('')}
+<section class="band" id="law"><h2>台灣誰可以做、健保付不付</h2>${items(T.taiwan, S)}</section>
+<section class="band cel"><h2>國際上怎麼記錄</h2>${items(T.world, S)}<p><a href="#evidence">看研究與安全</a></p></section>${lack(T)}${sources(S)}`;
+},
+herbs() {
+  const T = D.topics.herbs, S = T.sources, [tw, jp] = T.share, [a, b, c, o, w, e] = T.sections;
+  return `<section class="band"><h1>藥材從哪裡來</h1><p>台灣和日本用的中藥材，大部分來自中國大陸。這一頁也列出19種常見藥材的基原植物、藥用部位和主要產區。</p></section>
+<section class="band cel"><h2>台灣進口的藥材，近九成來自中國大陸</h2><div class="cols"><div><h3>台灣，${date(tw.as_of)}</h3><p><small>依進口重量計算，不含國產。</small></p>${bars([['中國大陸', tw.china_pct], ['其他', tw.other_pct]], '%')}${meta({src: tw.src}, S)}</div><div><h3>日本，${esc(jp.as_of)}</h3><p><small>依漢方業者的使用重量計算。</small></p>${bars([['中國大陸', jp.china_pct], ['日本國產', jp.domestic_pct], ['其他', jp.other_pct]], '%')}${meta({src: jp.src}, S)}</div></div><p><small>台灣的數字把香港算在中國大陸裡。</small></p></section>
+<section class="band"><h2>${esc(a.title)}</h2>${items(a.items, S)}</section>
+<section class="band cel"><h2>${esc(b.title)}</h2>${items(b.items, S)}</section>
+<section class="band"><h2>19種常見藥材</h2><p>產區是中國大陸官方規劃的道地藥材產區，不代表只有那裡出產。</p><table class="stack"><thead><tr><th>藥材</th><th>藥用部位</th><th>基原</th><th>主要產區</th></tr></thead><tbody>${T.herbs.map(h => `<tr><th>${esc(h.name)}</th><td data-l="部位">${esc(h.part)}</td><td data-l="基原"><i lang="la">${esc(h.botanical)}</i></td><td data-l="產區"><span>${esc(h.areas)}<span class="meta">${cite(h.src, S)}</span></span></td></tr>`).join('')}</tbody></table>
+<h3 style="margin-top:36px">七個產區包括哪些地方</h3><p><small>百分比是各區占中國大陸中藥材種植面積的比例。${meta(T.regions, S)}</small></p><ul class="items regions">${T.regions.rows.map(r => `<li><b>${r[0]}</b><span>${esc(r[1])}</span><span>${r[2]}%</span></li>`).join('')}</ul></section>
+<section class="band cel"><h2>${esc(c.title)}</h2>${items(c.items, S)}</section>
+<section class="band"><h2>${esc(o.title)}</h2>${items(o.items, S)}</section>
+<section class="band cel"><h2>${esc(w.title)}</h2>${items(w.items, S)}</section>
+<section class="band"><h2>${esc(e.title)}</h2>${items(e.items, S)}</section>${lack(T, 1)}${sources(S)}`;
+},
+devices() {
+  const T = D.topics.devices, S = T.sources, N = T.needles, sec = t => T.sections.find(s => s.title === t), put = (t, k) => `<section class="band${k}"><h2>${t}</h2>${items(sec(t).items, S)}</section>`;
+  return `<section class="band"><h1>醫療器材從哪裡來</h1><p>這一頁整理中醫常用器材的產地、國際標準和各地規定。沒有列品牌，也不推薦產品。</p></section>
+<section class="band cel"><h2>台灣的針灸針，多半是台灣製和中國大陸製</h2><p>食品藥物管理署2016年抽驗56件滅菌針灸針的產地。這是抽驗件數，不是市場占有率。<span class="meta">${cite(N.src, S)}</span></p>${bars(N.rows, '件')}${items(sec('台灣的針灸針從哪裡來').items.filter(x => !x.text.startsWith('抽到的')), S)}</section>
+<section class="band"><h2>常見器材和國際標準</h2><p>ISO是國際標準組織。有標準不代表這種器材有療效。</p><table class="stack"><thead><tr><th>器材</th><th>用途</th><th>ISO標準</th></tr></thead><tbody>${T.devices.map(x => `<tr><th>${esc(x.name)}</th><td data-l="用途">${esc(x.what)}</td><td data-l="標準"><span>${esc(x.iso)}<span class="meta">${cite(x.src, S)}</span></span></td></tr>`).join('')}</tbody></table></section>
+${put('台灣怎麼管', ' cel')}${put('怎麼查一件器材是否合法', '')}${put('使用安全', ' cel')}
+<section class="band"><h2>各地怎麼管針灸針和電針機</h2><ul class="groups">${T.rules.map(r => `<li><div><h3>${by(r.id) ? link(by(r.id)) : esc(r.place)}</h3></div><p>${esc(r.text)}<span class="meta">${cite(r.src, S)}</span></p></li>`).join('')}</ul></section>
+${put('日本和韓國的數字', ' cel')}${put('國際標準', '')}${lack(T, 1)}${sources(S)}`;
 },
 evidence() {
   const S = D.sources;
@@ -102,7 +147,7 @@ country(c) {
 <section class="band cel" id="lic"><h2>查執照</h2>${c.check_licence ? `<p>${ext(c.check_licence.url, c.check_licence.name_zh)}</p><p>${esc(c.check_licence.how)}<span class="meta">${cite(c.check_licence.src, S)}</span></p>` : '<p>沒有找到民眾可以用的公開查詢頁。</p>'}
 <h3 style="margin-top:28px">主管和辦理單位</h3><ul class="items">${c.regulator.map(r => `<li><b>${ext(r.url, r.name_zh)}</b>${r.name_local && r.name_local !== r.name_zh ? ` <small>${esc(r.name_local)}</small>` : ''}<br>${esc(r.role)}<span class="meta">${cite(r.src, S)}</span></li>`).join('')}</ul>
 ${J ? `<h3 style="margin-top:28px">各${c.id === 'ca' ? '省' : '州'}情況</h3><table class="stack"><thead><tr><th>${c.id === 'ca' ? '省' : '州'}</th><th>要不要執照</th><th>人數</th><th>主管機構</th></tr></thead><tbody>${J.map(j => `<tr><th>${esc(j.name_zh)}</th><td data-l="執照">${j.regulated ? '要' : '不要求針灸執照'}</td><td data-l="人數"><span>${j.practitioners ? `${fmt(j.practitioners)}人（${date(j.as_of)}）` : '沒有資料'}<span class="meta">${cite(j.src, S)}</span></span></td><td data-l="主管機構"><span>${esc(j.regulator || '無')}${safe(j.lookup_url) ? `，${ext(j.lookup_url, '查執照')}` : ''}</span></td></tr>`).join('')}</tbody></table><p><small>各地算法不同，不能直接相加。</small></p>` : ''}</section>
-${secs.map((k, x) => `<section class="band${x % 2 ? ' cel' : ''}" id="${k}"><h2>${SEC[k]}</h2>${k === 'history' ? `<ul class="items hist">${c.sections[k].map(h => `<li><b>${esc(h.year)}</b><span>${esc(h.text)}<span class="meta">${cite(h.src, S)}</span></span></li>`).join('')}</ul>` : items(c.sections[k], S)}${k === 'clinics' ? `<h3 style="margin-top:28px">官方診所資料</h3><p>${esc(c.clinic_data.text)}<span class="meta">${cite(c.clinic_data.src, S)}</span></p>${safe(c.clinic_data.url) ? `<p>${ext(c.clinic_data.url, '打開官方頁面')}</p>` : ''}${c.id === 'tw' || c.id === 'hk' ? '<p><a href="#clinics">看' + (c.id === 'tw' ? '各縣市診所數' : '18區公營診所地址') + '</a></p>' : ''}` : ''}</section>`).join('')}
+${secs.map((k, x) => `<section class="band${x % 2 ? ' cel' : ''}" id="${k}"><h2>${SEC[k]}</h2>${k === 'history' ? `<ul class="items hist">${c.sections[k].map(h => `<li><b>${esc(h.year)}</b><span>${esc(h.text)}<span class="meta">${cite(h.src, S)}</span></span></li>`).join('')}</ul>` : items(c.sections[k], S)}${k === 'qualification' ? '<p style="margin-top:16px"><a href="#training">和其他國家比較培養方式</a></p>' : ''}${k === 'clinics' ? `<h3 style="margin-top:28px">官方診所資料</h3><p>${esc(c.clinic_data.text)}<span class="meta">${cite(c.clinic_data.src, S)}</span></p>${safe(c.clinic_data.url) ? `<p>${ext(c.clinic_data.url, '打開官方頁面')}</p>` : ''}${c.id === 'tw' || c.id === 'hk' ? '<p><a href="#clinics">看' + (c.id === 'tw' ? '各縣市診所數' : '18區公營診所地址') + '</a></p>' : ''}` : ''}</section>`).join('')}
 <section class="band" id="miss"><h2>還缺什麼</h2><ul class="items">${c.missing.map(x => `<li>${esc(x)}</li>`).join('')}</ul></section>
 ${sources(S)}<div class="band pn"><a href="#c-${p.id}">上一個：${esc(p.name_zh)}</a><a href="#c-${n.id}">下一個：${esc(n.name_zh)}</a></div>`;
 }};
@@ -120,7 +165,7 @@ function show(first) {
   const h = location.hash.slice(1), c = h.startsWith('c-') && by(h.slice(2)), v = !c && h !== 'country' && Object.hasOwn(V, h) ? h : c ? '' : 'home';
   main.innerHTML = c ? V.country(c) : V[v]();
   document.title = (c ? c.name_zh + '｜' : v === 'home' ? '' : main.querySelector('h1').textContent + '｜') + '各國中醫指南';
-  document.querySelectorAll('.links a').forEach(a => a.getAttribute('href') === '#' + v ? a.setAttribute('aria-current', 'page') : a.removeAttribute('aria-current'));
+  document.querySelectorAll('.links a').forEach(a => a.getAttribute('href') === '#' + v ? (a.setAttribute('aria-current', 'page'), a.parentNode.scrollLeft = a.offsetLeft - a.parentNode.offsetLeft - 40) : a.removeAttribute('aria-current'));
   if (v === 'compare') { pair(); list(); }
   if (!first) { scrollTo(0, 0); main.focus({preventScroll: true}); }
 }

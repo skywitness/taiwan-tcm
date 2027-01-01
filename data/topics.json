@@ -1,0 +1,3523 @@
+{
+ "training": {
+  "steps": [
+   {
+    "title": "入學",
+    "items": [
+     {
+      "title": "兩條入學路",
+      "text": "高中畢業後可讀七年制中醫學系。已有學士學位的人，可考五年制的學士後中醫學系。",
+      "as_of": "2026",
+      "src": [
+       "t1",
+       "t2",
+       "t3",
+       "t4",
+       "t5"
+      ]
+     },
+     {
+      "title": "七年制中醫學系",
+      "text": "中國醫藥大學、長庚大學和陽明交通大學都有七年制中醫學系。中國醫藥大學和陽明交通大學的招生資料寫明，七年裡包含一年中醫實習。",
+      "as_of": "2026",
+      "src": [
+       "t4",
+       "t5",
+       "t6"
+      ]
+     },
+     {
+      "title": "學士後名額",
+      "text": "115學年度學士後中醫學系的名額，中國醫藥大學100名、義守大學50名、慈濟大學45名，合計195名。",
+      "as_of": "2026",
+      "src": [
+       "t1",
+       "t2",
+       "t3"
+      ]
+     },
+     {
+      "title": "學士後怎麼考",
+      "text": "報考人要有學士以上學位，不限科系。三校筆試都考國文、英文、化學和生物學，中國醫藥大學另有面試，占總成績40%。",
+      "as_of": "2026",
+      "src": [
+       "t1",
+       "t2",
+       "t3"
+      ]
+     },
+     {
+      "title": "中西醫雙主修",
+      "text": "中國醫藥大學甲組學生可申請加修醫學系，乙組不行。長庚大學每學年有48個雙主修名額，第一學年平均70分以上可申請，陽明交通大學則不開放。",
+      "as_of": "2026",
+      "src": [
+       "t4",
+       "t6",
+       "t19",
+       "t5"
+      ]
+     }
+    ]
+   },
+   {
+    "title": "上課和實習",
+    "items": [
+     {
+      "title": "上什麼課",
+      "text": "課程包括中醫基礎理論、內經、傷寒論、方劑、針灸和各科臨床課，也要修西醫課程。義守大學要修滿233學分，慈濟大學至少231學分。",
+      "as_of": "2025",
+      "src": [
+       "t19",
+       "t7",
+       "t8",
+       "t18"
+      ]
+     },
+     {
+      "title": "學士後的見習與實習",
+      "text": "中國醫藥大學的五年課程裡，西醫見習和中醫實習各占一年。",
+      "as_of": "2026",
+      "src": [
+       "t1"
+      ]
+     },
+     {
+      "title": "七年制的見習與實習",
+      "text": "中國醫藥大學七年制乙組學生，第六年到西醫教學醫院見習，第七年到中醫實習醫院實習。",
+      "as_of": "2021-02-17",
+      "src": [
+       "t9"
+      ]
+     }
+    ]
+   },
+   {
+    "title": "國家考試",
+    "items": [
+     {
+      "title": "國考第一階段",
+      "text": "考兩科中醫基礎醫學。範圍是中醫醫學史、基礎理論、內經、難經，以及方劑和藥物。",
+      "as_of": "2023-07-20",
+      "src": [
+       "t11"
+      ]
+     },
+     {
+      "title": "國考第二階段",
+      "text": "考四科中醫臨床醫學。範圍包括傷寒、溫病、診斷、內科、婦科、兒科、外科、傷科、五官科和針灸，全部是選擇題。",
+      "as_of": "2025",
+      "src": [
+       "t11",
+       "t13"
+      ]
+     },
+     {
+      "title": "及格標準",
+      "text": "兩階段都以總成績滿60分為及格，有一科零分就不錄取。六年內沒通過第二階段，要從第一階段重考。",
+      "as_of": "2024-06-20",
+      "src": [
+       "t12"
+      ]
+     }
+    ]
+   },
+   {
+    "title": "考上以後",
+    "items": [
+     {
+      "title": "二年期負責醫師訓練",
+      "text": "考取證書後，想當診所或醫院的負責醫師，還要在衛福部指定的機構受訓滿兩年。",
+      "as_of": "2026",
+      "src": [
+       "t14",
+       "t15"
+      ]
+     },
+     {
+      "title": "兩年訓練怎麼排",
+      "text": "第一年是必修：中醫內科、針灸、傷科各三個月，婦科、兒科、中藥各一個月。第二年選修，可選中醫分科、診所或西醫臨床訓練。",
+      "as_of": "2024-08-13",
+      "src": [
+       "t15"
+      ]
+     },
+     {
+      "title": "專科醫師仍在試辦",
+      "text": "規劃是兩年一般訓練後，再接受兩年以上專科訓練。目前試辦內科、針灸、婦科、兒科、傷科、家庭暨社區醫學六科，分科與甄審辦法還是草案。",
+      "as_of": "2026-06-26",
+      "src": [
+       "t16"
+      ]
+     },
+     {
+      "title": "執業後繼續進修",
+      "text": "執業執照每六年更新一次。六年內要修滿120點繼續教育。",
+      "as_of": "2022-08-26",
+      "src": [
+       "t10",
+       "t17"
+      ]
+     }
+    ]
+   }
+  ],
+  "countries": [
+   {
+    "id": "tw",
+    "length": "中醫學系七年，或學士後五年",
+    "clinical": "依學校而定。中國醫藥大學學士後課程為西醫見習和中醫實習各一年，七年制含中醫實習一年",
+    "exam": "中醫師國家考試，分兩階段，共六科",
+    "after": "當負責醫師要先受訓兩年。執照每六年更新，期間要修滿120點繼續教育",
+    "src": [
+     "t1",
+     "t4",
+     "t11",
+     "t12",
+     "t14",
+     "t17"
+    ]
+   },
+   {
+    "id": "cn",
+    "length": "本科五年。另有五年本科加三年碩士的一貫制，部分學校設九年制。也有跟師學習的途徑",
+    "clinical": "本科畢業後，要在執業醫師指導下實習滿一年才能報考。本科階段的實習週數未查到",
+    "exam": "醫師資格考試（中醫類別）。跟師滿三年、經考核合格並獲推薦者也可報考",
+    "after": "規範化培訓三年，不少於33個月。先輪轉各科21個月，再做專科訓練12個月，每週跟師至少半天",
+    "src": [
+     "c1",
+     "c2",
+     "c4",
+     "c5",
+     "c6"
+    ]
+   },
+   {
+    "id": "hk",
+    "length": "三所大學開辦六年制本科。報考資格要求至少五年全日制",
+    "clinical": "報考資格要求臨床實習不少於30週",
+    "exam": "中醫執業資格試，先考筆試，再考臨床口試",
+    "after": "執業證明書通常每三年續領，每個周期至少取得60分進修分數",
+    "src": [
+     "h1",
+     "h2",
+     "h3"
+    ]
+   },
+   {
+    "id": "mo",
+    "length": "學士學位。澳門科技大學的課程為五年",
+    "clinical": "取得實習執照後，在認可機構實習至少六個月",
+    "exam": "專業知識考試，部分人可獲豁免",
+    "after": "完全執照效期三年，可續期",
+    "src": [
+     "m1",
+     "m2",
+     "m3"
+    ]
+   },
+   {
+    "id": "sg",
+    "length": "南洋理工大學為四年制。中國大陸學歷須是指定院校的五年全日制中醫學士",
+    "clinical": "南洋理工大學的課程從第一年起安排臨床訓練，第三年後有12週全天實習",
+    "exam": "註冊考試。2027年起改為臨床能力評估",
+    "after": "執業證書每兩年續領，須完成強制進修",
+    "src": [
+     "g1",
+     "g2",
+     "g4",
+     "g5"
+    ]
+   },
+   {
+    "id": "my",
+    "length": "中醫學士五年",
+    "clinical": "課程標準訂為20學分，以1學分至少兩週計算，約40週",
+    "exam": "",
+    "after": "執業證書每年續領",
+    "src": [
+     "y1",
+     "y3"
+    ]
+   },
+   {
+    "id": "th",
+    "length": "中醫學士五年，至少174學分",
+    "clinical": "至少1,200小時",
+    "exam": "中醫執業委員會的考試",
+    "after": "2021年的論文記載執照效期五年",
+    "src": [
+     "th1",
+     "th2"
+    ]
+   },
+   {
+    "id": "vn",
+    "length": "傳統醫學醫師六年",
+    "clinical": "畢業後、申請執照前，要在醫療機構實作12個月，其中急救與加護3個月",
+    "exam": "2027年起，傳統醫學醫師要先通過國家能力檢定，共280題",
+    "after": "執業執照效期五年，展延要符合繼續教育規定",
+    "src": [
+     "v1",
+     "v2",
+     "v3",
+     "v4"
+    ]
+   },
+   {
+    "id": "kr",
+    "length": "韓醫科大學六年，另有一所四年制研究所。全國共12所",
+    "clinical": "",
+    "exam": "韓醫師國家考試。2026年第81屆有779人應考，750人及格",
+    "after": "每三年申報執業狀況，也要接受繼續教育。想當專科醫師要再受訓四年，共八科",
+    "src": [
+     "k1",
+     "k2",
+     "k3",
+     "k4",
+     "k5"
+    ]
+   },
+   {
+    "id": "jp",
+    "length": "漢方由醫師開立，醫學院設有漢方課。針師和灸師在專門學校讀三年以上，或讀四年制大學",
+    "clinical": "針灸課程至少94學分、2,655小時，其中臨床實習4學分",
+    "exam": "針師和灸師各有國家考試。一般報考共180題，其中160題共通",
+    "after": "針灸師執照不必更新，進修屬自願",
+    "src": [
+     "j1",
+     "j2",
+     "j3",
+     "j4"
+    ]
+   },
+   {
+    "id": "au",
+    "length": "以學士學位為主。西雪梨大學的課程為四年",
+    "clinical": "",
+    "exam": "讀完認證課程可申請註冊。部分其他申請人要先考筆試，再考臨床技能",
+    "after": "每年至少進修20小時",
+    "src": [
+     "a1",
+     "a2",
+     "a3",
+     "a4"
+    ]
+   },
+   {
+    "id": "nz",
+    "length": "中藥學士三年。針灸加中藥學士四年",
+    "clinical": "",
+    "exam": "國外學歷要送審，必要時參加能力評估",
+    "after": "每年至少進修22小時",
+    "src": [
+     "n1",
+     "n2",
+     "n3"
+    ]
+   },
+   {
+    "id": "us",
+    "length": "認證標準：針灸碩士至少三學年，針灸加中藥碩士至少四學年，入門專業博士至少四學年",
+    "clinical": "針灸碩士至少660小時，針灸加中藥碩士至少870小時，入門專業博士至少790小時",
+    "exam": "各州規定不同。華盛頓州要通過三科考試，加州另辦州考試",
+    "after": "",
+    "src": [
+     "u1",
+     "u2",
+     "u3"
+    ]
+   },
+   {
+    "id": "ca",
+    "length": "以安大略省為例，中醫師課程至少四年，針灸師至少三年",
+    "clinical": "至少45週，其中直接接觸病人至少500小時",
+    "exam": "安大略省採用泛加拿大考試，中醫師和針灸師分開考",
+    "after": "每三年至少看診500人次，未達到就要完成進修課程",
+    "src": [
+     "ca1",
+     "ca2"
+    ]
+   },
+   {
+    "id": "uk",
+    "length": "沒有法定學歷。英國針灸協會要求完成認證課程，程度相當於榮譽學士",
+    "clinical": "認證課程至少400小時",
+    "exam": "",
+    "after": "協會每年抽查會員的繼續教育紀錄",
+    "src": [
+     "uk1",
+     "uk2"
+    ]
+   },
+   {
+    "id": "de",
+    "length": "先取得醫師和專科醫師資格，再修200小時針灸課程",
+    "clinical": "",
+    "exam": "",
+    "after": "",
+    "src": [
+     "d1"
+    ]
+   },
+   {
+    "id": "ch",
+    "length": "醫師要先有專科資格，再完成360小時針灸與中醫進修。非醫師另有聯邦高等專業考試",
+    "clinical": "非醫師要在導師指導下執業",
+    "exam": "醫師要通過四個單元考試。非醫師考自然療法師高等專業考試",
+    "after": "醫師的資格效期三年，換證前要累積24個進修學分",
+    "src": [
+     "ch1",
+     "ch2"
+    ]
+   },
+   {
+    "id": "pt",
+    "length": "原則上要有相關領域學士學位。2024年獲認可的第一個中醫學士課程為四年、240學分",
+    "clinical": "",
+    "exam": "",
+    "after": "",
+    "src": [
+     "p1",
+     "p2",
+     "p3"
+    ]
+   },
+   {
+    "id": "za",
+    "length": "三年基礎醫學加兩年專業課程",
+    "clinical": "",
+    "exam": "輔助醫學委員會的考試",
+    "after": "每兩年累積40點繼續教育",
+    "src": [
+     "z1",
+     "z2",
+     "z3"
+    ]
+   }
+  ],
+  "extra": [
+   {
+    "text": "台灣的醫學系學生也能雙主修中醫學系。這類畢業生要先考取西醫師證書，才能報考中醫師。",
+    "as_of": "2022-06-22",
+    "src": [
+     "t10"
+    ]
+   },
+   {
+    "text": "台灣試辦中醫專科訓練，到2025年底各科共有146人完訓並通過考核。沒有專科資格的中醫師，仍可執行各項中醫業務。",
+    "as_of": "2025-12-31",
+    "src": [
+     "t16"
+    ]
+   },
+   {
+    "text": "依草案規劃，台灣的中醫專科制度正式公告後，約七年後才會有第一批依新制受訓的人。",
+    "as_of": "2026-06-26",
+    "src": [
+     "t16"
+    ]
+   },
+   {
+    "text": "持外國中醫學歷回台灣，原則上要先通過教育部學歷甄試，才能報考中醫師。中國大陸的醫事相關學歷，教育部不採認。",
+    "as_of": "2025-09",
+    "src": [
+     "t20",
+     "t21"
+    ]
+   },
+   {
+    "text": "中國大陸另有中醫（專長）醫師。連續跟師或實踐滿五年，並有至少兩名中醫類別執業醫師推薦，通過省級考核即可取得資格，但只能使用考核認可的技術。",
+    "as_of": "2017-12-20",
+    "src": [
+     "c3"
+    ]
+   },
+   {
+    "text": "中國大陸的規範化培訓，要先取得執業醫師資格，才能參加結業考核。",
+    "as_of": "2023",
+    "src": [
+     "c4"
+    ]
+   },
+   {
+    "text": "日本在2001年宣布把漢方納入醫學院核心課程。2012年發表的調查中，98%的醫學院至少有一堂必修漢方課。",
+    "as_of": "2012",
+    "src": [
+     "j3"
+    ]
+   },
+   {
+    "text": "泰國西醫師另有三個月的針灸課程，共390小時。",
+    "as_of": "2020",
+    "src": [
+     "th2"
+    ]
+   },
+   {
+    "text": "南非只做針灸的人屬於另一個類別，要有針灸研究所文憑。",
+    "as_of": "2025",
+    "src": [
+     "z3"
+    ]
+   }
+  ],
+  "sources": [
+   {
+    "id": "t1",
+    "title": "中國醫藥大學115學年度學士後中醫學系招生簡章",
+    "publisher": "中國醫藥大學",
+    "url": "https://adm21.cmu.edu.tw/sites/default/files/115%E5%BE%8C%E4%B8%AD%E7%B0%A1%E7%AB%A0.pdf",
+    "type": "official",
+    "data_date": "2026"
+   },
+   {
+    "id": "t2",
+    "title": "義守大學115學年度學士後中醫學系招生簡章",
+    "publisher": "義守大學",
+    "url": "https://www.isu.edu.tw/storage/files/CpeEA868UfHJeEmaNAlH8BANhCwd4u1OjOI1zilo.pdf",
+    "type": "official",
+    "data_date": "2026"
+   },
+   {
+    "id": "t3",
+    "title": "慈濟大學115學年度學士後中醫學系招生簡章",
+    "publisher": "慈濟大學",
+    "url": "https://admissions.tcu.edu.tw/wp-content/uploads/2025/10/%E6%85%88%E6%BF%9F%E5%A4%A7%E5%AD%B8-115%E5%AD%B8%E5%B9%B4%E5%BA%A6%E3%80%8C%E5%AD%B8%E5%A3%AB%E5%BE%8C%E4%B8%AD%E9%86%AB%E5%AD%B8%E7%B3%BB%E3%80%8D%E6%8B%9B%E7%94%9F%E7%B0%A1%E7%AB%A0-%EF%BC%88%E5%85%AC%E5%91%8A%E7%89%88%EF%BC%89.pdf",
+    "type": "official",
+    "data_date": "2025-10-21"
+   },
+   {
+    "id": "t4",
+    "title": "中國醫藥大學115學年度大學繁星推薦招生 校系分則",
+    "publisher": "中國醫藥大學",
+    "url": "https://adm21.cmu.edu.tw/sites/default/files/115%E5%AD%B8%E5%B9%B4%E5%BA%A6%E5%A4%A7%E5%AD%B8%E7%B9%81%E6%98%9F%E6%8E%A8%E8%96%A6%E5%85%B1%E9%80%9A%E4%BA%8B%E9%A0%85%E8%AA%AA%E6%98%8E%E5%8F%8A%E6%A0%A1%E7%B3%BB%E5%88%86%E5%89%87.pdf",
+    "type": "official",
+    "data_date": "2026"
+   },
+   {
+    "id": "t5",
+    "title": "ColleGo! 長庚大學中醫學系",
+    "publisher": "大學招生委員會聯合會",
+    "url": "https://collego.edu.tw/Highschool/DepartmentIntro?dept_id=030003",
+    "type": "official",
+    "data_date": "2026-10-06"
+   },
+   {
+    "id": "t6",
+    "title": "國立陽明交通大學中醫學系 114學年度招生分則",
+    "publisher": "國立陽明交通大學",
+    "url": "https://www.nycu.edu.tw/userfiles/aach/files/20250102100102516.pdf",
+    "type": "official",
+    "data_date": "2025"
+   },
+   {
+    "id": "t7",
+    "title": "ColleGo! 中國醫藥大學中醫學系甲組與乙組比較",
+    "publisher": "大學招生委員會聯合會",
+    "url": "https://collego.edu.tw/Highschool/DepartmentCompare?ids=012004%2C012003",
+    "type": "official",
+    "data_date": ""
+   },
+   {
+    "id": "t8",
+    "title": "義守大學學士後中醫學系114學年度入學必修科目簡表",
+    "publisher": "義守大學",
+    "url": "https://scmpb.isu.edu.tw/storage/files/CgJqxDq2frju91cuc9rkCcTvYrB8JxmL3T8kiqWk.pdf",
+    "type": "official",
+    "data_date": "2025"
+   },
+   {
+    "id": "t9",
+    "title": "中國醫藥大學中醫學院中醫學系學生臨床見實習作業要點",
+    "publisher": "中國醫藥大學",
+    "url": "https://www.cmu.edu.tw/statute/doc/202102171335341.pdf",
+    "type": "official",
+    "data_date": "2021-02-17"
+   },
+   {
+    "id": "t10",
+    "title": "醫師法",
+    "publisher": "全國法規資料庫（法務部）",
+    "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=L0020001",
+    "type": "law",
+    "data_date": "2022-06-22"
+   },
+   {
+    "id": "t11",
+    "title": "分階段考試規則第七條附表三 應試科目表",
+    "publisher": "考試院（臺北市法規查詢系統刊載）",
+    "url": "https://www.laws.taipei.gov.tw/lawatt/Law/A070040120008000-20230720-7000-001.pdf",
+    "type": "law",
+    "data_date": "2023-07-20"
+   },
+   {
+    "id": "t12",
+    "title": "專門職業及技術人員高等考試醫師牙醫師中醫師藥師考試分階段考試規則",
+    "publisher": "全國法規資料庫（法務部）",
+    "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?PCODE=R0040065",
+    "type": "law",
+    "data_date": "2024-06-20"
+   },
+   {
+    "id": "t13",
+    "title": "114年第二次專門職業及技術人員高等考試醫師中醫師考試分階段考試（第二階段考試）應考須知",
+    "publisher": "考選部（中國醫藥大學網站刊載）",
+    "url": "https://cmumd.cmu.edu.tw/sites/default/files/%E6%87%89%E8%80%83%E9%A0%88%E7%9F%A5.pdf",
+    "type": "official",
+    "data_date": "2025-03"
+   },
+   {
+    "id": "t14",
+    "title": "醫療法",
+    "publisher": "全國法規資料庫（法務部）",
+    "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=L0020021",
+    "type": "law",
+    "data_date": "2026-09-23"
+   },
+   {
+    "id": "t15",
+    "title": "中醫醫療機構負責醫師訓練課程基準",
+    "publisher": "衛生福利部",
+    "url": "https://mohw.gov.tw/dl-89954-1f924124-24e2-495d-a40b-0cf61939c1a2.html",
+    "type": "official",
+    "data_date": "2024-08-13"
+   },
+   {
+    "id": "t16",
+    "title": "115年度建立中醫專科醫師制度計畫 常見疑義彙整Q&A",
+    "publisher": "衛生福利部",
+    "url": "https://www.mohw.gov.tw/dl-101482-783f0b80-3734-4ce7-8512-d423fbb430b7.html",
+    "type": "official",
+    "data_date": "2026-06-26"
+   },
+   {
+    "id": "t17",
+    "title": "醫事人員執業登記及繼續教育辦法",
+    "publisher": "全國法規資料庫（法務部）",
+    "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=L0020181",
+    "type": "law",
+    "data_date": "2022-08-26"
+   },
+   {
+    "id": "t18",
+    "title": "慈濟大學學士後中醫學系 課程規劃",
+    "publisher": "慈濟大學",
+    "url": "https://chinesemed.tcu.edu.tw/?page_id=558",
+    "type": "official",
+    "data_date": ""
+   },
+   {
+    "id": "t19",
+    "title": "ColleGo! 長庚大學與陽明交通大學中醫學系比較",
+    "publisher": "大學招生委員會聯合會",
+    "url": "https://collego.edu.tw/Highschool/DepartmentCompare?ids=030003%2C013048",
+    "type": "official",
+    "data_date": ""
+   },
+   {
+    "id": "t20",
+    "title": "115年度國外大學醫學、牙醫學及中醫學系畢業生學歷甄試應試簡章",
+    "publisher": "教育部",
+    "url": "https://ws.moe.edu.tw/001/Upload/4/relfile/7840/101432/4ce3078c-1aaa-43d9-ab4c-6150c1549dc7.pdf",
+    "type": "official",
+    "data_date": "2025-09"
+   },
+   {
+    "id": "t21",
+    "title": "大陸地區學歷採認辦法",
+    "publisher": "全國法規資料庫（法務部）",
+    "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?PCode=H0010005",
+    "type": "law",
+    "data_date": "2022-06-16"
+   },
+   {
+    "id": "c1",
+    "title": "医师资格考试报名资格规定（2014版）",
+    "publisher": "中國政府網（國務院公報2014年第20號）",
+    "url": "https://www.gov.cn/gongbao/content/2014/content_2717376.htm",
+    "type": "official",
+    "data_date": "2014-03-18"
+   },
+   {
+    "id": "c2",
+    "title": "中华人民共和国医师法",
+    "publisher": "共產黨員網",
+    "url": "https://www.12371.cn/2021/08/21/ARTI1629515037664395.shtml",
+    "type": "law",
+    "data_date": "2022-03-01"
+   },
+   {
+    "id": "c3",
+    "title": "中医医术确有专长人员医师资格考核注册管理暂行办法",
+    "publisher": "中國政府網（國務院公報；原國家衛生和計劃生育委員會令第15號）",
+    "url": "https://www.gov.cn/gongbao/content/2018/content_5271748.htm",
+    "type": "law",
+    "data_date": "2017-12-20"
+   },
+   {
+    "id": "c4",
+    "title": "中医医师规范化培训实施办法与培训标准（2023年版）",
+    "publisher": "北京市中醫管理局（刊載）",
+    "url": "https://zyj.beijing.gov.cn/sy/tzgg/202402/P020240222620993079245.pdf",
+    "type": "official",
+    "data_date": "2023"
+   },
+   {
+    "id": "c5",
+    "title": "成都中医药大学2026年普通本科招生章程",
+    "publisher": "教育在線（成都中醫藥大學章程）",
+    "url": "https://www.eol.cn/sichuan/scgd/202605/t20260522_2736797.shtml",
+    "type": "media",
+    "data_date": "2026-05-22"
+   },
+   {
+    "id": "c6",
+    "title": "中医学（本硕连读）（中医拔尖创新人才培养模式改革5+3一体化）",
+    "publisher": "南京中醫藥大學",
+    "url": "https://zs.njucm.edu.cn/_upload/article/files/d8/44/7eccf18446218b112c32c8d6d9a0/ee315373-c713-4bb1-9894-f045e9404f4c.pdf",
+    "type": "official",
+    "data_date": ""
+   },
+   {
+    "id": "h1",
+    "title": "中醫執業資格試考生手冊2026",
+    "publisher": "香港中醫藥管理委員會中醫組",
+    "url": "https://www.cmchk.org.hk/cmp/pdf/Handbook2026LE.pdf",
+    "type": "official",
+    "data_date": "2026"
+   },
+   {
+    "id": "h2",
+    "title": "中醫藥發展藍圖 補充文件",
+    "publisher": "香港醫務衞生局",
+    "url": "https://www.healthbureau.gov.hk/CMDevBlueprint/pdf/CMDevBlueprint_Supplement_tc.pdf",
+    "type": "official",
+    "data_date": "2025-12"
+   },
+   {
+    "id": "h3",
+    "title": "註冊中醫進修中醫藥學手冊",
+    "publisher": "香港中醫藥管理委員會中醫組",
+    "url": "https://www.cmchk.org.hk/cmp/pdf/handbk_RCMP_c_softcopy_20250926.pdf",
+    "type": "official",
+    "data_date": "2025-09-26"
+   },
+   {
+    "id": "m1",
+    "title": "第18/2020號法律 醫療人員專業資格及執業註冊制度",
+    "publisher": "澳門特別行政區公報（印務局）",
+    "url": "https://images.io.gov.mo//bo/i/2020/37/lei-18-2020.pdf",
+    "type": "law",
+    "data_date": "2020-09"
+   },
+   {
+    "id": "m2",
+    "title": "第23/2021號行政法規 醫療人員學歷或專業資格水平",
+    "publisher": "澳門特別行政區公報（印務局）",
+    "url": "https://images.io.gov.mo/bo/i/2021/28/rega-23-2021.pdf",
+    "type": "law",
+    "data_date": "2021-07"
+   },
+   {
+    "id": "m3",
+    "title": "澳門科技大學中醫藥學院2024年招生資料",
+    "publisher": "澳門科技大學",
+    "url": "https://www.must.edu.mo/images/Admission/files/FC_2024.pdf",
+    "type": "official",
+    "data_date": "2024"
+   },
+   {
+    "id": "g1",
+    "title": "Registration requirements",
+    "publisher": "Traditional Chinese Medicine Practitioners Board",
+    "url": "",
+    "type": "official",
+    "data_date": "2026"
+   },
+   {
+    "id": "g2",
+    "title": "Application for Renewal of TCM Physician/Acupuncturist Practising Certificate 2026",
+    "publisher": "Traditional Chinese Medicine Practitioners Board",
+    "url": "",
+    "type": "official",
+    "data_date": "2026"
+   },
+   {
+    "id": "g4",
+    "title": "Bachelor of Chinese Medicine",
+    "publisher": "Nanyang Technological University",
+    "url": "https://www.ntu.edu.sg/education/undergraduate-programme/bachelor-of-chinese-medicine",
+    "type": "official",
+    "data_date": "2026"
+   },
+   {
+    "id": "g5",
+    "title": "CMED Curriculum AY2026 Intake",
+    "publisher": "Nanyang Technological University",
+    "url": "https://www.ntu.edu.sg/sbs/admissions/undergraduate/curriculum/cm/cmed-curriculum-ay2026-intake",
+    "type": "official",
+    "data_date": "2026"
+   },
+   {
+    "id": "y1",
+    "title": "Programme Standards: Traditional and Complementary Medicine, Second Edition",
+    "publisher": "Malaysian Qualifications Agency（馬來西亞國際伊斯蘭大學刊載）",
+    "url": "https://office.iium.edu.my/kca/wp-content/uploads/2024/09/PS-TRADITIONAL-AND-COMPLEMENTARY-MEDICINE-2ND-ED-26.10.2021.pdf",
+    "type": "official",
+    "data_date": "2021-10"
+   },
+   {
+    "id": "y3",
+    "title": "Registration guideline: local practitioners",
+    "publisher": "馬來西亞衛生部傳統與輔助醫學司",
+    "url": "https://hq.moh.gov.my/tcm/en/index.php/registration/rg-local",
+    "type": "official",
+    "data_date": ""
+   },
+   {
+    "id": "th1",
+    "title": "พระราชบัญญัติการประกอบโรคศิลปะ พ.ศ. 2542（修正至2020年）",
+    "publisher": "泰國衛生部醫療服務支援廳",
+    "url": "https://mrd.hss.moph.go.th/mrd1_hss/wp-content/uploads/2022/06/%e0%b8%9e%e0%b8%a3%e0%b8%9a.%e0%b8%a3%e0%b8%a8.2542-%e0%b9%81%e0%b8%81%e0%b9%89%e0%b9%84%e0%b8%82-28-%e0%b8%9e%e0%b8%a2.63.pdf",
+    "type": "law",
+    "data_date": "2020-11-28"
+   },
+   {
+    "id": "th2",
+    "title": "The regulation of Chinese medicine in Thailand",
+    "publisher": "Longhua Chinese Medicine",
+    "url": "https://lcm.amegroups.org/article/view/7154/html",
+    "type": "academic",
+    "data_date": "2021-03-30"
+   },
+   {
+    "id": "v1",
+    "title": "Chuẩn đầu ra, chương trình đào tạo ngành Y học cổ truyền（3862/QĐ-ĐHYD）",
+    "publisher": "順化醫藥大學",
+    "url": "https://huemed-univ.edu.vn/uploads/Daotao/Chuandaura/3862-QD-DHYD-2025-CDR%20CTDT%20nganh%20YHCT_3.pdf",
+    "type": "official",
+    "data_date": "2025-07-15"
+   },
+   {
+    "id": "v2",
+    "title": "Quy định mới về thời gian thực hành để cấp giấy phép hành nghề khám, chữa bệnh",
+    "publisher": "越南政府政策網",
+    "url": "https://xaydungchinhsach.chinhphu.vn/thoi-gian-thuc-hanh-de-cap-giay-phep-hanh-nghe-kham-chua-benh-voi-bac-sy-y-si-dieu-duong-ho-sinh-119240112174257336.htm",
+    "type": "official",
+    "data_date": "2024-01-01"
+   },
+   {
+    "id": "v3",
+    "title": "Bác sĩ y khoa, y học cổ truyền sẽ làm 280 câu hỏi để được đánh giá năng lực",
+    "publisher": "Tuổi Trẻ",
+    "url": "https://tuoitre.vn/bac-si-y-khoa-y-hoc-co-truyen-se-lam-280-cau-hoi-de-duoc-danh-gia-nang-luc-100261223103241273.htm",
+    "type": "media",
+    "data_date": "2026-12-23"
+   },
+   {
+    "id": "v4",
+    "title": "Luật Khám bệnh, chữa bệnh（合併文本，VBHN-VPQH，2026年12月）",
+    "publisher": "越南政府法規資料庫（chinhphu.vn）",
+    "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/12/214-vbhn-vpqh.signed.pdf",
+    "type": "law",
+    "data_date": "2026-12"
+   },
+   {
+    "id": "k1",
+    "title": "PMC7260587（韓醫學教育沿革論文，2020）",
+    "publisher": "PMC",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7260587",
+    "type": "academic",
+    "data_date": "2020"
+   },
+   {
+    "id": "k2",
+    "title": "영문/국문 이단 법령보기：의료법（Medical Service Act, Act No. 20817）",
+    "publisher": "韓國法制研究院（KLRI）",
+    "url": "https://elaw.klri.re.kr/kor_service/lawViewMultiContent.do?hseq=71217",
+    "type": "law",
+    "data_date": "2025-03-18"
+   },
+   {
+    "id": "k3",
+    "title": "Traditional Medicine in China, Korea, and Japan: A Brief Introduction and Comparison",
+    "publisher": "Evidence-Based Complementary and Alternative Medicine（PMC）",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3486438",
+    "type": "academic",
+    "data_date": "2012-10-24"
+   },
+   {
+    "id": "k4",
+    "title": "MEDICAL SERVICE ACT",
+    "publisher": "韓國法制研究院（KLRI）",
+    "url": "https://elaw.klri.re.kr/eng_service/lawViewContent.do?hseq=71217",
+    "type": "law",
+    "data_date": "2025-03-18"
+   },
+   {
+    "id": "k5",
+    "title": "제81회 한의사 국가시험 합격자 발표 보도",
+    "publisher": "韓醫新聞（akomnews.com）",
+    "url": "https://akomnews.com/66164",
+    "type": "media",
+    "data_date": "2026-02-03"
+   },
+   {
+    "id": "j1",
+    "title": "あん摩マツサージ指圧師、はり師、きゆう師等に関する法律",
+    "publisher": "厚生勞動省法令資料庫",
+    "url": "https://www.mhlw.go.jp/web/t_doc?dataId=80138000",
+    "type": "law",
+    "data_date": "2026-12"
+   },
+   {
+    "id": "j2",
+    "title": "Current Status of Licensing and Education of Acupuncture and Moxibustion for Physicians and Acupuncturists/Moxibustionists in Japan",
+    "publisher": "Medical Acupuncture（PMC）",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11937803/",
+    "type": "academic",
+    "data_date": "2024"
+   },
+   {
+    "id": "j3",
+    "title": "Current status of Kampo medicine curricula in all Japanese medical schools",
+    "publisher": "PMC",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3528449/",
+    "type": "academic",
+    "data_date": "2012"
+   },
+   {
+    "id": "j4",
+    "title": "きゅう師国家試験の施行",
+    "publisher": "厚生勞動省",
+    "url": "https://www.mhlw.go.jp/kouseiroudoushou/shikaku_shiken/kyushi/",
+    "type": "official",
+    "data_date": "2026-10"
+   },
+   {
+    "id": "a1",
+    "title": "Bachelor of Traditional Chinese Medicine",
+    "publisher": "Western Sydney University",
+    "url": "https://www.westernsydney.edu.au/future/study/courses/undergraduate/bachelor-of-traditional-chinese-medicine.html",
+    "type": "official",
+    "data_date": ""
+   },
+   {
+    "id": "a2",
+    "title": "Accredited programs",
+    "publisher": "Chinese Medicine Board of Australia",
+    "url": "https://www.chinesemedicineboard.gov.au/Accreditation/Accredited-programs.aspx",
+    "type": "official",
+    "data_date": ""
+   },
+   {
+    "id": "a3",
+    "title": "Registration standard: Continuing professional development",
+    "publisher": "Chinese Medicine Board of Australia",
+    "url": "https://www.chinesemedicineboard.gov.au/documents/default.aspx?record=WD19%2f28893&dbid=AP&chksum=LmQGRURh9tZknRRtXPxhng%3d%3d",
+    "type": "official",
+    "data_date": "2019-12-01"
+   },
+   {
+    "id": "a4",
+    "title": "CMBA regulatory examinations",
+    "publisher": "Chinese Medicine Board of Australia",
+    "url": "https://www.chinesemedicineboard.gov.au/Registration/CMBA-regulatory-examination.aspx",
+    "type": "official",
+    "data_date": "2026"
+   },
+   {
+    "id": "n1",
+    "title": "Scopes of Practice",
+    "publisher": "Chinese Medicine Council of New Zealand",
+    "url": "https://www.chinesemedicinecouncil.org.nz/Public/Public/Registration/Scopes-of-Practice.aspx",
+    "type": "official",
+    "data_date": "2026-10-09"
+   },
+   {
+    "id": "n2",
+    "title": "Annual Report 2025, year ending 31 March",
+    "publisher": "Chinese Medicine Council of New Zealand",
+    "url": "https://www.chinesemedicinecouncil.org.nz/common/Uploaded%20files/RegistrationsDocs/Communications/CMCNZ%20AnnReport%202025E%20FINAL.pdf",
+    "type": "official",
+    "data_date": "2025-03-31"
+   },
+   {
+    "id": "n3",
+    "title": "Pathways to Registration",
+    "publisher": "Chinese Medicine Council of New Zealand",
+    "url": "https://www.chinesemedicinecouncil.org.nz/Public/Registration/Pathways-to-Registration.aspx",
+    "type": "official",
+    "data_date": ""
+   },
+   {
+    "id": "u1",
+    "title": "Standards, Reference Copy（February 2024）",
+    "publisher": "Accreditation Commission for Acupuncture and Herbal Medicine（ACAHM）",
+    "url": "https://acahm.org/s/240220-Standards-Reference-Copy.pdf",
+    "type": "association",
+    "data_date": "2024-02"
+   },
+   {
+    "id": "u2",
+    "title": "Acupuncture and Eastern Medicine Practitioner: Licensing Requirements",
+    "publisher": "Washington State Department of Health",
+    "url": "https://doh.wa.gov/licenses-permits-and-certificates/professions-new-renew-or-update/acupuncture-and-eastern-medicine-practitioner/licensing-requirements",
+    "type": "official",
+    "data_date": "2026"
+   },
+   {
+    "id": "u3",
+    "title": "Exam Requirements",
+    "publisher": "California Acupuncture Board",
+    "url": "https://acupuncture.ca.gov/students/exam_require.shtml",
+    "type": "official",
+    "data_date": ""
+   },
+   {
+    "id": "ca1",
+    "title": "O. Reg. 27/13: Registration, Traditional Chinese Medicine Act, 2006",
+    "publisher": "Government of Ontario",
+    "url": "https://ontario.ca/laws/regulation/130027",
+    "type": "law",
+    "data_date": "2023-08-31"
+   },
+   {
+    "id": "ca2",
+    "title": "Council Meeting Agenda, June 10, 2026",
+    "publisher": "College of Traditional Chinese Medicine Practitioners and Acupuncturists of Ontario",
+    "url": "https://www.ctcmpao.on.ca/about-us/committees/Council_Meeting_Agenda_June10_2026.pdf",
+    "type": "official",
+    "data_date": "2026-05-21"
+   },
+   {
+    "id": "uk1",
+    "title": "BAcC Full Renewal Assessment Outcome 2025",
+    "publisher": "Professional Standards Authority",
+    "url": "https://www.professionalstandards.org.uk/sites/default/files/attachments/BAcC%20Full%20Renewal%20Assessment%20Outcome%202025%20V2.pdf",
+    "type": "official",
+    "data_date": "2025-02"
+   },
+   {
+    "id": "uk2",
+    "title": "Acupuncturist job profile",
+    "publisher": "Prospects (Jisc)",
+    "url": "https://www.prospects.ac.uk/job-profiles/acupuncturist",
+    "type": "association",
+    "data_date": ""
+   },
+   {
+    "id": "d1",
+    "title": "Muster-Kursbuch Akupunktur gem. MWBO 2018",
+    "publisher": "Bundesärztekammer",
+    "url": "https://www.bundesaerztekammer.de/fileadmin/user_upload/BAEK/Themen/Aus-Fort-Weiterbildung/Weiterbildung/Kursbuecher/2018/20260312_13_MKB_Akupunktur_AEnd_gem._MWBO_2018_.pdf",
+    "type": "official",
+    "data_date": "2026-03-12"
+   },
+   {
+    "id": "ch1",
+    "title": "Akupunktur – Chinesische Arzneitherapie – TCM (ASA), Fähigkeitsprogramm vom 1. Juli 2015",
+    "publisher": "SIWF / FMH",
+    "url": "https://www.siwf.ch/files/pdf19/fa_akupunktur_d.pdf",
+    "type": "association",
+    "data_date": "2017-06-23"
+   },
+   {
+    "id": "ch2",
+    "title": "Wegleitung zur Prüfungsordnung über die Höhere Fachprüfung für Naturheilpraktikerin und Naturheilpraktiker",
+    "publisher": "OdA AM（由學校網站提供）",
+    "url": "https://nhk.tocco.ch/campus/Schulinformationen/Allgemeine-Informationen/OdA-AM/QSK-NO-Wegleitung-AM-150428_DE.pdf",
+    "type": "association",
+    "data_date": "2015-04-28"
+   },
+   {
+    "id": "p1",
+    "title": "PMC8447750（葡萄牙非常規療法現況，2021）",
+    "publisher": "PubMed Central",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8447750",
+    "type": "academic",
+    "data_date": "2021-09-17"
+   },
+   {
+    "id": "p2",
+    "title": "Foi lançada a primeira licenciatura em Medicina Tradicional Chinesa em Portugal",
+    "publisher": "Human Resources Portugal",
+    "url": "https://hrportugal.sapo.pt/foi-lancada-a-primeira-licenciatura-em-medicina-tradicional-chinesa-em-portugal/",
+    "type": "media",
+    "data_date": "2024-07-11"
+   },
+   {
+    "id": "p3",
+    "title": "Lei n.º 71/2013, de 2 de setembro",
+    "publisher": "Infarmed（轉載政府公報）",
+    "url": "https://www.infarmed.pt/documents/15786/1065790/011-F1_Lei%20_71_2013.pdf",
+    "type": "law",
+    "data_date": "2013-09-02"
+   },
+   {
+    "id": "z1",
+    "title": "Registered Chinese Medicine and Acupuncture Practitioner (Designation 463)",
+    "publisher": "South African Qualifications Authority",
+    "url": "https://pbdesig.saqa.org.za/viewProfessionalDesignation.php?id=463",
+    "type": "official",
+    "data_date": "2026-03-10"
+   },
+   {
+    "id": "z2",
+    "title": "Registration Requirements",
+    "publisher": "Allied Health Professions Council of South Africa",
+    "url": "https://ahpcsa.co.za/registration-requirements/",
+    "type": "official",
+    "data_date": ""
+   },
+   {
+    "id": "z3",
+    "title": "AHPCSA recognition desktop report",
+    "publisher": "South African Qualifications Authority",
+    "url": "https://www.saqa.org.za/wp-content/uploads/2025/10/JN.AHPCSA-QAed-recognition-desktop-report-for-TM-14-05-2025.JN-Final-TM-28-08-2025-ZC-BG-Publishing-003-v1v2.pdf",
+    "type": "official",
+    "data_date": "2025"
+   }
+  ],
+  "missing": [
+   "台灣七年制中醫學系的全年總招生名額，以及全國每年培育人數，沒有找到近年的官方數字。",
+   "台灣見習和實習的法定最低週數沒有查到。",
+   "韓國、澳洲、紐西蘭、德國和葡萄牙的臨床實習時數沒有查到。",
+   "越南的能力檢定資料來自媒體報導，韓國專科訓練的資料來自2012年論文。"
+  ]
+ },
+ "techniques": {
+  "groups": [
+   {
+    "title": "診斷",
+    "items": [
+     {
+      "name": "四診：望、聞、問、切",
+      "local": "Four methods of diagnosis",
+      "what": "中醫看診的四種基本方法，包括用眼睛觀察、聽聲音和聞氣味、問診，以及用手觸診和把脈。",
+      "risk": "",
+      "rule": "",
+      "evidence": "",
+      "as_of": "2020",
+      "src": [
+       "k14",
+       "k20"
+      ]
+     },
+     {
+      "name": "舌診和脈診",
+      "local": "Tongue and pulse examination",
+      "what": "舌診是觀察舌頭，脈診是用手指感覺手腕的脈搏。兩者都屬於四診的一部分。",
+      "risk": "",
+      "rule": "",
+      "evidence": "一篇2019年的系統性回顧發現，不同中醫師看同一個人，判斷的一致程度多半只有低到中等。",
+      "as_of": "2019",
+      "src": [
+       "k20"
+      ]
+     },
+     {
+      "name": "辨證",
+      "local": "Pattern differentiation",
+      "what": "中醫師依四診的結果，判斷病人屬於哪一種證型。",
+      "risk": "",
+      "rule": "",
+      "evidence": "同一篇回顧也看了證型判斷，不同中醫師之間的一致程度多半不夠高。",
+      "as_of": "2019",
+      "src": [
+       "k20"
+      ]
+     }
+    ]
+   },
+   {
+    "title": "中藥",
+    "items": [
+     {
+      "name": "煎藥和丸、散、膏、丹",
+      "local": "Traditional dosage forms",
+      "what": "煎藥是把藥材煎成湯。丸、散、膏、丹是其他傳統劑型，例如散劑是磨成粉的藥。",
+      "risk": "有些中藥產品曾被驗出重金屬、農藥或微生物污染，也發生過拿錯藥材而造成嚴重後果的情形。",
+      "rule": "藥事法提到的中藥商業務，包括依固有成方調配傳統丸、散、膏、丹和煎藥。",
+      "evidence": "美國國家輔助與整合健康中心認為，許多中藥研究品質不佳，對效果還不能下確定的結論。",
+      "as_of": "2019-04",
+      "src": [
+       "k24",
+       "k10"
+      ]
+     },
+     {
+      "name": "科學中藥（濃縮製劑）",
+      "local": "Concentrated herbal extracts",
+      "what": "先萃取藥材的成分，再加入賦形劑做成的中藥。",
+      "risk": "",
+      "rule": "健保給付的濃縮中藥，限由經核准的 GMP 中藥濃縮廠製造，而且要由中醫師處方。",
+      "evidence": "",
+      "as_of": "2026-06",
+      "src": [
+       "k22",
+       "k1"
+      ]
+     }
+    ]
+   },
+   {
+    "title": "針刺",
+    "items": [
+     {
+      "name": "毫針",
+      "local": "Filiform needle",
+      "what": "最常見的針灸用針，針身很細，從皮膚刺入。",
+      "risk": "操作不當可能造成感染或刺傷內臟。世界衛生組織的文件也把氣胸列為需要處理的意外，並強烈建議使用一次性無菌針。",
+      "rule": "健保有給付針灸。",
+      "evidence": "美國國家輔助與整合健康中心引用的2018年回顧指出，針灸對背痛或頸痛比不治療好，但和假針灸相比，差距較小。",
+      "as_of": "2022-10",
+      "src": [
+       "k26",
+       "k8",
+       "k13",
+       "k3"
+      ]
+     },
+     {
+      "name": "電針和雷射針灸",
+      "local": "Electroacupuncture, laser acupuncture",
+      "what": "電針是在針上通微小的電流。世界衛生組織的培訓文件把電針和雷射針灸都列為特殊針灸技術。",
+      "risk": "",
+      "rule": "健保有給付電針，病歷要寫明穴位、時間、波形和頻率。",
+      "evidence": "",
+      "as_of": "2026-06",
+      "src": [
+       "k8",
+       "k14",
+       "k1",
+       "k3"
+      ]
+     },
+     {
+      "name": "耳針和頭皮針",
+      "local": "Auricular and scalp acupuncture",
+      "what": "在耳朵或頭皮上取穴的針法。世界衛生組織的培訓文件把它們歸在「微系統針灸」。",
+      "risk": "",
+      "rule": "",
+      "evidence": "",
+      "as_of": "2023-04",
+      "src": [
+       "k14"
+      ]
+     },
+     {
+      "name": "皮內針",
+      "local": "Intradermal needle, press-tack needle",
+      "what": "用很短的針，淺淺放在皮膚下面。也有更短的圖釘型小針。",
+      "risk": "",
+      "rule": "",
+      "evidence": "",
+      "as_of": "2023-04",
+      "src": [
+       "k26"
+      ]
+     },
+     {
+      "name": "三稜針",
+      "local": "Three-edged needle",
+      "what": "針尖有三個稜面的針。中國官方技術目錄把它列在針刺類。",
+      "risk": "",
+      "rule": "民俗調理人員不能做針灸，也不能做任何侵入性的動作。",
+      "evidence": "",
+      "as_of": "2026-08",
+      "src": [
+       "k18",
+       "k42",
+       "k5"
+      ]
+     },
+     {
+      "name": "穴位埋線",
+      "local": "Acupoint thread embedding",
+      "what": "把羊腸線或手術縫線放進穴位，讓穴位持續受到刺激。",
+      "risk": "一篇2021年的系統性回顧統計，不良反應的比例約11%，文中沒有說明是以人數還是次數計算。常見的有硬塊、出血、瘀青、紅腫、發燒和疼痛。",
+      "rule": "衛生主管機關的函釋把穴位埋線列為中醫醫療業務。健保不給付。",
+      "evidence": "",
+      "as_of": "2026-06",
+      "src": [
+       "k29",
+       "k28",
+       "k6",
+       "k1"
+      ]
+     },
+     {
+      "name": "針刀",
+      "local": "Acupotomy",
+      "what": "針尖像小刀的針，用來切開或分離軟組織的沾黏。",
+      "risk": "一篇2025年的回顧看了22篇韓國研究，只有6篇寫到安全措施，有2篇提到治療後疼痛或不適。",
+      "rule": "台灣健保不給付針刀。",
+      "evidence": "",
+      "as_of": "2026-06",
+      "src": [
+       "k43",
+       "k1"
+      ]
+     }
+    ],
+    "intro": {
+     "text": "在台灣，針灸是醫療行為，由中醫師或受過針灸訓練的西醫師、牙醫師執行。",
+     "as_of": "2023-04",
+     "src": [
+      "k4"
+     ]
+    }
+   },
+   {
+    "title": "灸法、拔罐和刮痧",
+    "items": [
+     {
+      "name": "艾灸",
+      "local": "Moxibustion",
+      "what": "燃燒艾草製品，用熱來刺激穴位。有的直接放在皮膚上，有的和皮膚保持距離。溫針灸也歸在灸類。",
+      "risk": "最常見的風險是燙傷。也有過敏和燙傷後感染的病例。",
+      "rule": "2026年4月的報導說，衛福部認定艾草溫罐和溫灸屬於醫療行為，要由中醫師執行或在中醫師指示下進行。",
+      "evidence": "",
+      "as_of": "2014",
+      "src": [
+       "k17",
+       "k30",
+       "k18",
+       "k44"
+      ]
+     },
+     {
+      "name": "拔罐",
+      "local": "Cupping",
+      "what": "用玻璃、陶瓷、竹或塑膠罐在皮膚上產生吸力。濕罐會刺破皮膚，乾罐不會。",
+      "risk": "皮膚會留下暫時的印記，也可能留疤、燙傷或感染。器具沒有消毒就給下一個人用，可能傳染B型和C型肝炎。",
+      "rule": "在台灣，拔罐也是民俗調理的列管項目。民俗調理屬於商業行為，不能涉及醫療或宣稱療效。",
+      "evidence": "美國國家輔助與整合健康中心指出，拔罐的研究多半品質不高，可能減輕疼痛，但證據不強。",
+      "as_of": "2026-08",
+      "src": [
+       "k9",
+       "k5"
+      ]
+     },
+     {
+      "name": "刮痧",
+      "local": "Gua sha",
+      "what": "用工具在皮膚上刮，讓皮下出現紅點或瘀斑。",
+      "risk": "過程中可能帶出血液，器具會受到污染，有傳播血液傳染病的風險。",
+      "rule": "在台灣，刮痧也是民俗調理的列管項目。衛福部的資料提醒，刮痧和拔罐的風險比較高。",
+      "evidence": "",
+      "as_of": "2026-08",
+      "src": [
+       "k31",
+       "k5"
+      ]
+     }
+    ]
+   },
+   {
+    "title": "手法",
+    "items": [
+     {
+      "name": "推拿",
+      "local": "Tuina",
+      "what": "用手操作的療法，手法包括推、揉、按、拿和滾等。",
+      "risk": "可能傷到皮膚、軟組織或骨頭。",
+      "rule": "在台灣，民俗調理業者可以做傳統整復推拿，但那不是醫療行為，也不能宣稱療效。",
+      "evidence": "",
+      "as_of": "2026-08",
+      "src": [
+       "k15",
+       "k4",
+       "k5"
+      ]
+     },
+     {
+      "name": "傷科手法和脫臼整復",
+      "local": "Traditional traumatology, joint reduction",
+      "what": "傷科處理扭傷、挫傷等筋骨問題，會用理筋手法。脫臼整復是把脫位的關節復位。",
+      "risk": "",
+      "rule": "健保有給付。需要連續治療時，主治醫師要親自執行。民俗調理人員不能做傷科推拿。開放性骨折的整復不能向健保申報。",
+      "evidence": "",
+      "as_of": "2026-06",
+      "src": [
+       "k1",
+       "k2",
+       "k5"
+      ]
+     }
+    ]
+   },
+   {
+    "title": "外用、飲食和運動",
+    "items": [
+     {
+      "name": "穴位敷貼、三伏貼",
+      "local": "Acupoint herbal patching",
+      "what": "把中藥貼在穴位上。在一年最熱的三伏期間貼的，叫三伏貼。",
+      "risk": "研究中出現過局部發紅、灼熱感、色素沉著和皮疹。",
+      "rule": "衛生主管機關的函釋把穴位敷貼列為中醫醫療輔助行為。健保不給付三伏貼。",
+      "evidence": "",
+      "as_of": "2026-06",
+      "src": [
+       "k32",
+       "k6",
+       "k1"
+      ]
+     },
+     {
+      "name": "藥浴和熏洗",
+      "local": "Herbal bath, fumigation and washing",
+      "what": "把中藥加進洗澡水，浸泡全身或身體的一部分。中國官方技術目錄另外列有中藥熏蒸、泡洗和淋洗。",
+      "risk": "",
+      "rule": "",
+      "evidence": "",
+      "as_of": "2024-12",
+      "src": [
+       "k33",
+       "k18"
+      ]
+     },
+     {
+      "name": "食療和藥膳",
+      "local": "Medicinal diet",
+      "what": "把中藥材加進食物裡，例如藥膳和燉包。",
+      "risk": "有些藥材當食品吃時，需要特別注意安全。",
+      "rule": "衛福部2026年4月預告草案，列出可以當食品原料的中藥材。第一類75項，第二類73項，第二類訂有每日食用限量。",
+      "evidence": "",
+      "as_of": "2026-04",
+      "src": [
+       "k25"
+      ]
+     },
+     {
+      "name": "氣功和太極",
+      "local": "Qigong, tai chi",
+      "what": "兩者都是動作緩慢的練習，會配合呼吸和專注。太極源自中國武術。",
+      "risk": "一般認為安全。太極的不良反應多半輕微，例如肌肉或關節痠痛。",
+      "rule": "",
+      "evidence": "美國國家輔助與整合健康中心指出，有低確定性的證據顯示，太極可能降低年長者跌倒的比率。氣功對疼痛的研究結果不一致。",
+      "as_of": "2022",
+      "src": [
+       "k11",
+       "k12"
+      ]
+     }
+    ]
+   },
+   {
+    "title": "各國特色",
+    "items": [
+     {
+      "name": "韓國：四象體質",
+      "local": "사상체질，Sasang constitution",
+      "what": "韓醫學的體質分類。依心理和身體特徵，把人分成太陽、少陽、太陰、少陰四型。",
+      "risk": "",
+      "rule": "",
+      "evidence": "",
+      "as_of": "2021",
+      "src": [
+       "k34"
+      ]
+     },
+     {
+      "name": "韓國：藥鍼",
+      "local": "약침，Pharmacopuncture",
+      "what": "把中藥萃取液注射到穴位，結合了針灸和藥物。",
+      "risk": "一項涵蓋8萬多名病人的回顧提到，針灸和藥鍼出現過遺留針具、蜂毒過敏、氣胸和感染，多半輕微。另一篇2021年的論文說，藥鍼的安全性還沒有充分評估。",
+      "rule": "在韓國主要由韓醫師施行。",
+      "evidence": "",
+      "as_of": "2021-03",
+      "src": [
+       "k35",
+       "k36"
+      ]
+     },
+     {
+      "name": "韓國：推拿（추나）",
+      "local": "추나요법，Chuna",
+      "what": "韓醫師用手或身體的一部分，調整病人的關節、肌肉和韌帶。",
+      "risk": "",
+      "rule": "2019年4月8日起納入韓國健康保險。當時規定每人一年最多20次，自付50%，部分病症自付80%。",
+      "evidence": "",
+      "as_of": "2019-04",
+      "src": [
+       "k37"
+      ]
+     },
+     {
+      "name": "日本：腹診",
+      "local": "腹診，Fukushin",
+      "what": "漢方醫師用手檢查腹部，作為選擇處方的重要依據。論文形容這是日本特有的做法。",
+      "risk": "",
+      "rule": "",
+      "evidence": "",
+      "as_of": "2017",
+      "src": [
+       "k21"
+      ]
+     },
+     {
+      "name": "日本：管針",
+      "local": "管鍼，Insertion tube",
+      "what": "先把針放進細小的圓管，再從管中刺入皮膚。日本鍼灸學會的網頁說，超過九成的日本針灸師使用這種方法。",
+      "risk": "",
+      "rule": "日本的針師和灸師是兩張不同的執照。",
+      "evidence": "",
+      "as_of": "2026-12",
+      "src": [
+       "k38",
+       "k41"
+      ]
+     },
+     {
+      "name": "日本：醫療用漢方製劑",
+      "local": "医療用漢方製剤",
+      "what": "由醫師開立的漢方萃取藥。依2013年的論文，有148種核准為處方藥。",
+      "risk": "",
+      "rule": "日本的針灸師不能開藥，漢方藥由醫師處方。",
+      "evidence": "",
+      "as_of": "2013",
+      "src": [
+       "k40",
+       "k41"
+      ]
+     },
+     {
+      "name": "越南：南藥",
+      "local": "Thuốc Nam",
+      "what": "越南人用本地藥材發展出來的傳統醫藥。源自中國的則叫北藥。",
+      "risk": "",
+      "rule": "",
+      "evidence": "",
+      "as_of": "2008",
+      "src": [
+       "k39"
+      ]
+     }
+    ]
+   }
+  ],
+  "taiwan": [
+   {
+    "text": "台灣的民俗調理列管七種行為：傳統整復推拿、按摩、腳底按摩、經絡調理、指壓、刮痧和拔罐。業者不能做針灸，也不能宣稱療效。",
+    "as_of": "2026-08",
+    "src": [
+     "k5"
+    ]
+   },
+   {
+    "text": "台灣健保的中醫處置包括針灸、電針、傷科和脫臼整復。針灸再依複雜程度分成一般、中度和高度。",
+    "as_of": "2026-08",
+    "src": [
+     "k1",
+     "k3"
+    ]
+   },
+   {
+    "text": "台灣健保不給付三伏貼、針刀、穴位埋線，也不給付以美容為目的的處置。",
+    "as_of": "2026-06",
+    "src": [
+     "k1"
+    ]
+   },
+   {
+    "text": "在台灣，沒有合法醫師資格卻執行醫療業務，原則上可處六個月以上、五年以下有期徒刑，並可併科罰金。",
+    "as_of": "2022-06",
+    "src": [
+     "k7"
+    ]
+   }
+  ],
+  "world": [
+   {
+    "text": "聯合國教科文組織在2010年把「中醫針灸」列入人類非物質文化遺產代表作名錄。",
+    "as_of": "2010",
+    "src": [
+     "k17"
+    ]
+   },
+   {
+    "text": "世界衛生組織的針灸名稱標準收錄361個經典穴位。針灸培訓文件另外列出48個經外奇穴。",
+    "as_of": "2020",
+    "src": [
+     "k16",
+     "k14"
+    ]
+   },
+   {
+    "text": "中國一份2024年公布的醫院設置標準附有「中醫醫療技術目錄」，共11類、93項。11類是針刺、推拿、刮痧、拔罐、灸、敷熨熏浴、微創、骨傷、肛腸、氣功和其他。",
+    "as_of": "2024-12",
+    "src": [
+     "k18"
+    ]
+   },
+   {
+    "text": "一篇2023年的論文整理了535篇針灸的系統性回顧。記錄到的不良反應多半輕微且短暫，包括疼痛、出血、血腫、暈針和感染。論文也說，多數回顧的品質偏低。",
+    "as_of": "2023",
+    "src": [
+     "k27"
+    ]
+   },
+   {
+    "text": "世界衛生組織為針灸和推拿各出版了執業基準文件，內容包括安全和意外處理。",
+    "as_of": "2021",
+    "src": [
+     "k13",
+     "k15"
+    ]
+   }
+  ],
+  "sources": [
+   {
+    "id": "k1",
+    "title": "中醫醫療費用審查注意事項（第四部）",
+    "publisher": "衛生福利部中央健康保險署",
+    "url": "https://www.nhi.gov.tw/ch/dl-87137-08011171018e4663a49cab140cb998f8-1.pdf",
+    "type": "official",
+    "data_date": "2026-06-17"
+   },
+   {
+    "id": "k2",
+    "title": "全民健康保險醫療服務給付項目及支付標準共同擬訂會議109年第2次臨時會會議紀錄",
+    "publisher": "衛生福利部中央健康保險署",
+    "url": "https://www.nhi.gov.tw/ch/dl-34473-d449f715cee743c9bdd2305839255a6b-1.pdf",
+    "type": "official",
+    "data_date": "2020-12-03"
+   },
+   {
+    "id": "k3",
+    "title": "全民健康保險醫療給付費用中醫門診總額115年第3次研商議事會議紀錄",
+    "publisher": "衛生福利部中央健康保險署",
+    "url": "https://www.nhi.gov.tw/ch/dl-102059-6b80accaf4504345a7a22a767851e6ab-1.pdf",
+    "type": "official",
+    "data_date": "2026-08-20"
+   },
+   {
+    "id": "k4",
+    "title": "衛生福利部中醫藥司新聞稿：重申民俗調理業從業人員不得執行醫療行為",
+    "publisher": "衛生福利部中醫藥司",
+    "url": "https://mohw.gov.tw/dl-83435-ff1640ec-ef38-49f8-90ef-1b9dd2b933de.html",
+    "type": "official",
+    "data_date": "2023-04-24"
+   },
+   {
+    "id": "k5",
+    "title": "民俗調理發展現況（簡報，1150818版）",
+    "publisher": "衛生福利部中醫藥司",
+    "url": "https://www.mohw.gov.tw/dl-99496-652a7244-ccc9-4bc9-b88f-37d89e4468b5.html",
+    "type": "official",
+    "data_date": "2026-08-18"
+   },
+   {
+    "id": "k6",
+    "title": "中醫醫療管理法規彙編（第8版）",
+    "publisher": "衛生福利部",
+    "url": "https://mohw.gov.tw/dl-41443-4f28745d-d43e-4051-8b0c-c145460ad116.html",
+    "type": "official",
+    "data_date": "2015-11"
+   },
+   {
+    "id": "k7",
+    "title": "醫師法",
+    "publisher": "全國法規資料庫",
+    "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=L0020001",
+    "type": "law",
+    "data_date": "2022-06-22"
+   },
+   {
+    "id": "k8",
+    "title": "Acupuncture: Effectiveness and Safety",
+    "publisher": "美國國家輔助與整合健康中心（NCCIH）",
+    "url": "https://nccih.nih.gov/health/acupuncture",
+    "type": "official",
+    "data_date": "2022-10"
+   },
+   {
+    "id": "k9",
+    "title": "Cupping",
+    "publisher": "美國國家輔助與整合健康中心（NCCIH）",
+    "url": "https://nccih.nih.gov/news/cupping",
+    "type": "official",
+    "data_date": "2018-11"
+   },
+   {
+    "id": "k10",
+    "title": "Traditional Chinese Medicine: What You Need To Know",
+    "publisher": "美國國家輔助與整合健康中心（NCCIH）",
+    "url": "https://www.nccih.nih.gov/health/traditional-chinese-medicine-what-you-need-to-know.",
+    "type": "official",
+    "data_date": "2019-04"
+   },
+   {
+    "id": "k11",
+    "title": "Tai Chi: What You Need To Know",
+    "publisher": "美國國家輔助與整合健康中心（NCCIH）",
+    "url": "https://nccih.nih.gov/health/taichi",
+    "type": "official",
+    "data_date": ""
+   },
+   {
+    "id": "k12",
+    "title": "Qigong: What You Need To Know",
+    "publisher": "美國國家輔助與整合健康中心（NCCIH）",
+    "url": "https://www.nccih.nih.gov/health/qigong-what-you-need-to-know",
+    "type": "official",
+    "data_date": "2022-02"
+   },
+   {
+    "id": "k13",
+    "title": "WHO benchmarks for the practice of acupuncture",
+    "publisher": "世界衛生組織",
+    "url": "https://who.int/publications/i/item/978-92-4-001688-0",
+    "type": "who",
+    "data_date": "2021-05-16"
+   },
+   {
+    "id": "k14",
+    "title": "WHO benchmarks for the training of acupuncture",
+    "publisher": "世界衛生組織",
+    "url": "https://www.who.int/publications/i/item/9789240017962",
+    "type": "who",
+    "data_date": "2021-06-11"
+   },
+   {
+    "id": "k15",
+    "title": "WHO benchmarks for the practice of tuina",
+    "publisher": "世界衛生組織",
+    "url": "https://www.who.int/publications/i/item/9789240016903",
+    "type": "who",
+    "data_date": "2021-05-16"
+   },
+   {
+    "id": "k16",
+    "title": "Standard acupuncture nomenclature: a brief explanation of 361 classical acupuncture point names and their multilingual comparative list",
+    "publisher": "世界衛生組織西太平洋區署",
+    "url": "https://www.who.int/publications/i/item/9290611057",
+    "type": "who",
+    "data_date": "2014-02-20"
+   },
+   {
+    "id": "k17",
+    "title": "Acupuncture and moxibustion of traditional Chinese medicine",
+    "publisher": "聯合國教科文組織",
+    "url": "https://ich.unesco.org/en/RL/acupuncture-and-moxibustion-of-traditional-chinese-medicine-00425",
+    "type": "official",
+    "data_date": "2010"
+   },
+   {
+    "id": "k18",
+    "title": "国家中西医结合医学中心（中西医结合医院）设置标准（附录2 中医医疗技术目录）",
+    "publisher": "中國政府網",
+    "url": "https://www.gov.cn/zhengce/zhengceku/202412/P020241211817175252576.pdf",
+    "type": "official",
+    "data_date": "2024-12"
+   },
+   {
+    "id": "k20",
+    "title": "Experimental Studies of Inter-Rater Agreement in Traditional Chinese Medicine: A Systematic Review",
+    "publisher": "Journal of Alternative and Complementary Medicine",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6864748",
+    "type": "academic",
+    "data_date": "2019"
+   },
+   {
+    "id": "k21",
+    "title": "Observational Study of the Association Between Tongue Exam and the Kampo Diagnostic Procedure of Fuku Shin (Abdominal Exam) in Blood Stasis",
+    "publisher": "Journal of Evidence-based Complementary & Alternative Medicine",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5871292",
+    "type": "academic",
+    "data_date": "2017"
+   },
+   {
+    "id": "k22",
+    "title": "推動中藥品質提升：具防潮包衣之低賦型劑科學濃縮中藥",
+    "publisher": "衛生福利部",
+    "url": "https://mohw.gov.tw/cp-16-25928-1.html",
+    "type": "official",
+    "data_date": "2010-11-24"
+   },
+   {
+    "id": "k24",
+    "title": "單味中藥粉末屬藥事法所稱藥品 依法應查驗登記與中藥商法定業務並無影響",
+    "publisher": "衛生福利部",
+    "url": "https://mohw.gov.tw/cp-16-27491-1.html",
+    "type": "official",
+    "data_date": "2009-06-30"
+   },
+   {
+    "id": "k25",
+    "title": "「得供食品原料使用之中藥材品項及其產品屬性認定基準」草案",
+    "publisher": "衛生福利部中醫藥司",
+    "url": "https://mohw.gov.tw/cp-16-86106-1.html",
+    "type": "official",
+    "data_date": "2026-04-14"
+   },
+   {
+    "id": "k26",
+    "title": "On defining acupuncture and its techniques: A commentary on the problem of sham",
+    "publisher": "Integrative Medicine Research",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8790499",
+    "type": "academic",
+    "data_date": "2022"
+   },
+   {
+    "id": "k27",
+    "title": "Adverse effects associated with acupuncture therapies: An evidence mapping from 535 systematic reviews",
+    "publisher": "Chinese Medicine",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10088157",
+    "type": "academic",
+    "data_date": "2023"
+   },
+   {
+    "id": "k28",
+    "title": "Safety of Thread Embedding Acupuncture Therapy: A Systematic Review",
+    "publisher": "Chinese Journal of Integrative Medicine",
+    "url": "https://link.springer.com/article/10.1007/s11655-021-3443-1",
+    "type": "academic",
+    "data_date": "2021"
+   },
+   {
+    "id": "k29",
+    "title": "A comprehensive practical review of acupoint embedding as a semi-permanent acupuncture: A mini review",
+    "publisher": "Medicine (Baltimore)",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11155527",
+    "type": "academic",
+    "data_date": "2024"
+   },
+   {
+    "id": "k30",
+    "title": "Safety of Moxibustion: A Systematic Review of Case Reports",
+    "publisher": "PMC",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4058265/",
+    "type": "academic",
+    "data_date": "2014"
+   },
+   {
+    "id": "k31",
+    "title": "Safety protocols for gua sha (press-stroking) and baguan (cupping)",
+    "publisher": "Complementary Therapies in Medicine（PubMed 摘要）",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/22863649/",
+    "type": "academic",
+    "data_date": "2012"
+   },
+   {
+    "id": "k32",
+    "title": "Acupoint herbal patching for bronchitis: A systematic review and meta-analysis",
+    "publisher": "Medicine (Baltimore)",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9239653",
+    "type": "academic",
+    "data_date": "2022"
+   },
+   {
+    "id": "k33",
+    "title": "Safety and efficacy of Chinese herbal bath for psoriasis vulgaris: A protocol for systematic review and meta-analysis",
+    "publisher": "PMC",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7249964",
+    "type": "academic",
+    "data_date": "2020-05-22"
+   },
+   {
+    "id": "k34",
+    "title": "Investigating the Biomarkers of the Sasang Constitution via Network Pharmacology Approach",
+    "publisher": "Evidence-Based Complementary and Alternative Medicine",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8060121/",
+    "type": "academic",
+    "data_date": "2021"
+   },
+   {
+    "id": "k35",
+    "title": "Adverse events from pharmacopuncture treatment in Korea: A protocol for systematic review and meta analysis",
+    "publisher": "Medicine (Baltimore)",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7982247",
+    "type": "academic",
+    "data_date": "2021-03-19"
+   },
+   {
+    "id": "k36",
+    "title": "Safety of Acupuncture and Pharmacopuncture in 80,523 Musculoskeletal Disorder Patients",
+    "publisher": "Medicine (Baltimore)",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4863820",
+    "type": "academic",
+    "data_date": "2016"
+   },
+   {
+    "id": "k37",
+    "title": "한방 추나요법, 다음달 8일부터 건강보험 적용",
+    "publisher": "大韓民國政策簡報",
+    "url": "https://www.korea.kr/news/policyNewsView.do?newsId=148859526",
+    "type": "official",
+    "data_date": "2019-03-26"
+   },
+   {
+    "id": "k38",
+    "title": "History of Japanese Acupuncture",
+    "publisher": "日本鍼灸學會（JSAM）",
+    "url": "https://jsam.jp/en/acupuncture/history/",
+    "type": "association",
+    "data_date": ""
+   },
+   {
+    "id": "k39",
+    "title": "An Overview of the Use of Plants and Animals in Traditional Medicine Systems in Viet Nam",
+    "publisher": "TRAFFIC Southeast Asia",
+    "url": "https://www.traffic.org/site/assets/files/5366/traditional-medicine-systems-in-viet-nam.pdf",
+    "type": "association",
+    "data_date": "2008"
+   },
+   {
+    "id": "k40",
+    "title": "Prescription of Kampo Drugs in the Japanese Health Care Insurance Program",
+    "publisher": "PMC",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3914391/",
+    "type": "academic",
+    "data_date": "2013-11-30"
+   },
+   {
+    "id": "k41",
+    "title": "あん摩マツサージ指圧師、はり師、きゆう師等に関する法律",
+    "publisher": "日本厚生勞動省",
+    "url": "https://www.mhlw.go.jp/web/t_doc?dataId=80138000",
+    "type": "law",
+    "data_date": "2026-12"
+   },
+   {
+    "id": "k42",
+    "title": "ISO 6559:2024 Sterile three-edge needle for single use（標準目錄）",
+    "publisher": "ISO",
+    "url": "https://www.iso.org/contents/data/committee/10/89/10892726/x/catalogue/p/1/u/0/w/0/d/0",
+    "type": "standard",
+    "data_date": "2024"
+   },
+   {
+    "id": "k43",
+    "title": "Diversity and Safety of Acupotomy Treatments for Lumbar Spine Disorders in South Korea: A Review of Clinical Studies",
+    "publisher": "PMC 期刊文章",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12110916/",
+    "type": "academic",
+    "data_date": "2025"
+   },
+   {
+    "id": "k44",
+    "title": "衛福部認定艾草溫罐屬醫療行為",
+    "publisher": "公視新聞網",
+    "url": "https://news.pts.org.tw/article/806206",
+    "type": "media",
+    "data_date": "2026-04-30"
+   }
+  ],
+  "missing": [
+   "針刀和三稜針在台灣由誰執行，沒有找到明確的官方說明。",
+   "穴位埋線和穴位敷貼的函釋只讀到標題，沒有讀到全文。",
+   "溫針灸、皮膚針（梅花針）沒有讀到可靠的定義，所以沒有單獨列出。"
+  ]
+ },
+ "herbs": {
+  "sections": [
+   {
+    "title": "台灣的藥材從哪裡來",
+    "items": [
+     {
+      "text": "2024年台灣進口中藥材約22,674公噸。其中約19,884公噸來自中國大陸（含香港），占87.7%。其他國家和地區占12.3%。",
+      "as_of": "2024",
+      "src": [
+       "h1"
+      ]
+     },
+     {
+      "text": "2011到2024年，來自中國大陸的比例每年都在81.5%到88%之間。",
+      "as_of": "2011至2024",
+      "src": [
+       "h2"
+      ]
+     },
+     {
+      "text": "常聽到的「九成以上來自中國大陸」，衛福部2022年的中醫藥年報也這樣寫。不過進口統計算出來沒有到九成。兩者的計算範圍不同，前者說的是市售藥材，後者只算進口量。",
+      "as_of": "2022、2024",
+      "src": [
+       "h4",
+       "h1"
+      ]
+     },
+     {
+      "text": "2024年從中國大陸進口較多的有大棗（約2,092公噸）、黃耆和紅耆（約1,214公噸）、地黃（約807公噸）、甘草（約798公噸）。",
+      "as_of": "2024",
+      "src": [
+       "h1"
+      ]
+     },
+     {
+      "text": "也有藥材主要來自其他地方。2024年進口的決明子約556公噸來自中國大陸以外，中國大陸只有約12公噸。肉桂來自兩邊的量差不多。",
+      "as_of": "2024",
+      "src": [
+       "h1"
+      ]
+     },
+     {
+      "text": "花蓮農改場的資料說，花蓮主要種當歸、丹參、土肉桂等。較大的產區在吉安、鳳林、光復、瑞穗、玉里和卓溪。這份資料較舊，當時全縣面積約250公頃。",
+      "as_of": "約2006年後，原文未標日期",
+      "src": [
+       "h9"
+      ]
+     },
+     {
+      "text": "農業改良場曾在花蓮崙山部落試種當歸、丹參和薑黃，當歸推廣面積最多到6公頃。",
+      "as_of": "2015-11",
+      "src": [
+       "h10"
+      ]
+     }
+    ]
+   },
+   {
+    "title": "台灣怎麼把關",
+    "items": [
+     {
+      "text": "台灣從2012年8月1日開始在邊境查驗中藥材。2015年5月5日起，16項要先審查文件：紅棗、黃耆、當歸、甘草、地黃、茯苓、川芎、白芍、杜仲、白朮、肉桂（含桂枝）、柴胡、黃芩、半夏、牛膝和大黃。前10項另外要抽批檢驗。",
+      "as_of": "2015-04-29",
+      "src": [
+       "h3",
+       "h29"
+      ]
+     },
+     {
+      "text": "開始查驗到2014年5月底，共有4,304件報驗，合計21,297公噸。抽驗時有2批黃耆因重金屬超標被退運或銷毀。",
+      "as_of": "2014-05-31",
+      "src": [
+       "h3"
+      ]
+     },
+     {
+      "text": "沒有另外規定的植物類藥材，重金屬上限是砷3、鉛5、鎘1、汞0.2（單位都是ppm）。部分藥材另有自己的上限。",
+      "as_of": "2024-11-06",
+      "src": [
+       "h5"
+      ]
+     },
+     {
+      "text": "多數植物類藥材的二氧化硫上限是150 ppm，有些品項是400 ppm。延胡索、枸杞、山楂、蓮子等品項，總黃麴毒素上限是10 ppb，黃麴毒素B1是5 ppb。",
+      "as_of": "2024-11-06",
+      "src": [
+       "h5"
+      ]
+     },
+     {
+      "text": "赤芍等20項中藥材，從2026年11月6日起適用新的農藥殘留限量。",
+      "as_of": "2024-11-06",
+      "src": [
+       "h5"
+      ]
+     },
+     {
+      "text": "衛福部的GMP中藥廠名單列有74家。",
+      "as_of": "2026",
+      "src": [
+       "h6"
+      ]
+     },
+     {
+      "text": "臺灣中藥典第四版在2021年9月公告，正文收載394個品項。2022年6月又修正，增加山銀花、南五味子、粉葛3項藥材。",
+      "as_of": "2022",
+      "src": [
+       "h4",
+       "h7"
+      ]
+     },
+     {
+      "text": "進口和市售的中藥飲片要在標籤或包裝上標示規定事項。2007年12月公布181項，2008年10月再增加143項，新增的部分從2009年1月1日開始適用。",
+      "as_of": "2008-10-22",
+      "src": [
+       "h8"
+      ]
+     }
+    ]
+   },
+   {
+    "title": "中國大陸的產地",
+    "items": [
+     {
+      "text": "第四次全國中藥資源普查統計出18,817種中藥資源。植物有15,321種，菌類826種，動物2,517種，礦物153種。",
+      "as_of": "2024年發表",
+      "src": [
+       "h12"
+      ]
+     },
+     {
+      "text": "中國大陸的中藥材種植面積約5,000萬畝，約333萬公頃。",
+      "as_of": "2025-03",
+      "src": [
+       "h13"
+      ]
+     },
+     {
+      "text": "「道地藥材」指在特定地區生產、經過長期使用挑選出來、品質穩定又有名氣的藥材。",
+      "as_of": "2018",
+      "src": [
+       "h14"
+      ]
+     },
+     {
+      "text": "「懷藥」產在華中產區，包括懷山藥、懷地黃、懷牛膝和懷菊花。",
+      "as_of": "2018",
+      "src": [
+       "h14"
+      ]
+     },
+     {
+      "text": "甘肅岷縣的當歸種植面積約30萬畝，約2萬公頃。當地也叫「岷歸」。",
+      "as_of": "2025-05-05",
+      "src": [
+       "h35"
+      ]
+     },
+     {
+      "text": "雲南文山州2025年的三七在地面積約5.3萬畝，約3,500公頃。",
+      "as_of": "2025",
+      "src": [
+       "h36"
+      ]
+     },
+     {
+      "text": "甘肅把當歸、黨參、黃（紅）耆列為重點品種。中藥材主要產區包括隴西、渭源、岷縣、宕昌等地。",
+      "as_of": "2022-09-13",
+      "src": [
+       "h15"
+      ]
+     },
+     {
+      "text": "《中藥材生產質量管理規範》要求基地原則上設在道地產區，每批種苗要鑑定來源，並建立追溯制度。",
+      "as_of": "開啟的文本未載日期",
+      "src": [
+       "h16"
+      ]
+     }
+    ]
+   },
+   {
+    "title": "其他國家和地區",
+    "items": [
+     {
+      "text": "日本漢方業者2022年度用了33,830公噸生藥。中國占80.0%，日本國產占8.6%，其他國家占11.4%。",
+      "as_of": "2022年度",
+      "src": [
+       "h17"
+      ]
+     },
+     {
+      "text": "韓國2018年進口291種韓藥材，共14,344公噸。",
+      "as_of": "2018",
+      "src": [
+       "h18"
+      ]
+     },
+     {
+      "text": "釜山2024年檢驗147件市售韓藥材，93件來自中國，26件是韓國國產，28件來自其他國家。這只是抽樣結果，不能代表全國比例。",
+      "as_of": "2024",
+      "src": [
+       "h20"
+      ]
+     },
+     {
+      "text": "越南約有5,000種以上的藥用植物和菌類。國內製藥原料約20%能自給，進口主要來自中國和印度。",
+      "as_of": "2024-11",
+      "src": [
+       "h22"
+      ]
+     },
+     {
+      "text": "香港衞生署訂有香港中藥材標準。第七冊增加36種，加上原有的200種，共236種。",
+      "as_of": "第七冊，序言未載日期",
+      "src": [
+       "h21"
+      ]
+     },
+     {
+      "text": "美國FDA對含馬兜鈴酸的膳食補充品發出進口警示，可以不經檢驗就先扣留。",
+      "as_of": "2020-12-10",
+      "src": [
+       "h23"
+      ]
+     },
+     {
+      "text": "歐盟的傳統草藥可以走簡化註冊。產品要有至少30年的藥用紀錄，其中至少15年在歐盟境內。",
+      "as_of": "2026",
+      "src": [
+       "h24"
+      ]
+     }
+    ]
+   },
+   {
+    "title": "野生、栽培與保育",
+    "items": [
+     {
+      "text": "藥材不只來自植物，也有菌類、動物和礦物。",
+      "as_of": "2024年發表",
+      "src": [
+       "h12"
+      ]
+     },
+     {
+      "text": "中國大陸常用的600多種藥材中，有300多種已經能人工種植或養殖。",
+      "as_of": "2025-03",
+      "src": [
+       "h13"
+      ]
+     },
+     {
+      "text": "第四次普查另外調查了464種瀕危藥用植物。",
+      "as_of": "2024年發表",
+      "src": [
+       "h12"
+      ]
+     },
+     {
+      "text": "有些傳統藥材受《華盛頓公約》（CITES）管制。加拿大政府的說明把虎骨和雲木香列在附錄一，犀角、麝香和熊膽依物種列在附錄一或附錄二，天麻和石斛列在附錄二。這份說明是2017年的版本，交易前請查最新附錄。",
+      "as_of": "2017-06-12",
+      "src": [
+       "h25"
+      ]
+     },
+     {
+      "text": "2020年，中國大陸把穿山甲鱗片從藥典移除，並把穿山甲提升為一級保護動物。",
+      "as_of": "2020-06",
+      "src": [
+       "h26"
+      ]
+     }
+    ]
+   },
+   {
+    "title": "認錯藥材和加工",
+    "items": [
+     {
+      "text": "「防己」這個名稱曾用在兩種不同的植物。粉防己屬於防己科，不含馬兜鈴酸。廣防己屬於馬兜鈴科，含有馬兜鈴酸。",
+      "as_of": "2017-01-23",
+      "src": [
+       "h11"
+      ]
+     },
+     {
+      "text": "台灣在2003年禁用五種含馬兜鈴酸的藥材和製劑：廣防己、青木香、關木通、馬兜鈴、天仙藤。",
+      "as_of": "2003",
+      "src": [
+       "h11"
+      ]
+     },
+     {
+      "text": "藥材多半要先加工成「飲片」才入藥，這個過程叫炮製。古時候稱為「炮炙」，指用火處理藥材。",
+      "as_of": "2014-10",
+      "src": [
+       "h34"
+      ]
+     },
+     {
+      "text": "中國大陸的《中藥材生產質量管理規範》禁止在儲存時用硫磺燻蒸。",
+      "as_of": "開啟的文本未載日期",
+      "src": [
+       "h16"
+      ]
+     }
+    ]
+   }
+  ],
+  "share": [
+   {
+    "place": "台灣",
+    "text": "2024年進口的中藥材有87.7%來自中國大陸（含香港），12.3%來自其他地方。這裡只算進口，不含國產。",
+    "china_pct": 87.7,
+    "domestic_pct": null,
+    "other_pct": 12.3,
+    "basis": "進口重量",
+    "as_of": "2024",
+    "src": [
+     "h1"
+    ]
+   },
+   {
+    "place": "日本",
+    "text": "日本漢方生藥製劑協會會員公司使用的生藥，80.0%來自中國，8.6%是日本國產。",
+    "china_pct": 80.0,
+    "domestic_pct": 8.6,
+    "other_pct": 11.4,
+    "basis": "會員公司使用重量",
+    "as_of": "2022年度",
+    "src": [
+     "h17"
+    ]
+   }
+  ],
+  "herbs": [
+   {
+    "name": "當歸",
+    "part": "乾燥根",
+    "botanical": "Angelica sinensis",
+    "areas": "西北、西南",
+    "src": [
+     "h14",
+     "h27"
+    ]
+   },
+   {
+    "name": "黃耆",
+    "part": "乾燥根",
+    "botanical": "Astragalus mongholicus",
+    "areas": "華北、西北",
+    "src": [
+     "h14",
+     "h27"
+    ]
+   },
+   {
+    "name": "甘草",
+    "part": "乾燥根和根莖",
+    "botanical": "Glycyrrhiza uralensis、G. inflata、G. glabra",
+    "areas": "華北、西北",
+    "src": [
+     "h14",
+     "h30"
+    ]
+   },
+   {
+    "name": "枸杞",
+    "part": "乾燥成熟果實",
+    "botanical": "Lycium barbarum、L. chinense",
+    "areas": "西北",
+    "src": [
+     "h14",
+     "h30"
+    ]
+   },
+   {
+    "name": "黨參",
+    "part": "乾燥根",
+    "botanical": "Codonopsis pilosula",
+    "areas": "華北、西北、西南",
+    "src": [
+     "h14",
+     "h30"
+    ]
+   },
+   {
+    "name": "人參",
+    "part": "乾燥根和根莖",
+    "botanical": "Panax ginseng",
+    "areas": "東北",
+    "src": [
+     "h14",
+     "h30"
+    ]
+   },
+   {
+    "name": "三七",
+    "part": "乾燥根",
+    "botanical": "Panax notoginseng",
+    "areas": "西南",
+    "src": [
+     "h14",
+     "h32"
+    ]
+   },
+   {
+    "name": "川芎",
+    "part": "乾燥根莖",
+    "botanical": "Ligusticum chuanxiong",
+    "areas": "西南",
+    "src": [
+     "h14",
+     "h30"
+    ]
+   },
+   {
+    "name": "黃連",
+    "part": "乾燥根莖",
+    "botanical": "Coptis chinensis、C. deltoidea",
+    "areas": "西南",
+    "src": [
+     "h14",
+     "h31"
+    ]
+   },
+   {
+    "name": "天麻",
+    "part": "乾燥塊莖",
+    "botanical": "Gastrodia elata",
+    "areas": "華中、西南",
+    "src": [
+     "h14",
+     "h30"
+    ]
+   },
+   {
+    "name": "地黃",
+    "part": "乾燥塊根",
+    "botanical": "Rehmannia glutinosa",
+    "areas": "華中",
+    "src": [
+     "h14",
+     "h30"
+    ]
+   },
+   {
+    "name": "山藥",
+    "part": "乾燥根莖",
+    "botanical": "Dioscorea polystachya",
+    "areas": "華中",
+    "src": [
+     "h14",
+     "h30"
+    ]
+   },
+   {
+    "name": "菊花",
+    "part": "乾燥頭狀花序",
+    "botanical": "Chrysanthemum morifolium",
+    "areas": "華東、華中",
+    "src": [
+     "h14",
+     "h30"
+    ]
+   },
+   {
+    "name": "茯苓",
+    "part": "乾燥菌核",
+    "botanical": "Wolfiporia extensa（舊稱 Poria cocos）",
+    "areas": "華東、華中、西南",
+    "src": [
+     "h14",
+     "h30"
+    ]
+   },
+   {
+    "name": "浙貝母",
+    "part": "乾燥鱗莖",
+    "botanical": "Fritillaria thunbergii",
+    "areas": "華東",
+    "src": [
+     "h14",
+     "h33"
+    ]
+   },
+   {
+    "name": "白芍",
+    "part": "去皮乾燥根",
+    "botanical": "Paeonia lactiflora",
+    "areas": "華東、西南",
+    "src": [
+     "h14",
+     "h30"
+    ]
+   },
+   {
+    "name": "丹參",
+    "part": "乾燥根和根莖",
+    "botanical": "Salvia miltiorrhiza",
+    "areas": "華東、西南",
+    "src": [
+     "h14",
+     "h30"
+    ]
+   },
+   {
+    "name": "肉桂",
+    "part": "乾燥樹皮",
+    "botanical": "Cinnamomum cassia",
+    "areas": "華南",
+    "src": [
+     "h14",
+     "h30"
+    ]
+   },
+   {
+    "name": "陳皮（新會皮）",
+    "part": "乾燥成熟陳年果皮",
+    "botanical": "Citrus reticulata",
+    "areas": "華南",
+    "src": [
+     "h14",
+     "h30"
+    ]
+   }
+  ],
+  "regions": {
+   "rows": [
+    [
+     "東北",
+     "內蒙古東北部、遼寧、吉林、黑龍江",
+     5
+    ],
+    [
+     "華北",
+     "內蒙古中部、天津、河北、山西",
+     7
+    ],
+    [
+     "華東",
+     "江蘇、浙江、安徽、福建、江西、山東",
+     11
+    ],
+    [
+     "華中",
+     "河南、湖北、湖南",
+     16
+    ],
+    [
+     "華南",
+     "廣東、廣西、海南",
+     6
+    ],
+    [
+     "西南",
+     "重慶、四川、貴州、雲南",
+     25
+    ],
+    [
+     "西北",
+     "內蒙古西部、西藏、陝西、甘肅、青海、寧夏、新疆",
+     30
+    ]
+   ],
+   "as_of": "2018",
+   "src": [
+    "h14"
+   ]
+  },
+  "sources": [
+   {
+    "id": "h1",
+    "title": "113年度中藥材月進口量及各貨品進口量統計表",
+    "publisher": "衛生福利部",
+    "url": "https://www.mohw.gov.tw/dl-95690-ffe59bfc-3d61-4479-ae61-5d6b95b513f6.html",
+    "type": "official",
+    "data_date": "2024"
+   },
+   {
+    "id": "h2",
+    "title": "中藥材進口量統計表（民國100至113年）",
+    "publisher": "衛生福利部",
+    "url": "https://www.mohw.gov.tw/dl-82073-d2a79a94-e2ac-4a8a-95f3-228fc176a503.html",
+    "type": "official",
+    "data_date": "2011至2024"
+   },
+   {
+    "id": "h3",
+    "title": "落實中藥源頭管理 確保民眾用藥安全",
+    "publisher": "衛生福利部",
+    "url": "https://mohw.gov.tw/cp-16-21797-1.html",
+    "type": "official",
+    "data_date": "2014-07-07"
+   },
+   {
+    "id": "h4",
+    "title": "中醫藥年報第十一期第2冊",
+    "publisher": "衛生福利部",
+    "url": "https://www.mohw.gov.tw/dl-81504-f8da950c-17fc-4230-a7c7-1290657b83ab.html",
+    "type": "official",
+    "data_date": "2022-12"
+   },
+   {
+    "id": "h5",
+    "title": "中藥材含異常物質限量基準彙整表",
+    "publisher": "衛生福利部",
+    "url": "https://mohw.gov.tw/dl-91888-aa950b42-b648-4443-b542-5e844968bbf8.html",
+    "type": "official",
+    "data_date": "2024-11-06"
+   },
+   {
+    "id": "h6",
+    "title": "GMP中藥廠名單",
+    "publisher": "衛生福利部",
+    "url": "https://www.mohw.gov.tw/dl-103903-4476f362-3295-476b-a253-a259848e0ac1.html",
+    "type": "official",
+    "data_date": "2026（名單內最晚日期為2026-08-31）"
+   },
+   {
+    "id": "h7",
+    "title": "衛生福利部函：臺灣中藥典第四版修正",
+    "publisher": "衛生福利部",
+    "url": "https://mohw.gov.tw/dl-85338-0c0f7ef4-0962-4f02-aa73-37cac3c0c7d9.html",
+    "type": "official",
+    "data_date": "2022-06-01"
+   },
+   {
+    "id": "h8",
+    "title": "落實中藥材包裝標示、加強原料管理進而落地追蹤",
+    "publisher": "衛生福利部",
+    "url": "https://mohw.gov.tw/cp-16-28113-1.html",
+    "type": "official",
+    "data_date": "2008-10-22"
+   },
+   {
+    "id": "h9",
+    "title": "東部地區中草藥產業發展之現況與展望",
+    "publisher": "花蓮區農業改良場（農業知識入口網）",
+    "url": "https://kmweb.moa.gov.tw/redirect_files.php?id=205194",
+    "type": "official",
+    "data_date": "未標日期（引用文獻最晚為2006年）"
+   },
+   {
+    "id": "h10",
+    "title": "給年輕人一條回鄉的路：崙山部落農產業輔導",
+    "publisher": "農業部",
+    "url": "https://www.moa.gov.tw/ws.php?id=2503786",
+    "type": "official",
+    "data_date": "2015-11"
+   },
+   {
+    "id": "h11",
+    "title": "衛生福利部持續加強中藥品質監控",
+    "publisher": "衛生福利部",
+    "url": "https://mohw.gov.tw/cp-16-9300-1.html",
+    "type": "official",
+    "data_date": "2017-01-23"
+   },
+   {
+    "id": "h12",
+    "title": "基于第四次全国中药资源普查的中国中药资源种类研究",
+    "publisher": "中国中药杂志",
+    "url": "https://search.napstic.cn/literature/periodical/010zgzyzz202413001",
+    "type": "academic",
+    "data_date": "2024"
+   },
+   {
+    "id": "h13",
+    "title": "全产业链协同发力保障用药需求：国务院政策例行吹风会聚焦中药产业高质量发展",
+    "publisher": "中国政府网（新华社）",
+    "url": "https://www.gov.cn/zhengce/202503/content_7014996.htm",
+    "type": "official",
+    "data_date": "2025-03-22"
+   },
+   {
+    "id": "h14",
+    "title": "全国道地药材生产基地建设规划（2018-2025年）",
+    "publisher": "中国国务院公报（农业农村部、药监局、中医药局）",
+    "url": "https://www.gov.cn/gongbao/content/2019/content_5380376.htm",
+    "type": "official",
+    "data_date": "2018年規劃，公報2019年第10號"
+   },
+   {
+    "id": "h15",
+    "title": "关于贯彻落实《中药材生产质量管理规范》的实施意见",
+    "publisher": "甘肃省药监局等四部门",
+    "url": "https://zyygl.gansu.gov.cn/zyygl/c119664/202512/174256351/files/bb15a95510ee483984e8ad8ce31949af.pdf",
+    "type": "official",
+    "data_date": "2022-09-13"
+   },
+   {
+    "id": "h16",
+    "title": "中药材生产质量管理规范",
+    "publisher": "FAOLEX（聯合國糧農組織法規資料庫）",
+    "url": "https://faolex.fao.org/docs/pdf/chn217451.pdf",
+    "type": "law",
+    "data_date": "開啟的文本未載發布日期"
+   },
+   {
+    "id": "h17",
+    "title": "日本における原料生薬の使用量に関する調査報告（4）",
+    "publisher": "生薬学雑誌（J-STAGE）",
+    "url": "https://www.jstage.jst.go.jp/article/jspharm/79/1/79_18/_article/-char/ja",
+    "type": "academic",
+    "data_date": "2021至2022年度"
+   },
+   {
+    "id": "h18",
+    "title": "의약품용 한약재의 수입단계 안전관리",
+    "publisher": "韓國食品醫藥品安全處",
+    "url": "https://www.mfds.go.kr/webzine/201903/sub06.html",
+    "type": "official",
+    "data_date": "2018"
+   },
+   {
+    "id": "h20",
+    "title": "유통 한약재 중 유해성분 조사",
+    "publisher": "釜山廣域市保健環境研究院",
+    "url": "https://www.busan.go.kr/humanframe/theme/ihe/assets/file/20250513busan_research_15.pdf",
+    "type": "official",
+    "data_date": "2024"
+   },
+   {
+    "id": "h21",
+    "title": "香港中藥材標準第七冊序言",
+    "publisher": "香港衞生署中醫藥規管辦公室",
+    "url": "https://www.cmro.gov.hk/hkcmms/vol7/pdf_c/Preface_v7_c.pdf",
+    "type": "official",
+    "data_date": "序言未載出版日期"
+   },
+   {
+    "id": "h22",
+    "title": "Bộ Y tế lo 'chảy máu' dược liệu",
+    "publisher": "VnExpress",
+    "url": "https://vnexpress.net/bo-y-te-lo-chay-mau-duoc-lieu-4813027.html",
+    "type": "media",
+    "data_date": "2024-11-07"
+   },
+   {
+    "id": "h23",
+    "title": "Import Alert 54-10",
+    "publisher": "美國食品藥物管理局（FDA）",
+    "url": "https://www.accessdata.fda.gov/cms_ia/importalert_141.html",
+    "type": "official",
+    "data_date": "2020-12-10"
+   },
+   {
+    "id": "h24",
+    "title": "Herbal medicinal products: questions and answers",
+    "publisher": "歐洲藥品管理局（EMA）",
+    "url": "https://www.ema.europa.eu/en/human-regulatory-overview/herbal-medicinal-products/herbal-medicinal-products-questions-answers",
+    "type": "official",
+    "data_date": "現行頁面，2026-12讀取版本"
+   },
+   {
+    "id": "h25",
+    "title": "Animal and plant ingredients in traditional medicine",
+    "publisher": "加拿大政府",
+    "url": "https://www.canada.ca/en/environment-climate-change/services/convention-international-trade-endangered-species/publications/animal-plant-ingredients-traditional-medicine.html",
+    "type": "official",
+    "data_date": "2017-06-12"
+   },
+   {
+    "id": "h26",
+    "title": "China removes pangolin scale from list of official medicines",
+    "publisher": "英國自然史博物館",
+    "url": "https://www.nhm.ac.uk/discover/news/2020/june/china-removes-pangolin-scale-from-list-of-official-medicines.html",
+    "type": "media",
+    "data_date": "2020-06"
+   },
+   {
+    "id": "h27",
+    "title": "中草藥標準品（Ferulic Acid、Ligustilide）之研究與開發及檢驗技術之研究（二）",
+    "publisher": "中醫藥年報（衛生福利部）",
+    "url": "https://www.mohw.gov.tw/dl-28712-0c3886d9-7604-4508-8e0a-e9ceb6577697.html",
+    "type": "academic",
+    "data_date": "2008"
+   },
+   {
+    "id": "h29",
+    "title": "中藥材邊境查驗品項增為16項",
+    "publisher": "衛生福利部",
+    "url": "https://mohw.gov.tw/cp-16-20751-1.html",
+    "type": "official",
+    "data_date": "2015-04-29"
+   },
+   {
+    "id": "h30",
+    "title": "得供食品原料使用之中藥材品項及其產品屬性認定基準（草案）",
+    "publisher": "衛生福利部",
+    "url": "https://www.mohw.gov.tw/dl-99974-a3cc8742-616e-4a2b-baf8-4d3933766551.html",
+    "type": "official",
+    "data_date": "2026-04"
+   },
+   {
+    "id": "h31",
+    "title": "香港中藥材標準：黃連",
+    "publisher": "香港衞生署",
+    "url": "https://www.cmro.gov.hk/hkcmms/vol2/pdf_c/Rhizoma_Coptidis_v2_c.pdf",
+    "type": "official",
+    "data_date": ""
+   },
+   {
+    "id": "h32",
+    "title": "香港中藥材標準：Radix Notoginseng（三七）",
+    "publisher": "香港衞生署",
+    "url": "https://www.cmro.gov.hk/hkcmms/vol1/pdf_e/Radix_Notoginseng_v1_e.pdf",
+    "type": "official",
+    "data_date": ""
+   },
+   {
+    "id": "h33",
+    "title": "香港中藥材標準：Bulbus Fritillariae Thunbergii（浙貝母）",
+    "publisher": "香港衞生署",
+    "url": "https://cmro.gov.hk/hkcmms/vol3/pdf_e/Bulbus_Fritillariae_Thunbergii_v3_e.pdf",
+    "type": "official",
+    "data_date": ""
+   },
+   {
+    "id": "h34",
+    "title": "飲片與炮製藥材鑑別指南",
+    "publisher": "衛生福利部中醫藥司",
+    "url": "https://www.mohw.gov.tw/dl-101540-51a2f507-9f42-483e-9d22-dc1f823536a5.html",
+    "type": "official",
+    "data_date": "2014-10"
+   },
+   {
+    "id": "h35",
+    "title": "「中國當歸之鄉」迎來新變化",
+    "publisher": "新華網",
+    "url": "https://www.news.cn/local/20250505/e4a91414e1474f2fb927d1a51219ca04/c.html",
+    "type": "media",
+    "data_date": "2025-05-05"
+   },
+   {
+    "id": "h36",
+    "title": "雲南文山：一株三七如何撐起全國九成市場",
+    "publisher": "中國新聞網",
+    "url": "https://www.chinanews.com.cn/cj/2026/09-04/10690215.shtml",
+    "type": "media",
+    "data_date": "2026-09-04"
+   }
+  ],
+  "missing": [
+   "台灣中藥材的進口金額、國產占總用量的比例，以及目前全台種植面積，都沒有找到。",
+   "邊境查驗品項最新只查到2015年的公告。",
+   "韓國的國產和進口比例，同一篇研究前後數字對不起來，所以沒有列。",
+   "《華盛頓公約》的附錄等級取自2017年的說明，最新附錄沒有讀到。"
+  ]
+ },
+ "devices": {
+  "devices": [
+   {
+    "name": "針灸針",
+    "what": "扎入穴位用的細針，現在多為一次性無菌針。",
+    "iso": "ISO 17218:2014",
+    "src": [
+     "v11"
+    ]
+   },
+   {
+    "name": "電針機",
+    "what": "把微弱電流接到針上的刺激器。",
+    "iso": "ISO 24571:2022（電針刺激器）；ISO 20487:2019（通電用針的測試方法）",
+    "src": [
+     "v11",
+     "v28"
+    ]
+   },
+   {
+    "name": "雷射針灸儀",
+    "what": "用雷射光照射穴位的儀器，不扎針。",
+    "iso": "ISO 22466:2021",
+    "src": [
+     "v11"
+    ]
+   },
+   {
+    "name": "拔罐器",
+    "what": "讓罐內形成負壓、吸在皮膚上的器具，有抽氣式和玻璃罐等。",
+    "iso": "ISO 19611:2017（抽氣罐）；ISO 22213:2020（玻璃罐）；ISO 5227:2022（安全控制）",
+    "src": [
+     "v11"
+    ]
+   },
+   {
+    "name": "艾灸器與艾條",
+    "what": "艾條是燃燒用的艾草製品。艾灸器是固定或加熱艾材的器具。",
+    "iso": "ISO 18666:2021（艾灸器具）；ISO 21366:2026（無煙）；ISO 21292:2020（電熱式）",
+    "src": [
+     "v11"
+    ]
+   },
+   {
+    "name": "刮痧板",
+    "what": "在皮膚上刮拭用的板狀器具。",
+    "iso": "ISO 20308:2017",
+    "src": [
+     "v11"
+    ]
+   },
+   {
+    "name": "皮內針",
+    "what": "留在皮膚淺層的短針。",
+    "iso": "ISO 18746:2016",
+    "src": [
+     "v11"
+    ]
+   },
+   {
+    "name": "耳穴貼與穴位磁貼",
+    "what": "貼在耳朵或穴位上的貼片。ISO有標準的是一次性穴位磁貼。",
+    "iso": "ISO 22587:2023（穴位磁貼）",
+    "src": [
+     "v11"
+    ]
+   },
+   {
+    "name": "三稜針",
+    "what": "針尖有三個稜面的針。",
+    "iso": "ISO 6559:2024",
+    "src": [
+     "v11"
+    ]
+   },
+   {
+    "name": "皮膚針（梅花針、滾針）",
+    "what": "多支短針組成，輕叩或滾過皮膚表面。",
+    "iso": "ISO 23958-1:2022（叩刺式）；ISO 23958-2:2022（滾輪式）",
+    "src": [
+     "v11"
+    ]
+   },
+   {
+    "name": "針刀",
+    "what": "針和小刀結合的器具。",
+    "iso": "標準制定中",
+    "src": [
+     "v11"
+    ]
+   },
+   {
+    "name": "埋線針",
+    "what": "把線材送進穴位用的針。",
+    "iso": "ISO 22236:2020",
+    "src": [
+     "v11"
+    ]
+   },
+   {
+    "name": "脈診儀",
+    "what": "用感測器記錄手腕脈搏波形的儀器。",
+    "iso": "ISO 18615-1:2026；ISO 19614:2017（感測器）",
+    "src": [
+     "v11"
+    ]
+   },
+   {
+    "name": "舌診儀",
+    "what": "在固定光源下拍攝和分析舌頭影像的系統。",
+    "iso": "ISO 20498-1:2019；ISO 20498-2:2017（光源環境）",
+    "src": [
+     "v11"
+    ]
+   },
+   {
+    "name": "紅外線灸療儀",
+    "what": "以紅外線模擬艾灸的儀器。一般紅外線燈和TDP燈不一定適用這項標準。",
+    "iso": "ISO 20493:2018",
+    "src": [
+     "v11"
+    ]
+   },
+   {
+    "name": "煎藥機",
+    "what": "把中藥加水煎煮成藥液的機器。",
+    "iso": "ISO 18665:2022",
+    "src": [
+     "v11"
+    ]
+   }
+  ],
+  "sections": [
+   {
+    "title": "台灣怎麼管",
+    "items": [
+     {
+      "text": "醫療器材管理法在2021年5月1日上路。醫療器材從此有自己的專法，不再併在藥事法裡。",
+      "as_of": "2021-05-01",
+      "src": [
+       "v3"
+      ]
+     },
+     {
+      "text": "醫療器材依風險分三級。第一等級是低風險，第二等級是中風險，第三等級是高風險。",
+      "as_of": "2023-08-22",
+      "src": [
+       "v2"
+      ]
+     },
+     {
+      "text": "製造或輸入前，要先向衛福部申請查驗登記，拿到許可證。公告的部分品項改用登錄方式。",
+      "as_of": "2021-05-01",
+      "src": [
+       "v1",
+       "v3"
+      ]
+     },
+     {
+      "text": "製造廠要建立品質管理系統，檢查合格並取得製造許可後才能生產。公告免除的品項例外。",
+      "as_of": "2021-05-01",
+      "src": [
+       "v1"
+      ]
+     },
+     {
+      "text": "許可證一次最長五年，到期要申請展延。沒有許可證就製造或輸入來販賣，可處三年以下有期徒刑、拘役，或科或併科一千萬元以下罰金。",
+      "as_of": "2021-05-01",
+      "src": [
+       "v1"
+      ]
+     },
+     {
+      "text": "功能或用途不在分級附表範圍內的器材，原則上先當第三等級管理。國內已有類似品的，可依類似品的等級。",
+      "as_of": "2023-08-22",
+      "src": [
+       "v2"
+      ]
+     },
+     {
+      "text": "艾草溫罐和溫灸屬於醫療行為，要由中醫師執行或在中醫師指示下進行。這講的是誰能做，不是器具的分級。",
+      "as_of": "2026-04-30",
+      "src": [
+       "v10"
+      ]
+     }
+    ]
+   },
+   {
+    "title": "台灣的針灸針從哪裡來",
+    "items": [
+     {
+      "text": "食藥署2016年查到24張有效的滅菌針灸針許可證，抽驗了其中23張。",
+      "as_of": "2016",
+      "src": [
+       "v5"
+      ]
+     },
+     {
+      "text": "抽到的56件裡，台灣製26件，中國大陸製25件，其他國家5件。這是抽驗件數，不能當成市場占有率。",
+      "as_of": "2016",
+      "src": [
+       "v5",
+       "v4"
+      ]
+     },
+     {
+      "text": "政府的許可證代碼表中有針灸針列在「衛部醫器陸輸字」之下。「陸輸」表示從中國大陸輸入。",
+      "as_of": "",
+      "src": [
+       "v7",
+       "v4"
+      ]
+     },
+     {
+      "text": "一份政府委託研究提到，當時國內約有11家通過GMP的針灸針製造廠。這是舊資料，現況要另外查。",
+      "as_of": "約2008",
+      "src": [
+       "v35"
+      ]
+     }
+    ]
+   },
+   {
+    "title": "日本和韓國的數字",
+    "items": [
+     {
+      "text": "日本2025年輸入針灸用器具約24.1億日圓，其中從中國輸入約21.0億日圓，換算約占87%。",
+      "as_of": "2025",
+      "src": [
+       "v13"
+      ]
+     },
+     {
+      "text": "日本同年的其他主要來源是德國約2.0億日圓、韓國約4,900萬日圓、法國約2,800萬日圓、英國約1,300萬日圓。",
+      "as_of": "2025",
+      "src": [
+       "v13"
+      ]
+     },
+     {
+      "text": "日本自己也生產針灸用器具。2023年生產額約66.1億日圓，比2022年的約91.5億日圓少。",
+      "as_of": "2023",
+      "src": [
+       "v14"
+      ]
+     },
+     {
+      "text": "日本厚生勞動省提醒，這項調查以國內生產為主，進出口數字不適合拿來分析整體貿易。",
+      "as_of": "2026-12-23",
+      "src": [
+       "v15"
+      ]
+     },
+     {
+      "text": "韓國一篇論文整理，十項代表性韓醫器材在2021年生產約573億韓元，約占全國醫療器材生產額的0.4%。針只是其中一項，沒有單獨數字。",
+      "as_of": "2021",
+      "src": [
+       "v29"
+      ]
+     }
+    ]
+   },
+   {
+    "title": "國際標準",
+    "items": [
+     {
+      "text": "ISO的傳統醫學委員會（ISO/TC 249）已出版155項標準，另有63項制定中。155項包含更新版，也包含藥材，不全是器材。秘書處設在中國。",
+      "as_of": "",
+      "src": [
+       "v12"
+      ]
+     },
+     {
+      "text": "無菌針灸針的現行版是ISO 17218:2014，新版已進入最後草案階段。",
+      "as_of": "",
+      "src": [
+       "v11"
+      ]
+     },
+     {
+      "text": "2026年出版的器材標準有脈診儀第一部分、無煙艾灸器具，以及貼在皮膚上的穴位電刺激器。",
+      "as_of": "2026",
+      "src": [
+       "v11"
+      ]
+     },
+     {
+      "text": "針刀和針灸針安全控制的標準還在制定中。",
+      "as_of": "",
+      "src": [
+       "v11"
+      ]
+     }
+    ]
+   },
+   {
+    "title": "使用安全",
+    "items": [
+     {
+      "text": "2016年抽驗的56件滅菌針灸針，無菌試驗全部合格。另有12件產品的標示不符規定，業者被要求回收改正。",
+      "as_of": "2016",
+      "src": [
+       "v4"
+      ]
+     },
+     {
+      "text": "2010年公布的一次調查抽驗14件，有1件輸入品的無菌試驗不合格，已通知地方衛生局處理。",
+      "as_of": "2010-10-06",
+      "src": [
+       "v6"
+      ]
+     },
+     {
+      "text": "食藥署提醒，滅菌不完全，或運送、保存不當，都可能讓針受到汙染。使用前要看包裝是否完整、標示是否齊全。",
+      "as_of": "2016",
+      "src": [
+       "v4"
+      ]
+     },
+     {
+      "text": "衛福部2020年公布單次使用醫材的管理政策。標示單次使用，又用在血管內或長時間接觸血液的器材，不可重新處理再用。這項政策針對醫院，不是專為針灸針訂的。",
+      "as_of": "2020-11-04",
+      "src": [
+       "v8"
+      ]
+     },
+     {
+      "text": "台灣100年度中醫醫院評鑑基準要求，門診、病房和護理站要有安全裝感染性廢棄物和廢針的容器。",
+      "as_of": "2011",
+      "src": [
+       "v9"
+      ]
+     },
+     {
+      "text": "香港衞生署說，臨床上多用一次性針具。如果用可重複使用的針，必須嚴格消毒。",
+      "as_of": "",
+      "src": [
+       "v32"
+      ]
+     },
+     {
+      "text": "一項研究用電子顯微鏡看兩個品牌的一次性針，發現有些針尖不平整或有金屬碎屑。作者認為品質管制還要加強。",
+      "as_of": "2014",
+      "src": [
+       "v34"
+      ]
+     },
+     {
+      "text": "世界衛生組織在2021年出版針灸執業基準，內容包括基本設施和安全執業的重點。",
+      "as_of": "2021-05-16",
+      "src": [
+       "v33"
+      ]
+     }
+    ]
+   },
+   {
+    "title": "怎麼查一件器材是否合法",
+    "items": [
+     {
+      "text": "先看標籤。依法要寫品名、許可證字號或登錄字號、製造業者名稱和地址、批號，以及製造日期和有效期間或保存期限。",
+      "as_of": "2021-05-01",
+      "src": [
+       "v1"
+      ]
+     },
+     {
+      "text": "記下許可證字號，再到食品藥物管理署網站的許可證資料庫核對。",
+      "as_of": "2014-02-28",
+      "src": [
+       "v36"
+      ]
+     },
+     {
+      "text": "不確定某樣東西屬於哪一級，民眾也可以填查詢單並繳費，向衛福部查詢。",
+      "as_of": "2023-08-22",
+      "src": [
+       "v2"
+      ]
+     }
+    ]
+   }
+  ],
+  "rules": [
+   {
+    "id": "tw",
+    "place": "台灣",
+    "text": "製造或輸入前要取得許可證，公告品項改用登錄。風險分三級。",
+    "src": [
+     "v1",
+     "v2"
+    ]
+   },
+   {
+    "id": "cn",
+    "place": "中國大陸",
+    "text": "針灸針有強制性國家標準GB 2024-2016，2018年7月1日實施。分類目錄把一次性三稜針列第二類，非無菌的列第一類。電子灸療儀曾被界定為第二類。",
+    "src": [
+     "v18",
+     "v19",
+     "v20"
+    ]
+   },
+   {
+    "id": "hk",
+    "place": "香港",
+    "text": "針灸針在衞生署的分級範例中屬第II級。目前的表列制度是自願性質，政府正在草擬醫療儀器條例草案。",
+    "src": [
+     "v30",
+     "v31"
+    ]
+   },
+   {
+    "id": "kr",
+    "place": "韓國",
+    "text": "電針刺激器列為第2級。一篇2024年的論文說，代表性韓醫器材多屬第1到第2級。",
+    "src": [
+     "v28",
+     "v29"
+    ]
+   },
+   {
+    "id": "jp",
+    "place": "日本",
+    "text": "單次使用毫針和滅菌針都屬第II類，認證基準引用JIS T 9301:2016。",
+    "src": [
+     "v17"
+    ]
+   },
+   {
+    "id": "us",
+    "place": "美國",
+    "text": "針灸針屬第II類，須標示單次使用，並符合無菌和生物相容性要求。單次使用針免上市前通知，電針刺激器則走510(k)。",
+    "src": [
+     "v21",
+     "v22",
+     "v23"
+    ]
+   },
+   {
+    "id": "au",
+    "place": "澳洲",
+    "text": "治療用品登記冊（ARTG）中有一次性針灸針的登記項目，列為第IIa類。",
+    "src": [
+     "v26"
+    ]
+   },
+   {
+    "id": "eu",
+    "place": "歐盟",
+    "text": "分類指引把短時間侵入人體的器材原則上列為IIa類，電針也舉例為IIa類。讀到的部分沒有直接點名針灸針。",
+    "src": [
+     "v25"
+    ]
+   }
+  ],
+  "needles": {
+   "rows": [
+    [
+     "台灣",
+     26
+    ],
+    [
+     "中國大陸",
+     25
+    ],
+    [
+     "韓國",
+     3
+    ],
+    [
+     "越南",
+     1
+    ],
+    [
+     "日本",
+     1
+    ]
+   ],
+   "as_of": "2016",
+   "src": [
+    "v5"
+   ]
+  },
+  "sources": [
+   {
+    "id": "v1",
+    "title": "醫療器材管理法",
+    "publisher": "全國法規資料庫（法務部）",
+    "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=L0030106",
+    "type": "law",
+    "data_date": "2021-05-01"
+   },
+   {
+    "id": "v2",
+    "title": "醫療器材分類分級管理辦法",
+    "publisher": "全國法規資料庫（法務部）",
+    "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=L0030120",
+    "type": "law",
+    "data_date": "2023-08-22"
+   },
+   {
+    "id": "v3",
+    "title": "「醫療器材管理法」110年5月1日正式上路",
+    "publisher": "衛生福利部",
+    "url": "https://www.mohw.gov.tw/cp-16-59443-1.html",
+    "type": "official",
+    "data_date": "2021-05-01"
+   },
+   {
+    "id": "v4",
+    "title": "105年度市售滅菌針灸針無菌性監測（新聞稿）",
+    "publisher": "衛生福利部",
+    "url": "https://mohw.gov.tw/cp-16-9561-1.html",
+    "type": "official",
+    "data_date": "2016"
+   },
+   {
+    "id": "v5",
+    "title": "食品藥物研究年報第八期：市售滅菌針灸針之無菌性監測",
+    "publisher": "衛生福利部食品藥物管理署",
+    "url": "https://www.fda.gov.tw/tc/includes/GetFile.ashx?id=f636694170232932610",
+    "type": "official",
+    "data_date": "2016"
+   },
+   {
+    "id": "v6",
+    "title": "針灸針之無菌性檢驗調查",
+    "publisher": "衛生福利部",
+    "url": "https://www.mohw.gov.tw/cp-16-26088-1.html",
+    "type": "official",
+    "data_date": "2010-10-06"
+   },
+   {
+    "id": "v7",
+    "title": "臺灣食藥署醫療器材許可證（TW Core IG v0.2.0 代碼表）",
+    "publisher": "衛生福利部",
+    "url": "https://twcore.mohw.gov.tw/ig/twcore/0.2.0/CodeSystem-medication-device-fda-tw.html",
+    "type": "official",
+    "data_date": ""
+   },
+   {
+    "id": "v8",
+    "title": "衛福部發布仿單標示單次使用醫材管理政策及作業指引",
+    "publisher": "衛生福利部",
+    "url": "https://www.mohw.gov.tw/cp-4625-56273-1.html",
+    "type": "official",
+    "data_date": "2020-11-04"
+   },
+   {
+    "id": "v9",
+    "title": "中醫醫院暨醫院附設中醫部門評鑑基準說明（100年度）",
+    "publisher": "衛生福利部",
+    "url": "https://www.mohw.gov.tw/dl-9729-85ec922d-c6ac-4f3c-839c-c56514af06ba.html",
+    "type": "official",
+    "data_date": "2010-10-28"
+   },
+   {
+    "id": "v10",
+    "title": "衛福部認定艾草溫罐屬醫療行為",
+    "publisher": "公視新聞網",
+    "url": "https://news.pts.org.tw/article/806206",
+    "type": "media",
+    "data_date": "2026-04-30"
+   },
+   {
+    "id": "v11",
+    "title": "ISO/TC 249/SC 1 標準目錄",
+    "publisher": "ISO",
+    "url": "https://www.iso.org/contents/data/committee/10/89/10892726/x/catalogue/p/1/u/0/w/0/d/0",
+    "type": "standard",
+    "data_date": ""
+   },
+   {
+    "id": "v12",
+    "title": "ISO/TC 249 Traditional medicine 委員會頁",
+    "publisher": "ISO",
+    "url": "https://www.iso.org/committee/598435.html",
+    "type": "standard",
+    "data_date": ""
+   },
+   {
+    "id": "v13",
+    "title": "令和7年薬事工業生産動態統計 第19表 医療機器類別名称別主要国・地域別輸入金額",
+    "publisher": "日本厚生勞動省（e-Stat）",
+    "url": "https://www.e-stat.go.jp/stat-search/file-download?statInfId=000040549615&fileKind=1",
+    "type": "official",
+    "data_date": "2025"
+   },
+   {
+    "id": "v14",
+    "title": "令和5年薬事工業生産動態統計年報",
+    "publisher": "日本厚生勞動省",
+    "url": "https://www.mhlw.go.jp/toukei/list/dl/105-1c_r05.pdf",
+    "type": "official",
+    "data_date": "2023"
+   },
+   {
+    "id": "v15",
+    "title": "令和7年薬事工業生産動態統計年報（發布說明）",
+    "publisher": "日本厚生勞動省",
+    "url": "https://www.mhlw.go.jp/stf/newpage_78062.html",
+    "type": "official",
+    "data_date": "2026-12-23"
+   },
+   {
+    "id": "v17",
+    "title": "医療機器基準等情報：認証基準 別表3-138 単回使用毫鍼等",
+    "publisher": "PMDA",
+    "url": "https://www.std.pmda.go.jp/scripts/stdDB/kijyun/stdDB_kijyun_resr.cgi?Sig=1&kjn_betsunum=3&kjn_no_parm=138&kjn=ninsyou&ID=1300138",
+    "type": "official",
+    "data_date": ""
+   },
+   {
+    "id": "v18",
+    "title": "GB 2024-2016 针灸针",
+    "publisher": "全國標準信息公共服務平台（中國國家市場監督管理總局）",
+    "url": "https://std.samr.gov.cn/gb/search/gbDetailed?id=71F772D810D7D3A7E05397BE0A0AB82A",
+    "type": "standard",
+    "data_date": "2018-07-01"
+   },
+   {
+    "id": "v19",
+    "title": "國家藥監局公告2020年第147號（醫療器械分類目錄調整，摘錄）",
+    "publisher": "香港工業貿易署轉載",
+    "url": "https://www.tid.gov.hk/english/aboutus/tradecircular/cic/asia/2021/files/ci202114a.pdf",
+    "type": "official",
+    "data_date": "2020-12-18"
+   },
+   {
+    "id": "v20",
+    "title": "2023年第三次醫療器械產品分類界定結果彙總",
+    "publisher": "北京市藥品監督管理局",
+    "url": "https://yjj.beijing.gov.cn/yjj/ztzl48/ylqxjgfwzn/twzdsjzl24/436268418/index.html",
+    "type": "official",
+    "data_date": "2023"
+   },
+   {
+    "id": "v21",
+    "title": "21 CFR 880.5580 Acupuncture needle",
+    "publisher": "美國 eCFR",
+    "url": "https://www.ecfr.gov/current/title-21/chapter-I/subchapter-H/part-880/subpart-F/section-880.5580",
+    "type": "law",
+    "data_date": "2019"
+   },
+   {
+    "id": "v22",
+    "title": "Product Classification MQX",
+    "publisher": "美國 FDA",
+    "url": "https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpcd/classification.cfm?id=MQX",
+    "type": "official",
+    "data_date": ""
+   },
+   {
+    "id": "v23",
+    "title": "Product Classification BWK",
+    "publisher": "美國 FDA",
+    "url": "https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfPCD/classification.cfm?id=BWK",
+    "type": "official",
+    "data_date": ""
+   },
+   {
+    "id": "v25",
+    "title": "MDCG 2021-24 Guidance on classification of medical devices",
+    "publisher": "歐盟執委會",
+    "url": "https://health.ec.europa.eu/document/download/cbb19821-a517-4e13-bf87-fdc6ddd1782e_en",
+    "type": "official",
+    "data_date": "2021-10"
+   },
+   {
+    "id": "v26",
+    "title": "ARTG 202367 Needle, acupuncture, single-use",
+    "publisher": "澳洲 TGA",
+    "url": "https://www.tga.gov.au/resources/artg/202367",
+    "type": "official",
+    "data_date": ""
+   },
+   {
+    "id": "v28",
+    "title": "의료기기 품목 및 품목별 등급에 관한 규정",
+    "publisher": "韓國食品醫藥品安全處（國家法令資訊中心）",
+    "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=162325959",
+    "type": "law",
+    "data_date": ""
+   },
+   {
+    "id": "v29",
+    "title": "의료기기 허가·신고·심사 등에 관한 규정 변화와 전망: 한의 의료기기 중심으로",
+    "publisher": "대한예방한의학회지 28(1)",
+    "url": "https://koreascience.kr/article/JAKO202414257295914.pdf",
+    "type": "academic",
+    "data_date": "2021"
+   },
+   {
+    "id": "v30",
+    "title": "Classified Examples of General Medical Devices",
+    "publisher": "香港衞生署醫療儀器科",
+    "url": "https://www.mdd.gov.hk/en/mdacs/classified-examples-of-medical-devices/classified-examples-of-general-medical-devices/index.html",
+    "type": "official",
+    "data_date": ""
+   },
+   {
+    "id": "v31",
+    "title": "LCQ12: Medical device administrative control system",
+    "publisher": "香港特別行政區政府新聞公報",
+    "url": "https://www.info.gov.hk/gia/general/202611/11/P2026111100272.htm",
+    "type": "official",
+    "data_date": "2026-10"
+   },
+   {
+    "id": "v32",
+    "title": "安全使用針灸（專題文章）",
+    "publisher": "香港衞生署中醫藥規管辦公室",
+    "url": "https://www.cmro.gov.hk/files/b5/useful_information/public_health/feature_articles/Safe_Application_of_Acupuncture.pdf",
+    "type": "official",
+    "data_date": ""
+   },
+   {
+    "id": "v33",
+    "title": "WHO benchmarks for the practice of acupuncture",
+    "publisher": "世界衛生組織",
+    "url": "https://who.int/publications/i/item/978-92-4-001688-0",
+    "type": "who",
+    "data_date": "2021-05-16"
+   },
+   {
+    "id": "v34",
+    "title": "Examination of surface conditions and other physical properties of commonly used stainless steel acupuncture needles",
+    "publisher": "PubMed",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/24522003/",
+    "type": "academic",
+    "data_date": "2014"
+   },
+   {
+    "id": "v35",
+    "title": "中醫藥年報第29期第1冊：中醫現代化策略研究（CCMP96-TP-203）",
+    "publisher": "衛生福利部（原中醫藥委員會）",
+    "url": "https://mohw.gov.tw/dl-28055-a54ac3e7-7f62-4bf0-a0cd-9061d7d8c758.html",
+    "type": "academic",
+    "data_date": "約2008"
+   },
+   {
+    "id": "v36",
+    "title": "合法醫療器材與許可證查詢說明",
+    "publisher": "衛生福利部",
+    "url": "https://www.mohw.gov.tw/fp-16-22352-1.html",
+    "type": "official",
+    "data_date": "2014-02-28"
+   }
+  ],
+  "missing": [
+   "台灣各項中醫器材的分級和代碼沒有查到，因為分級附表不開放程式讀取。艾灸、拔罐和刮痧用具在台灣算不算醫療器材，也沒有確認。",
+   "台灣針灸針的進口金額沒有找到。產地分布只有2016年的抽驗資料。",
+   "中國大陸的針灸針產量和出口量，只看到新聞標題，沒有讀到可信來源。"
+  ]
+ }
+}
