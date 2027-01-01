@@ -45,7 +45,7 @@ nav .brand{font-size:22px;flex:1 0 auto}
 .cols{display:grid;gap:28px 40px}@media(min-width:760px){.cols{grid-template-columns:repeat(auto-fit,minmax(280px,1fr))}}
 .items li{padding:11px 0;border-top:1px solid var(--line)}.items li:first-child{border-top:0}
 .cel .items li,.cel .groups li{border-color:color-mix(in srgb,var(--cel2) 30%,transparent)}
-.meta{display:inline;color:var(--soft);font-size:14px;white-space:normal}.meta a,.meta button{display:inline-block;padding:0 5px;color:var(--link);background:none;border:0;font:inherit;text-decoration:underline;cursor:pointer}
+.meta{display:inline;color:var(--soft);font-size:14px;white-space:normal}.meta a,.ref{display:inline-block;padding:0 5px;color:var(--link);background:none;border:0;font:inherit;text-decoration:underline;cursor:pointer}
 .hist li{display:grid;grid-template-columns:5em minmax(0,1fr);gap:12px}.hist b{font:700 20px/1.5 var(--kai);color:var(--link)}
 .head{background:var(--wood);color:#fff}.head h1{display:inline-block;background:var(--paper);color:#2a1210;padding:8px 22px;border-radius:3px;box-shadow:0 0 0 3px #c48d25}.head p{margin-top:8px;font-size:18px}.head .term{font-size:16px;opacity:.92}
 .nums{display:grid;gap:20px 32px;grid-template-columns:repeat(auto-fit,minmax(min(100%,210px),1fr))}.nums strong{display:block;font:700 clamp(32px,5vw,44px)/1.15 var(--kai)}.nums strong span{font-size:.5em;margin-inline-start:4px}
@@ -54,7 +54,7 @@ input,select{font:inherit;font-size:16px;min-height:46px;padding:6px 12px;border
 label{display:grid;gap:4px;font-size:15px}.tools{display:flex;flex-wrap:wrap;gap:14px;align-items:end;margin-bottom:18px}
 table{width:100%;border-collapse:collapse;font-size:16px;line-height:1.55}th,td{text-align:start;vertical-align:top;padding:12px 14px 12px 0;border-top:1px solid var(--line)}thead th{border-top:0;color:var(--soft);font-weight:600;font-size:15px}
 .cel th,.cel td{border-color:color-mix(in srgb,var(--cel2) 30%,transparent)}
-th a{font:700 20px/1.3 var(--kai)}
+th a{white-space:nowrap;font:700 20px/1.3 var(--kai)}
 .pair td,.pair th{width:42%}.pair tr>*:first-child{width:16%;color:var(--soft);font-weight:600}
 .bars li{display:grid;grid-template-columns:4.2em minmax(0,1fr) 3em;gap:10px;align-items:center;padding:3px 0}.bars div{height:20px}.bars i{display:block;height:100%;background:light-dark(#8f2519,#e0705b);border-radius:0 3px 3px 0;min-width:2px}.bars b{text-align:end;font-variant-numeric:tabular-nums}
 @media(min-width:900px){.bars{columns:2;column-gap:48px}.bars li{break-inside:avoid}}

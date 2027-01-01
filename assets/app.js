@@ -23,7 +23,7 @@ const ext = (u, t) => safe(u) ? `<a href="${safe(u)}" target="_blank" rel="noope
 const cite = (ids, S) => ids.map(id => {
   const i = S.findIndex(s => s.id === id), s = S[i];
   const t = `來源${i + 1}：${s.publisher}，${s.title}`;
-  return safe(s.url) ? `<a href="${safe(s.url)}" target="_blank" rel="noopener" title="${esc(t)}" aria-label="${esc(t)}">[${i + 1}]</a>` : `<button type="button" data-go="src" data-c="${S.cid || ''}" title="${esc(t)}" aria-label="${esc(t)}">[${i + 1}]</button>`;
+  return safe(s.url) ? `<a href="${safe(s.url)}" target="_blank" rel="noopener" title="${esc(t)}" aria-label="${esc(t)}">[${i + 1}]</a>` : `<button type="button" class="ref" data-go="src" data-c="${S.cid || ''}" title="${esc(t)}" aria-label="${esc(t)}">[${i + 1}]</button>`;
 }).join('');
 const meta = (x, S) => `<span class="meta">${x.as_of ? '（' + date(x.as_of) + '）' : ''}${cite(x.src, S)}</span>`;
 const items = (a, S) => `<ul class="items">${a.map(x => `<li>${esc(x.text)}${meta(x, S)}</li>`).join('')}</ul>`;
@@ -65,7 +65,7 @@ compare() {
 practitioners() {
   return `<section class="band"><h1>中醫師</h1><p>各地對「中醫師」的定義不同：有的只算在執業的人，有的算累計執照數，有的只算會針灸的醫師。看數字時請連同說明一起看，不能直接比大小。</p>
 <table class="stack"><thead><tr><th>國家和地區</th><th>主要人數</th><th>怎麼算的</th><th>日期和來源</th></tr></thead><tbody>${C.map(c => {
-    const p = primary(c).filter(n => !['clinics', 'hospitals'].includes(n.key));
+    const p = primary(c).filter(n => !/[家間]/.test(n.unit));
     return p.length ? p.map((n, i) => `<tr><th>${link(c)}</th><td data-l="人數"><span><b>${fmt(n.value)}</b> ${esc(n.unit)}<br>${esc(n.label_zh)}</span></td><td data-l="怎麼算的">${esc(n.note)}</td><td data-l="日期來源"><span>${date(n.as_of)} ${cite(n.src, c.sources)}</span></td></tr>`).join('') : `<tr><th>${link(c)}</th><td data-l="人數">沒有找到全國總人數</td><td data-l="怎麼算的"></td><td data-l="日期來源"></td></tr>`;
   }).join('')}</tbody></table></section>
 <section class="band cel"><h2>怎麼查執照</h2><ul class="groups">${C.map(c => `<li><div><h3>${link(c)}</h3></div><div>${c.check_licence ? `<p>${ext(c.check_licence.url, c.check_licence.name_zh)}</p><p>${esc(c.check_licence.how)}<span class="meta">${cite(c.check_licence.src, c.sources)}</span></p>` : '<p>沒有找到民眾可以用的公開查詢頁。</p>'}</div></li>`).join('')}</ul></section>
