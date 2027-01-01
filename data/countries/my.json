@@ -55,10 +55,10 @@
     ]
    },
    {
-    "text": "據衛生部官員向媒體說明，無註冊執業初犯最高罰3萬令吉或監禁兩年，或兩者並罰；再犯最高罰5萬令吉或監禁三年。",
-    "as_of": "2025-02-28",
+    "text": "第775號法令第25條規定，沒有註冊就執業，初犯最高罰3萬令吉或監禁兩年，或兩者並罰；再犯最高罰5萬令吉或監禁三年，或兩者並罰。",
+    "as_of": "2016",
     "src": [
-     "s14"
+     "s20"
     ]
    },
    {
@@ -179,18 +179,17 @@
   ],
   "clinics": [
    {
-    "text": "現行法律管的是執業者，沒有專門規管私人中醫處所的法律。衛生部2024年推出設施與服務指南，屬於自願遵守。",
-    "as_of": "2025-11-10",
+    "text": "衛生部說明，目前不管傳統與輔助醫學的場所，場所不必向衛生部登記或領牌。衛生部另有設施與服務指南。",
+    "as_of": "2025",
     "src": [
-     "s13"
+     "s3"
     ]
    },
    {
-    "text": "衛生部在2025年10月29日至11月28日就規管私人傳統與輔助醫學設施諮詢公眾。報導指構想是所有私人處所都要領牌，並符合場地、設備和衛生的最低標準，當時仍在起草前階段。",
+    "text": "衛生部在2025年10月29日至11月28日，就規管私人傳統與輔助醫學設施諮詢公眾。之後的進度沒有查到。",
     "as_of": "2025-11-28",
     "src": [
-     "s12",
-     "s13"
+     "s12"
     ]
    },
    {
@@ -204,17 +203,6 @@
   ]
  },
  "numbers": [
-  {
-   "key": "other",
-   "label_zh": "已註冊的傳統與輔助醫學執業者（七個領域合計）",
-   "value": 17000,
-   "unit": "人",
-   "as_of": "2026-01-08",
-   "src": [
-    "s15"
-   ],
-   "note": "原文為「超過17,000」，不是中醫單獨的人數，由衛生部官員在活動中說明"
-  },
   {
    "key": "other",
    "label_zh": "已註冊的本地傳統與輔助醫學執業者（七個領域合計）",
@@ -357,30 +345,6 @@
    "data_date": "2025-10-29"
   },
   {
-   "id": "s13",
-   "title": "Bill to regulate private TCM facilities",
-   "publisher": "The Star",
-   "url": "https://www.thestar.com.my/news/nation/2025/11/10/bill-to-regulate-private-tcm-facilities",
-   "type": "other",
-   "data_date": "2025-11-10"
-  },
-  {
-   "id": "s14",
-   "title": "Unregistered traditional medicine practitioners to face fines, jail from tomorrow, says MOH",
-   "publisher": "Malay Mail",
-   "url": "https://www.malaymail.com/news/malaysia/2025/02/28/unregistered-traditional-medicine-practitioners-to-face-fines-jail-from-tomorrow-says-moh/168277",
-   "type": "other",
-   "data_date": "2025-02-28"
-  },
-  {
-   "id": "s15",
-   "title": "T&CM engagement programme, 8 January 2026",
-   "publisher": "BERNAMA",
-   "url": "https://www.bernama.com/tv/news.php?id=2510427",
-   "type": "other",
-   "data_date": "2026-01-08"
-  },
-  {
    "id": "s16",
    "title": "PMC8788105（BMC Health Services Research 2022，馬來西亞傳統與輔助醫學研究論文）",
    "publisher": "PubMed Central",
@@ -411,6 +375,14 @@
    "url": "https://hq.moh.gov.my/tcm/en/index.php/faqregistration",
    "type": "official",
    "data_date": ""
+  },
+  {
+   "id": "s20",
+   "title": "Traditional and Complementary Medicine Act 2016 [Act 775], section 25",
+   "publisher": "馬來西亞法律（LawPlayer 轉載，官方文本可自由重製）",
+   "url": "https://lawplayer.com/my/act/act-775",
+   "type": "law",
+   "data_date": "2016"
   }
  ],
  "primary": [
@@ -422,7 +394,6 @@
  },
  "missing": [
   "中醫執業者的單獨人數：官方只找到七個領域的合計。",
-  "罰則來自媒體引述衛生部官員，沒有讀到法令原文。",
   "私人中醫診所總數。"
  ]
 }

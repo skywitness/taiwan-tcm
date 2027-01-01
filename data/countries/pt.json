@@ -101,7 +101,7 @@
     ]
    },
    {
-    "text": "第一個中醫學士課程在2024年獲認可，由皮亞傑學院開設，修業四年、240學分。",
+    "text": "皮亞傑學院開設中醫學士課程，修業八個學期、240學分。",
     "as_of": "2024-07-11",
     "src": [
      "s4"
@@ -114,13 +114,6 @@
     "as_of": "2021-09",
     "src": [
      "s2"
-    ]
-   },
-   {
-    "text": "不過2015年的報導提到，一些公立醫院有醫師為疼痛等病人做針灸，這屬於醫師的醫療行為，和領證的針灸師不同。",
-    "as_of": "2015-12-06",
-    "src": [
-     "s5"
     ]
    },
    {
@@ -174,13 +167,6 @@
     "text": "第109/2019號法律再延長過渡期發照。",
     "src": [
      "s2"
-    ]
-   },
-   {
-    "year": "2024",
-    "text": "第一個中醫學士課程獲得認可。",
-    "src": [
-     "s4"
     ]
    },
    {
@@ -287,27 +273,19 @@
   },
   {
    "id": "s3",
-   "title": "Portaria n.º 323/2026/1, DR n.º 149/2026, Série I",
-   "publisher": "LexPoint",
-   "url": "https://lexpoint.pt/conteudos/1084/147883/legislacao/portaria-no-32320261-dr-no-1492026-serie-i-de-04082026",
-   "type": "other",
+   "title": "Portaria n.º 323/2026/1, de 4 de agosto",
+   "publisher": "葡萄牙政府公報 Diário da República",
+   "url": "https://diariodarepublica.pt/dr/detalhe/portaria/323-2026-1154275222",
+   "type": "law",
    "data_date": "2026-08-04"
   },
   {
    "id": "s4",
-   "title": "Foi lançada a primeira licenciatura em Medicina Tradicional Chinesa em Portugal",
-   "publisher": "Human Resources Portugal",
-   "url": "https://hrportugal.sapo.pt/foi-lancada-a-primeira-licenciatura-em-medicina-tradicional-chinesa-em-portugal/",
-   "type": "other",
-   "data_date": "2024-07-11"
-  },
-  {
-   "id": "s5",
-   "title": "Medicina alternativa está a conquistar hospitais públicos",
-   "publisher": "Diário de Notícias",
-   "url": "https://www.dn.pt/portugal/terapias-alternativas-conquistam-hospitais-publicos-4917512.html",
-   "type": "other",
-   "data_date": "2015-12-06"
+   "title": "Regulamento da Licenciatura em Medicina Tradicional Chinesa 2024/2025（ESS Almada）",
+   "publisher": "Instituto Piaget",
+   "url": "https://www.ipiaget.org/wp-content/uploads/2025/03/reg-lic-mtc-2024-2025-ess-almada.pdf",
+   "type": "official",
+   "data_date": "2024"
   },
   {
    "id": "s6",

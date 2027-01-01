@@ -98,13 +98,6 @@
     ]
    },
    {
-    "text": "就業資訊網站 Prospects 說明，經認證的課程涵蓋中醫理論、西方醫學、研究方法與執業管理，學生至少要在臨床環境實習400小時。",
-    "as_of": "",
-    "src": [
-     "s13"
-    ]
-   },
-   {
     "text": "協會每年抽查會員的繼續教育紀錄，正式會員原則上要加入團體責任保險。",
     "as_of": "2025",
     "src": [
@@ -385,14 +378,6 @@
    "data_date": "2012"
   },
   {
-   "id": "s13",
-   "title": "Acupuncturist job profile",
-   "publisher": "Prospects (Jisc)",
-   "url": "https://www.prospects.ac.uk/job-profiles/acupuncturist",
-   "type": "other",
-   "data_date": ""
-  },
-  {
    "id": "s14",
    "title": "ATCM Initial Standard One Assessment (October 2024)",
    "publisher": "Professional Standards Authority",
@@ -442,10 +427,10 @@
   },
   {
    "id": "s20",
-   "title": "Regulation of Herbal Medicines and Practitioners（書面聲明，2017-02-28）",
-   "publisher": "Parallel Parliament（轉載國會紀錄）",
-   "url": "https://parallelparliament.co.uk/debate/2017-02-28/commons/written-statements/regulation-of-herbal-medicines-and-practitioners",
-   "type": "other",
+   "title": "Written Statements, 28 February 2017: Regulation of Herbal Medicines and Practitioners",
+   "publisher": "英國國會議事錄 Hansard",
+   "url": "https://hansard.parliament.uk/html/Commons/2017-02-28/WrittenStatements",
+   "type": "official",
    "data_date": "2017-02-28"
   },
   {
@@ -467,6 +452,7 @@
  "missing": [
   "從業者總數：沒有法定註冊，只有各自願名冊的人數。",
   "中醫或針灸診所總數。",
-  "北愛爾蘭與倫敦的場所規定。"
+  "北愛爾蘭與倫敦的場所規定。",
+  "認證課程要求的臨床實習時數，官方沒有公開。"
  ]
 }

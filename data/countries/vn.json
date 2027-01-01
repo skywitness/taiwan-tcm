@@ -83,7 +83,7 @@
     ]
    },
    {
-    "text": "傳統醫學醫師從2027年起，申請執照要先通過國家醫學委員會的能力檢定。首次考試預定2027年3月下旬，傳統醫學類共280題、360分鐘。",
+    "text": "傳統醫學醫師從2027年起，申請執照要先通過國家醫學委員會的能力檢定。首次考試訂在2027年3月29日和30日，傳統醫學類共280題、360分鐘。",
     "as_of": "2026-12-23",
     "src": [
      "s4"
@@ -93,7 +93,7 @@
     "text": "醫士等職稱預計從2028年起納入檢定。",
     "as_of": "2026-12-23",
     "src": [
-     "s4"
+     "s14"
     ]
    },
    {
@@ -124,8 +124,7 @@
     "text": "給付清單包含229種東藥與藥材製劑，以及349味傳統藥材。",
     "as_of": "2026-05-29",
     "src": [
-     "s6",
-     "s7"
+     "s6"
     ]
    },
    {
@@ -220,8 +219,7 @@
     "text": "衛生部2026年5月的報告：中央部會所屬的傳統醫學醫院5家，省級61家，私立10家。",
     "as_of": "2026-05-29",
     "src": [
-     "s10",
-     "s7"
+     "s10"
     ]
    },
    {
@@ -263,8 +261,7 @@
    "unit": "人次",
    "as_of": "2025",
    "src": [
-    "s6",
-    "s7"
+    "s6"
    ],
    "note": "約數，約占全部看診的3.3%"
   },
@@ -317,10 +314,10 @@
   },
   {
    "id": "s4",
-   "title": "Bác sĩ y khoa, y học cổ truyền sẽ làm 280 câu hỏi để được đánh giá năng lực",
-   "publisher": "Tuổi Trẻ",
-   "url": "https://tuoitre.vn/bac-si-y-khoa-y-hoc-co-truyen-se-lam-280-cau-hoi-de-duoc-danh-gia-nang-luc-100261223103241273.htm",
-   "type": "other",
+   "title": "Thông tin mới nhất về kỳ kiểm tra đánh giá năng lực hành nghề khám chữa bệnh đợt 1 năm 2027",
+   "publisher": "越南衛生部機關報 Sức khỏe và Đời sống",
+   "url": "https://suckhoedoisong.vn/thong-tin-moi-nhat-ve-ky-kiem-tra-danh-gia-nang-luc-hanh-nghe-kham-chua-benh-dot-1-nam-2027-169261223103742793.htm",
+   "type": "official",
    "data_date": "2026-12-23"
   },
   {
@@ -338,14 +335,6 @@
    "url": "https://baochinhphu.vn/hoan-thien-co-che-de-phat-huy-the-manh-cua-y-hoc-co-truyen-102260529181152552.htm",
    "type": "official",
    "data_date": "2026-05-29"
-  },
-  {
-   "id": "s7",
-   "title": "Ministry targets stronger role for traditional medicine in public care",
-   "publisher": "Viet Nam News（越南通訊社）",
-   "url": "https://vietnamnews.vn/society/1782611/ministry-targets-stronger-role-for-traditional-medicine-in-public-care.html",
-   "type": "other",
-   "data_date": "2026-06-03"
   },
   {
    "id": "s8",
@@ -394,6 +383,14 @@
    "url": "https://www.sggp.org.vn/tphcm-nguoi-dan-co-the-tra-cuu-thong-tin-nguoi-hanh-nghe-y-duoc-tai-nha-post763841.html",
    "type": "other",
    "data_date": "2024-10-16"
+  },
+  {
+   "id": "s14",
+   "title": "Những điều cần biết tại kỳ kiểm tra, đánh giá đầu tiên về năng lực hành nghề của bác sĩ",
+   "publisher": "越南政府報（baochinhphu.vn）",
+   "url": "https://baochinhphu.vn/nhung-dieu-can-biet-tai-ky-kiem-tra-danh-gia-dau-tien-ve-nang-luc-hanh-nghe-cua-bac-si-102260908115753318.htm",
+   "type": "official",
+   "data_date": "2026-09-08"
   }
  ],
  "primary": [

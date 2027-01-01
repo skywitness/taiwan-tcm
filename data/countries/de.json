@@ -70,13 +70,6 @@
     "src": [
      "s7"
     ]
-   },
-   {
-    "text": "藥學專業刊物說明，中藥材經藥局加工調配後屬於藥品，藥局必須先做辨識檢驗。這篇文章是2008年的，現行規定請以主管機關為準。",
-    "as_of": "2008-08",
-    "src": [
-     "s9"
-    ]
    }
   ],
   "qualification": [
@@ -341,14 +334,6 @@
    "data_date": ""
   },
   {
-   "id": "s9",
-   "title": "Fernöstliches aus der Apotheke",
-   "publisher": "Pharmazeutische Zeitung",
-   "url": "https://www.pharmazeutische-zeitung.de/ausgabe-322008/fernoestliches-aus-der-apotheke/",
-   "type": "other",
-   "data_date": "2008-08"
-  },
-  {
    "id": "s10",
    "title": "Abschlussbericht Akupunktur, 27.09.2007",
    "publisher": "Gemeinsamer Bundesausschuss",
@@ -415,6 +400,6 @@
  "missing": [
   "自然療法執業者人數，官方報告引用約4.7萬，執業者團體的摘要寫約6.3萬。",
   "診所總數：德國沒有「中醫診所」這個類別。",
-  "中藥材的現行規定只找到2008年的藥學刊物。"
+  "中藥材在藥局調配的現行規定。"
  ]
 }

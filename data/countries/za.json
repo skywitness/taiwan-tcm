@@ -23,8 +23,7 @@
    "url": "https://www.gov.za/documents/notices/allied-health-professions-act-regulations-profession-traditional-chinese",
    "role": "發布中醫與針灸的執業規定",
    "src": [
-    "s3",
-    "s4"
+    "s3"
    ]
   },
   {
@@ -57,7 +56,6 @@
     "text": "2025年8月22日公布的中醫與針灸專業規定，列出從業者可做的事，包括依中醫理論診察、安排檢查，以及針灸、拔罐、艾灸、推拿和使用中藥。",
     "as_of": "2025-08-22",
     "src": [
-     "s4",
      "s3"
     ]
    },
@@ -123,13 +121,6 @@
     "src": [
      "s13"
     ]
-   },
-   {
-    "text": "較早的媒體說明指出，私人醫療保險計畫是否支付輔助療法，關鍵之一是從業者有沒有向醫療出資者協會（BHF）登記。該文沒有提到中醫，也沒有說明給付額度。",
-    "as_of": "2008-10",
-    "src": [
-     "s14"
-    ]
    }
   ],
   "history": [
@@ -179,8 +170,7 @@
     "year": "2025",
     "text": "公布中醫與針灸專業的新規定。",
     "src": [
-     "s3",
-     "s4"
+     "s3"
     ]
    },
    {
@@ -274,14 +264,6 @@
    "data_date": "2025-08-22"
   },
   {
-   "id": "s4",
-   "title": "Regulations Relating to the Profession of Traditional Chinese Medicine and Acupuncture, 2025: 2. Acts specifically pertaining to the profession",
-   "publisher": "Acts Online",
-   "url": "https://api.acts.co.za/allied-health-professions-act-1982/n6538_2__acts_specifically_per.php",
-   "type": "law",
-   "data_date": "2025-08-22"
-  },
-  {
    "id": "s5",
    "title": "7.01 Complementary Medicines: Discipline-Specific Safety and Efficacy, v3_1",
    "publisher": "SAHPRA",
@@ -352,14 +334,6 @@
    "url": "https://www.uwc.ac.za/study/all-areas-of-study/schools/school-of-natural-medicine/clinics",
    "type": "official",
    "data_date": ""
-  },
-  {
-   "id": "s14",
-   "title": "Traditional healing and med schemes",
-   "publisher": "Health24 / News24",
-   "url": "https://www.news24.com/health24/Natural/Natural-living/Traditional-healing-and-med-schemes-20120721",
-   "type": "other",
-   "data_date": "2008-10"
   },
   {
    "id": "s15",

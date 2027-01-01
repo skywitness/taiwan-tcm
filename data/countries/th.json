@@ -121,8 +121,8 @@
     ]
    },
    {
-    "text": "全民健保（金卡）從2021會計年度起，給付中風後復健期病人的針灸，持卡人不用另外付費。",
-    "as_of": "2026-07-01",
+    "text": "全民健保從2021會計年度起，給付中風後復健期病人的針灸，2020年10月開始提供服務，目標是讓持卡人不必自費。",
+    "as_of": "2020-10",
     "src": [
      "s5",
      "s2"
@@ -283,8 +283,7 @@
   "url": "https://hosp.hss.moph.go.th/",
   "how": "輸入診所執照號碼或診所名稱，會顯示地址、執照類別、負責人、執業人員與執照狀態。這是查診所，不是直接用姓名查中醫師。",
   "src": [
-   "s9",
-   "s10"
+   "s9"
   ]
  },
  "clinic_data": {
@@ -331,11 +330,11 @@
   },
   {
    "id": "s5",
-   "title": "ยกระดับสิทธิบัตรทอง ชูศาสตร์ \"ฝังเข็ม\" ฟื้นฟูผู้ป่วยหลอดเลือดสมอง",
-   "publisher": "ฐานเศรษฐกิจ（thansettakij.com）",
-   "url": "https://www.thansettakij.com/health-wellness/662876",
-   "type": "other",
-   "data_date": "2026-07-01"
+   "title": "全民健保針灸給付（中風亞急性期）單位成本研究",
+   "publisher": "Thai Journal of Traditional Chinese Medicine",
+   "url": "https://he01.tci-thaijo.org/index.php/TJTCM/article/download/257280/173767/1251771",
+   "type": "academic",
+   "data_date": "2022"
   },
   {
    "id": "s6",
@@ -368,14 +367,6 @@
    "url": "https://hosp.hss.moph.go.th/",
    "type": "official",
    "data_date": ""
-  },
-  {
-   "id": "s10",
-   "title": "รู้ได้ใน 1 นาที ! ‘เลขาฯ แพทยสภา’ เปิดวาร์ปวิธีเช็กคลินิกเถื่อน ป้องกันเจอหมอปลอม",
-   "publisher": "Daily News（dailynews.co.th）",
-   "url": "https://www.dailynews.co.th/news/5813423/",
-   "type": "other",
-   "data_date": "2026-04-26"
   },
   {
    "id": "s11",

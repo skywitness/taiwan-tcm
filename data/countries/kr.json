@@ -139,13 +139,6 @@
     "src": [
      "s10"
     ]
-   },
-   {
-    "text": "煎藥試辦第二階段的成效評估在2026年4月到10月進行，保健福祉部正在檢討是否增減適用疾病。2027年起的安排，查到的資料沒有寫明。",
-    "as_of": "2026-12-29",
-    "src": [
-     "s11"
-    ]
    }
   ],
   "history": [
@@ -232,10 +225,10 @@
     ]
    },
    {
-    "text": "2024年全國有14,738家韓醫院與582家韓方醫院；韓方醫院十年間約增為2.2倍。",
-    "as_of": "2024",
+    "text": "2025年全國有14,807家韓醫院和613家韓方醫院。韓方醫院比2021年的479家多了約28%。",
+    "as_of": "2025",
     "src": [
-     "s15"
+     "s19"
     ]
    }
   ]
@@ -243,58 +236,36 @@
  "numbers": [
   {
    "key": "practitioners",
-   "label_zh": "持有執照的韓醫師",
-   "value": 28909,
+   "label_zh": "登記的韓醫師（約數）",
+   "value": 26000,
    "unit": "人",
-   "as_of": "2024",
+   "as_of": "2024-11",
    "src": [
-    "s15"
+    "s20"
    ],
-   "note": "執照累計人數，不等於執業人數；原始資料為《2024韓國韓醫藥年鑑》，此處引自韓醫新聞的報導"
-  },
-  {
-   "key": "practitioners",
-   "label_zh": "在健保特約機構工作的韓醫師",
-   "value": 24072,
-   "unit": "人",
-   "as_of": "2025",
-   "src": [
-    "s16"
-   ],
-   "note": "原始資料為《2025年健康保險統計年報》，此處引自韓醫新聞的報導"
+   "note": "期刊論文寫的概數，調查時間為2024年10至11月；不等於執業人數"
   },
   {
    "key": "clinics",
    "label_zh": "韓醫院（診所級）",
-   "value": 14738,
+   "value": 14807,
    "unit": "家",
-   "as_of": "2024",
+   "as_of": "2025",
    "src": [
-    "s15"
+    "s19"
    ],
-   "note": "한의원；引自韓醫新聞對年鑑的報導"
+   "note": "한의원；健保特約機構"
   },
   {
    "key": "hospitals",
    "label_zh": "韓方醫院（醫院級）",
-   "value": 582,
-   "unit": "家",
-   "as_of": "2024",
-   "src": [
-    "s15"
-   ],
-   "note": "한방병원；引自韓醫新聞對年鑑的報導"
-  },
-  {
-   "key": "other",
-   "label_zh": "韓醫院與韓方醫院合計",
-   "value": 15420,
+   "value": 613,
    "unit": "家",
    "as_of": "2025",
    "src": [
-    "s16"
+    "s19"
    ],
-   "note": "健保特約機構，兩類合計；報導未拆開"
+   "note": "한방병원；健保特約機構"
   },
   {
    "key": "schools",
@@ -400,14 +371,6 @@
    "data_date": "2024-04-29"
   },
   {
-   "id": "s11",
-   "title": "한의난임치료 지역별 격차 해소되나…복지부 '공통 지원기준 마련'",
-   "publisher": "韓醫新聞（akomnews.com）",
-   "url": "https://akomnews.com/69418",
-   "type": "other",
-   "data_date": "2026-12-29"
-  },
-  {
    "id": "s12",
    "title": "Process of the Legislation of the National Medical Services Law for Traditional Korean Medicine Practitioners in 1951",
    "publisher": "KoreaScience",
@@ -432,22 +395,6 @@
    "data_date": "2024-11-07"
   },
   {
-   "id": "s15",
-   "title": "2024 한의약연감으로 본 한의의료의 현재 ②：한의사·한의의료기관",
-   "publisher": "韓醫新聞（akomnews.com）",
-   "url": "https://akomnews.com/67951",
-   "type": "other",
-   "data_date": "2024"
-  },
-  {
-   "id": "s16",
-   "title": "'25년 한의사 2만4천여명, 전년 比 1.8%↑…한방 요양기관, 0.6% 증가",
-   "publisher": "韓醫新聞（akomnews.com）",
-   "url": "https://akomnews.com/69177",
-   "type": "other",
-   "data_date": "2025"
-  },
-  {
    "id": "s17",
    "title": "건강보험심사평가원_전국 병의원 및 약국 현황_20260930",
    "publisher": "公共資料入口網（data.go.kr）",
@@ -462,10 +409,26 @@
    "url": "https://www.data.go.kr/data/15001698/openapi.do",
    "type": "official",
    "data_date": "2026-10"
+  },
+  {
+   "id": "s19",
+   "title": "연도별 요양기관 현황（歷年健保特約機構現況）",
+   "publisher": "韓國國民健康保險公團",
+   "url": "https://www.nhis.or.kr/announce/wbhaec11404m01.do",
+   "type": "official",
+   "data_date": "2026-09-30"
+  },
+  {
+   "id": "s20",
+   "title": "Status and Needs Analysis of Korean Medicine Doctors’ Continuing Professional Development",
+   "publisher": "PMC 期刊文章",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12464087/",
+   "type": "academic",
+   "data_date": "2024-11"
   }
  ],
  "primary": [
-  "持有執照的韓醫師",
+  "登記的韓醫師（約數）",
   "韓醫院（診所級）"
  ],
  "cover": {
@@ -474,7 +437,7 @@
  },
  "missing": [
   "民眾可用姓名查詢韓醫師執照的公開名冊。",
-  "最新人數與家數引自韓醫新聞對官方年報的報導。",
+  "韓醫師執照的確切人數，只找到論文寫的概數。",
   "煎藥健保試辦在2026年12月之後的安排。"
  ]
 }

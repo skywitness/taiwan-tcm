@@ -53,7 +53,6 @@
       "src": [
        "t4",
        "t6",
-       "t19",
        "t5"
       ]
      }
@@ -67,8 +66,6 @@
       "text": "課程包括中醫基礎理論、內經、傷寒論、方劑、針灸和各科臨床課，也要修西醫課程。義守大學要修滿233學分，慈濟大學至少231學分。",
       "as_of": "2025",
       "src": [
-       "t19",
-       "t7",
        "t8",
        "t18"
       ]
@@ -179,7 +176,7 @@
    },
    {
     "id": "cn",
-    "length": "本科五年。另有五年本科加三年碩士的一貫制，部分學校設九年制。也有跟師學習的途徑",
+    "length": "本科五年。另有五年本科加三年碩士的一貫制，北京中醫藥大學設有九年制。也有跟師學習的途徑",
     "clinical": "本科畢業後，要在執業醫師指導下實習滿一年才能報考。本科階段的實習週數未查到",
     "exam": "醫師資格考試（中醫類別）。跟師滿三年、經考核合格並獲推薦者也可報考",
     "after": "規範化培訓三年，不少於33個月。先輪轉各科21個月，再做專科訓練12個月，每週跟師至少半天",
@@ -267,14 +264,13 @@
     "id": "kr",
     "length": "韓醫科大學六年，另有一所四年制研究所。全國共12所",
     "clinical": "",
-    "exam": "韓醫師國家考試。2026年第81屆有779人應考，750人及格",
+    "exam": "韓醫師國家考試",
     "after": "每三年申報執業狀況，也要接受繼續教育。想當專科醫師要再受訓四年，共八科",
     "src": [
      "k1",
      "k2",
      "k3",
-     "k4",
-     "k5"
+     "k4"
     ]
    },
    {
@@ -341,12 +337,11 @@
    {
     "id": "uk",
     "length": "沒有法定學歷。英國針灸協會要求完成認證課程，程度相當於榮譽學士",
-    "clinical": "認證課程至少400小時",
+    "clinical": "",
     "exam": "",
     "after": "協會每年抽查會員的繼續教育紀錄",
     "src": [
-     "uk1",
-     "uk2"
+     "uk1"
     ]
    },
    {
@@ -372,7 +367,7 @@
    },
    {
     "id": "pt",
-    "length": "原則上要有相關領域學士學位。2024年獲認可的第一個中醫學士課程為四年、240學分",
+    "length": "原則上要有相關領域學士學位。皮亞傑學院的中醫學士課程為八個學期、240學分",
     "clinical": "",
     "exam": "",
     "after": "",
@@ -496,11 +491,11 @@
    },
    {
     "id": "t5",
-    "title": "ColleGo! 長庚大學中醫學系",
-    "publisher": "大學招生委員會聯合會",
-    "url": "https://collego.edu.tw/Highschool/DepartmentIntro?dept_id=030003",
+    "title": "中醫學系招生特色",
+    "publisher": "長庚大學中醫學系",
+    "url": "https://cm.cgu.edu.tw/p/404-1069-32412.php?Lang=zh-tw",
     "type": "official",
-    "data_date": "2026-10-06"
+    "data_date": ""
    },
    {
     "id": "t6",
@@ -509,14 +504,6 @@
     "url": "https://www.nycu.edu.tw/userfiles/aach/files/20250102100102516.pdf",
     "type": "official",
     "data_date": "2025"
-   },
-   {
-    "id": "t7",
-    "title": "ColleGo! 中國醫藥大學中醫學系甲組與乙組比較",
-    "publisher": "大學招生委員會聯合會",
-    "url": "https://collego.edu.tw/Highschool/DepartmentCompare?ids=012004%2C012003",
-    "type": "official",
-    "data_date": ""
    },
    {
     "id": "t8",
@@ -607,14 +594,6 @@
     "data_date": ""
    },
    {
-    "id": "t19",
-    "title": "ColleGo! 長庚大學與陽明交通大學中醫學系比較",
-    "publisher": "大學招生委員會聯合會",
-    "url": "https://collego.edu.tw/Highschool/DepartmentCompare?ids=030003%2C013048",
-    "type": "official",
-    "data_date": ""
-   },
-   {
     "id": "t20",
     "title": "115年度國外大學醫學、牙醫學及中醫學系畢業生學歷甄試應試簡章",
     "publisher": "教育部",
@@ -664,11 +643,11 @@
    },
    {
     "id": "c5",
-    "title": "成都中医药大学2026年普通本科招生章程",
-    "publisher": "教育在線（成都中醫藥大學章程）",
-    "url": "https://www.eol.cn/sichuan/scgd/202605/t20260522_2736797.shtml",
-    "type": "media",
-    "data_date": "2026-05-22"
+    "title": "中医学（领军人才培养计划）",
+    "publisher": "北京中醫藥大學本專科招生網",
+    "url": "https://bkzs.bucm.edu.cn/zszy/zyxqhgyb_20200615074957607638/index.htm",
+    "type": "official",
+    "data_date": ""
    },
    {
     "id": "c6",
@@ -808,10 +787,10 @@
    },
    {
     "id": "v3",
-    "title": "Bác sĩ y khoa, y học cổ truyền sẽ làm 280 câu hỏi để được đánh giá năng lực",
-    "publisher": "Tuổi Trẻ",
-    "url": "https://tuoitre.vn/bac-si-y-khoa-y-hoc-co-truyen-se-lam-280-cau-hoi-de-duoc-danh-gia-nang-luc-100261223103241273.htm",
-    "type": "media",
+    "title": "Thông tin mới nhất về kỳ kiểm tra đánh giá năng lực hành nghề khám chữa bệnh đợt 1 năm 2027",
+    "publisher": "越南衛生部機關報 Sức khỏe và Đời sống",
+    "url": "https://suckhoedoisong.vn/thong-tin-moi-nhat-ve-ky-kiem-tra-danh-gia-nang-luc-hanh-nghe-kham-chua-benh-dot-1-nam-2027-169261223103742793.htm",
+    "type": "official",
     "data_date": "2026-12-23"
    },
    {
@@ -853,14 +832,6 @@
     "url": "https://elaw.klri.re.kr/eng_service/lawViewContent.do?hseq=71217",
     "type": "law",
     "data_date": "2025-03-18"
-   },
-   {
-    "id": "k5",
-    "title": "제81회 한의사 국가시험 합격자 발표 보도",
-    "publisher": "韓醫新聞（akomnews.com）",
-    "url": "https://akomnews.com/66164",
-    "type": "media",
-    "data_date": "2026-02-03"
    },
    {
     "id": "j1",
@@ -999,14 +970,6 @@
     "data_date": "2025-02"
    },
    {
-    "id": "uk2",
-    "title": "Acupuncturist job profile",
-    "publisher": "Prospects (Jisc)",
-    "url": "https://www.prospects.ac.uk/job-profiles/acupuncturist",
-    "type": "association",
-    "data_date": ""
-   },
-   {
     "id": "d1",
     "title": "Muster-Kursbuch Akupunktur gem. MWBO 2018",
     "publisher": "Bundesärztekammer",
@@ -1040,11 +1003,11 @@
    },
    {
     "id": "p2",
-    "title": "Foi lançada a primeira licenciatura em Medicina Tradicional Chinesa em Portugal",
-    "publisher": "Human Resources Portugal",
-    "url": "https://hrportugal.sapo.pt/foi-lancada-a-primeira-licenciatura-em-medicina-tradicional-chinesa-em-portugal/",
-    "type": "media",
-    "data_date": "2024-07-11"
+    "title": "Regulamento da Licenciatura em Medicina Tradicional Chinesa 2024/2025（ESS Almada）",
+    "publisher": "Instituto Piaget",
+    "url": "https://www.ipiaget.org/wp-content/uploads/2025/03/reg-lic-mtc-2024-2025-ess-almada.pdf",
+    "type": "official",
+    "data_date": "2024"
    },
    {
     "id": "p3",
@@ -1082,8 +1045,8 @@
   "missing": [
    "台灣七年制中醫學系的全年總招生名額，以及全國每年培育人數，沒有找到近年的官方數字。",
    "台灣見習和實習的法定最低週數沒有查到。",
-   "韓國、澳洲、紐西蘭、德國和葡萄牙的臨床實習時數沒有查到。",
-   "越南的能力檢定資料來自媒體報導，韓國專科訓練的資料來自2012年論文。"
+   "韓國、澳洲、紐西蘭、英國、德國和葡萄牙的臨床實習時數沒有查到。",
+   "韓國專科訓練的資料來自2012年論文。"
   ]
  },
  "techniques": {
@@ -1221,14 +1184,13 @@
      {
       "name": "三稜針",
       "local": "Three-edged needle",
-      "what": "針尖有三個稜面的針。中國官方技術目錄把它列在針刺類。",
+      "what": "中國官方技術目錄把三稜針列在針刺類。",
       "risk": "",
       "rule": "民俗調理人員不能做針灸，也不能做任何侵入性的動作。",
       "evidence": "",
       "as_of": "2026-08",
       "src": [
        "k18",
-       "k42",
        "k5"
       ]
      },
@@ -1277,14 +1239,14 @@
       "local": "Moxibustion",
       "what": "燃燒艾草製品，用熱來刺激穴位。有的直接放在皮膚上，有的和皮膚保持距離。溫針灸也歸在灸類。",
       "risk": "最常見的風險是燙傷。也有過敏和燙傷後感染的病例。",
-      "rule": "2026年4月的報導說，衛福部認定艾草溫罐和溫灸屬於醫療行為，要由中醫師執行或在中醫師指示下進行。",
+      "rule": "衛福部的民俗調理簡報說明，溫灸涉及中醫灸法，民俗調理業者的廣告不能使用這個詞。",
       "evidence": "",
       "as_of": "2014",
       "src": [
        "k17",
        "k30",
        "k18",
-       "k44"
+       "k5"
       ]
      },
      {
@@ -1882,28 +1844,12 @@
     "data_date": "2026-12"
    },
    {
-    "id": "k42",
-    "title": "ISO 6559:2024 Sterile three-edge needle for single use（標準目錄）",
-    "publisher": "ISO",
-    "url": "https://www.iso.org/contents/data/committee/10/89/10892726/x/catalogue/p/1/u/0/w/0/d/0",
-    "type": "standard",
-    "data_date": "2024"
-   },
-   {
     "id": "k43",
     "title": "Diversity and Safety of Acupotomy Treatments for Lumbar Spine Disorders in South Korea: A Review of Clinical Studies",
     "publisher": "PMC 期刊文章",
     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12110916/",
     "type": "academic",
     "data_date": "2025"
-   },
-   {
-    "id": "k44",
-    "title": "衛福部認定艾草溫罐屬醫療行為",
-    "publisher": "公視新聞網",
-    "url": "https://news.pts.org.tw/article/806206",
-    "type": "media",
-    "data_date": "2026-04-30"
    }
   ],
   "missing": [
@@ -2061,20 +2007,6 @@
       "as_of": "2018",
       "src": [
        "h14"
-      ]
-     },
-     {
-      "text": "甘肅岷縣的當歸種植面積約30萬畝，約2萬公頃。當地也叫「岷歸」。",
-      "as_of": "2025-05-05",
-      "src": [
-       "h35"
-      ]
-     },
-     {
-      "text": "雲南文山州2025年的三七在地面積約5.3萬畝，約3,500公頃。",
-      "as_of": "2025",
-      "src": [
-       "h36"
       ]
      },
      {
@@ -2738,22 +2670,6 @@
     "url": "https://www.mohw.gov.tw/dl-101540-51a2f507-9f42-483e-9d22-dc1f823536a5.html",
     "type": "official",
     "data_date": "2014-10"
-   },
-   {
-    "id": "h35",
-    "title": "「中國當歸之鄉」迎來新變化",
-    "publisher": "新華網",
-    "url": "https://www.news.cn/local/20250505/e4a91414e1474f2fb927d1a51219ca04/c.html",
-    "type": "media",
-    "data_date": "2025-05-05"
-   },
-   {
-    "id": "h36",
-    "title": "雲南文山：一株三七如何撐起全國九成市場",
-    "publisher": "中國新聞網",
-    "url": "https://www.chinanews.com.cn/cj/2026/09-04/10690215.shtml",
-    "type": "media",
-    "data_date": "2026-09-04"
    }
   ],
   "missing": [
@@ -2767,18 +2683,17 @@
   "devices": [
    {
     "name": "針灸針",
-    "what": "扎入穴位用的細針，現在多為一次性無菌針。",
-    "iso": "ISO 17218:2014",
+    "what": "扎入穴位用的細針，常見的是一次性無菌針。",
+    "iso": "ISO 17218",
     "src": [
-     "v11"
+     "v38"
     ]
    },
    {
     "name": "電針機",
     "what": "把微弱電流接到針上的刺激器。",
-    "iso": "ISO 24571:2022（電針刺激器）；ISO 20487:2019（通電用針的測試方法）",
+    "iso": "",
     "src": [
-     "v11",
      "v28"
     ]
    },
@@ -2787,111 +2702,71 @@
     "what": "用雷射光照射穴位的儀器，不扎針。",
     "iso": "ISO 22466:2021",
     "src": [
-     "v11"
+     "v37"
     ]
    },
    {
     "name": "拔罐器",
-    "what": "讓罐內形成負壓、吸在皮膚上的器具，有抽氣式和玻璃罐等。",
-    "iso": "ISO 19611:2017（抽氣罐）；ISO 22213:2020（玻璃罐）；ISO 5227:2022（安全控制）",
+    "what": "讓罐內形成吸力、吸在皮膚上的罐子，有玻璃、陶瓷、竹和塑膠等材質。",
+    "iso": "",
     "src": [
-     "v11"
+     "k9"
     ]
    },
    {
     "name": "艾灸器與艾條",
-    "what": "艾條是燃燒用的艾草製品。艾灸器是固定或加熱艾材的器具。",
-    "iso": "ISO 18666:2021（艾灸器具）；ISO 21366:2026（無煙）；ISO 21292:2020（電熱式）",
+    "what": "艾條是燃燒用的艾草製品，艾灸器是施灸用的器具。",
+    "iso": "ISO 18666:2021（艾灸器具）",
     "src": [
-     "v11"
+     "v37"
     ]
    },
    {
     "name": "刮痧板",
     "what": "在皮膚上刮拭用的板狀器具。",
-    "iso": "ISO 20308:2017",
+    "iso": "",
     "src": [
-     "v11"
+     "k31"
     ]
    },
    {
     "name": "皮內針",
     "what": "留在皮膚淺層的短針。",
-    "iso": "ISO 18746:2016",
+    "iso": "",
     "src": [
-     "v11"
-    ]
-   },
-   {
-    "name": "耳穴貼與穴位磁貼",
-    "what": "貼在耳朵或穴位上的貼片。ISO有標準的是一次性穴位磁貼。",
-    "iso": "ISO 22587:2023（穴位磁貼）",
-    "src": [
-     "v11"
+     "k26"
     ]
    },
    {
     "name": "三稜針",
-    "what": "針尖有三個稜面的針。",
-    "iso": "ISO 6559:2024",
+    "what": "用於針刺的一種針，中國官方技術目錄列在針刺類。",
+    "iso": "",
     "src": [
-     "v11"
-    ]
-   },
-   {
-    "name": "皮膚針（梅花針、滾針）",
-    "what": "多支短針組成，輕叩或滾過皮膚表面。",
-    "iso": "ISO 23958-1:2022（叩刺式）；ISO 23958-2:2022（滾輪式）",
-    "src": [
-     "v11"
+     "k18"
     ]
    },
    {
     "name": "針刀",
-    "what": "針和小刀結合的器具。",
-    "iso": "標準制定中",
+    "what": "針尖像小刀的針。",
+    "iso": "",
     "src": [
-     "v11"
+     "k43"
     ]
    },
    {
     "name": "埋線針",
     "what": "把線材送進穴位用的針。",
-    "iso": "ISO 22236:2020",
+    "iso": "",
     "src": [
-     "v11"
-    ]
-   },
-   {
-    "name": "脈診儀",
-    "what": "用感測器記錄手腕脈搏波形的儀器。",
-    "iso": "ISO 18615-1:2026；ISO 19614:2017（感測器）",
-    "src": [
-     "v11"
-    ]
-   },
-   {
-    "name": "舌診儀",
-    "what": "在固定光源下拍攝和分析舌頭影像的系統。",
-    "iso": "ISO 20498-1:2019；ISO 20498-2:2017（光源環境）",
-    "src": [
-     "v11"
-    ]
-   },
-   {
-    "name": "紅外線灸療儀",
-    "what": "以紅外線模擬艾灸的儀器。一般紅外線燈和TDP燈不一定適用這項標準。",
-    "iso": "ISO 20493:2018",
-    "src": [
-     "v11"
+     "k29"
     ]
    },
    {
     "name": "煎藥機",
-    "what": "把中藥加水煎煮成藥液的機器。",
+    "what": "煎煮中藥的機器。",
     "iso": "ISO 18665:2022",
     "src": [
-     "v11"
+     "v37"
     ]
    }
   ],
@@ -2940,13 +2815,6 @@
       "as_of": "2023-08-22",
       "src": [
        "v2"
-      ]
-     },
-     {
-      "text": "艾草溫罐和溫灸屬於醫療行為，要由中醫師執行或在中醫師指示下進行。這講的是誰能做，不是器具的分級。",
-      "as_of": "2026-04-30",
-      "src": [
-       "v10"
       ]
      }
     ]
@@ -3023,6 +2891,13 @@
       "src": [
        "v29"
       ]
+     },
+     {
+      "text": "韓國一項研究檢查23個品牌的一次性針灸針，18個在韓國製造，5個在中國製造。這是研究取樣，不是市場占有率。",
+      "as_of": "2022",
+      "src": [
+       "v38"
+      ]
      }
     ]
    },
@@ -3030,31 +2905,17 @@
     "title": "國際標準",
     "items": [
      {
-      "text": "ISO的傳統醫學委員會（ISO/TC 249）已出版155項標準，另有63項制定中。155項包含更新版，也包含藥材，不全是器材。秘書處設在中國。",
+      "text": "到2022年4月30日，ISO傳統醫學委員會（ISO/TC 249）已出版81項標準，範圍包含藥材和器材。",
+      "as_of": "2022-04-30",
+      "src": [
+       "v37"
+      ]
+     },
+     {
+      "text": "標準的完整清單和最新版本，請直接看ISO委員會的頁面。",
       "as_of": "",
       "src": [
        "v12"
-      ]
-     },
-     {
-      "text": "無菌針灸針的現行版是ISO 17218:2014，新版已進入最後草案階段。",
-      "as_of": "",
-      "src": [
-       "v11"
-      ]
-     },
-     {
-      "text": "2026年出版的器材標準有脈診儀第一部分、無煙艾灸器具，以及貼在皮膚上的穴位電刺激器。",
-      "as_of": "2026",
-      "src": [
-       "v11"
-      ]
-     },
-     {
-      "text": "針刀和針灸針安全控制的標準還在制定中。",
-      "as_of": "",
-      "src": [
-       "v11"
       ]
      }
     ]
@@ -3322,24 +3183,8 @@
     "data_date": "2010-10-28"
    },
    {
-    "id": "v10",
-    "title": "衛福部認定艾草溫罐屬醫療行為",
-    "publisher": "公視新聞網",
-    "url": "https://news.pts.org.tw/article/806206",
-    "type": "media",
-    "data_date": "2026-04-30"
-   },
-   {
-    "id": "v11",
-    "title": "ISO/TC 249/SC 1 標準目錄",
-    "publisher": "ISO",
-    "url": "https://www.iso.org/contents/data/committee/10/89/10892726/x/catalogue/p/1/u/0/w/0/d/0",
-    "type": "standard",
-    "data_date": ""
-   },
-   {
     "id": "v12",
-    "title": "ISO/TC 249 Traditional medicine 委員會頁",
+    "title": "ISO/TC 249 Traditional medicine（完整標準清單）",
     "publisher": "ISO",
     "url": "https://www.iso.org/committee/598435.html",
     "type": "standard",
@@ -3512,12 +3357,77 @@
     "url": "https://www.mohw.gov.tw/fp-16-22352-1.html",
     "type": "official",
     "data_date": "2014-02-28"
+   },
+   {
+    "id": "v37",
+    "title": "Visualization analysis of the international standard ISO/TC 249 for traditional Chinese medicine",
+    "publisher": "ScienceDirect 期刊文章（CC BY-NC-ND）",
+    "url": "https://www.sciencedirect.com/science/article/pii/S2589377722000283",
+    "type": "academic",
+    "data_date": "2022-04-30"
+   },
+   {
+    "id": "v38",
+    "title": "Morphological and Chemical Analysis of Various Disposable Acupuncture Needles Used in South Korea",
+    "publisher": "PMC 期刊文章（CC BY-NC）",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9806154/",
+    "type": "academic",
+    "data_date": "2022"
+   },
+   {
+    "id": "k9",
+    "title": "Cupping",
+    "publisher": "美國國家輔助與整合健康中心（NCCIH）",
+    "url": "https://nccih.nih.gov/news/cupping",
+    "type": "official",
+    "data_date": "2018-11"
+   },
+   {
+    "id": "k31",
+    "title": "Safety protocols for gua sha (press-stroking) and baguan (cupping)",
+    "publisher": "Complementary Therapies in Medicine（PubMed 摘要）",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/22863649/",
+    "type": "academic",
+    "data_date": "2012"
+   },
+   {
+    "id": "k26",
+    "title": "On defining acupuncture and its techniques: A commentary on the problem of sham",
+    "publisher": "Integrative Medicine Research",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8790499",
+    "type": "academic",
+    "data_date": "2022"
+   },
+   {
+    "id": "k18",
+    "title": "国家中西医结合医学中心（中西医结合医院）设置标准（附录2 中医医疗技术目录）",
+    "publisher": "中國政府網",
+    "url": "https://www.gov.cn/zhengce/zhengceku/202412/P020241211817175252576.pdf",
+    "type": "official",
+    "data_date": "2024-12"
+   },
+   {
+    "id": "k43",
+    "title": "Diversity and Safety of Acupotomy Treatments for Lumbar Spine Disorders in South Korea: A Review of Clinical Studies",
+    "publisher": "PMC 期刊文章",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12110916/",
+    "type": "academic",
+    "data_date": "2025"
+   },
+   {
+    "id": "k29",
+    "title": "A comprehensive practical review of acupoint embedding as a semi-permanent acupuncture: A mini review",
+    "publisher": "Medicine (Baltimore)",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11155527",
+    "type": "academic",
+    "data_date": "2024"
    }
   ],
   "missing": [
    "台灣各項中醫器材的分級和代碼沒有查到，因為分級附表不開放程式讀取。艾灸、拔罐和刮痧用具在台灣算不算醫療器材，也沒有確認。",
    "台灣針灸針的進口金額沒有找到。產地分布只有2016年的抽驗資料。",
-   "中國大陸的針灸針產量和出口量，只看到新聞標題，沒有讀到可信來源。"
+   "中國大陸的針灸針產量和出口量，只看到新聞標題，沒有讀到可信來源。",
+   "ISO網站的條款不允許未經同意轉用內容，所以沒有逐項列出標準編號。"
   ]
  }
 }

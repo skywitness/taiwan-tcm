@@ -53,7 +53,7 @@ home() {
 <div><h3><a href="#training">中醫師怎麼培養</a></h3><p>台灣要讀七年，或大學畢業後再讀五年。其他地方的學制、實習和考試差很多。</p></div>
 <div><h3><a href="#techniques">有哪些中醫技術</a></h3><p>把脈、煎藥、針灸、拔罐到推拿，分別是什麼、有什麼風險、誰可以做。</p></div>
 <div><h3><a href="#herbs">藥材從哪裡來</a></h3><p>台灣2024年進口的中藥材，87.7%來自中國大陸（含香港）。</p></div>
-<div><h3><a href="#devices">器材從哪裡來</a></h3><p>針灸針、電針機和拔罐器的產地、國際標準和各地規定。</p></div></div></section>
+<div><h3><a href="#devices">器材從哪裡來</a></h3><p>針灸針的產地、中醫常用器材，以及各地怎麼管。</p></div></div></section>
 <section class="band"><h2>同樣叫中醫，管法差很多</h2><ul class="groups">${g}</ul></section>
 <section class="band cel"><h2>看診前先查三件事</h2><div class="cols">
 <div><h3>這個人有沒有執照</h3><p>多數地方有公開名冊可以查。名冊上的職稱也要看，例如香港的「註冊中醫」和「表列中醫」不一樣。</p><p><a href="#practitioners">各國查執照的地方</a></p></div>
@@ -117,9 +117,9 @@ herbs() {
 },
 devices() {
   const T = D.topics.devices, S = T.sources, N = T.needles, sec = t => T.sections.find(s => s.title === t), put = (t, k) => `<section class="band${k}"><h2>${t}</h2>${items(sec(t).items, S)}</section>`;
-  return `<section class="band"><h1>醫療器材從哪裡來</h1><p>這一頁整理中醫常用器材的產地、國際標準和各地規定。沒有列品牌，也不推薦產品。</p></section>
+  return `<section class="band"><h1>醫療器材從哪裡來</h1><p>這一頁整理中醫常用器材、針灸針的產地和各地規定。沒有列品牌，也不推薦產品。</p></section>
 <section class="band cel"><h2>2016年抽驗的針灸針，台灣製和中國大陸製各近一半</h2><p>食品藥物管理署2016年抽驗56件滅菌針灸針的產地。這是抽驗件數，不是市場占有率。<span class="meta">${cite(N.src, S)}</span></p>${bars(N.rows, '件')}${items(sec('台灣的針灸針從哪裡來').items.filter(x => !x.text.startsWith('抽到的')), S)}</section>
-<section class="band"><h2>常見器材和國際標準</h2><p>ISO是國際標準組織。有標準不代表這種器材有療效。</p><table class="stack"><thead><tr><th>器材</th><th>用途</th><th>ISO標準</th></tr></thead><tbody>${T.devices.map(x => `<tr><th>${esc(x.name)}</th><td data-l="用途">${esc(x.what)}</td><td data-l="標準"><span>${esc(x.iso)}<span class="meta">${cite(x.src, S)}</span></span></td></tr>`).join('')}</tbody></table></section>
+<section class="band"><h2>常見器材</h2><p>有國際標準（ISO）不代表這種器材有療效。</p><table class="stack"><thead><tr><th>器材</th><th>用途</th><th>ISO標準</th></tr></thead><tbody>${T.devices.map(x => `<tr><th>${esc(x.name)}</th><td data-l="用途"><span>${esc(x.what)}<span class="meta">${cite(x.src, S)}</span></span></td><td data-l="標準">${esc(x.iso)}</td></tr>`).join('')}</tbody></table></section>
 ${put('台灣怎麼管', ' cel')}${put('怎麼查一件器材是否合法', '')}${put('使用安全', ' cel')}
 <section class="band"><h2>各地怎麼管針灸針和電針機</h2><ul class="groups">${T.rules.map(r => `<li><div><h3>${by(r.id) ? link(by(r.id)) : esc(r.place)}</h3></div><p>${esc(r.text)}<span class="meta">${cite(r.src, S)}</span></p></li>`).join('')}</ul></section>
 ${put('日本和韓國的數字', ' cel')}${put('國際標準', '')}${lack(T, 1)}${sources(S)}`;

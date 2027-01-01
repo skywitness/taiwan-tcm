@@ -155,7 +155,7 @@
   "history": [
    {
     "year": "1956",
-    "text": "國務院批准在北京、上海、成都、廣州設立四所中醫學院，北京中醫學院在同年9月開學。",
+    "text": "8月6日，國務院同意在北京、上海、廣州、成都分別設立中醫學院。",
     "src": [
      "s11"
     ]
@@ -307,13 +307,13 @@
   {
    "key": "schools",
    "label_zh": "獨立設置的本科中醫藥院校",
-   "value": 27,
+   "value": 25,
    "unit": "所",
-   "as_of": "2026-09",
+   "as_of": "2016-10",
    "src": [
-    "s11"
+    "s24"
    ],
-   "note": "新華社報導數字，不含綜合大學內的中醫學院"
+   "note": "教育部2016年數字，沒有找到更新的官方數字；不含綜合大學內的中醫學院"
   },
   {
    "key": "other",
@@ -429,11 +429,11 @@
   },
   {
    "id": "s11",
-   "title": "新中国中医药高等教育70年：从守住根脉到走向世界",
-   "publisher": "新華網",
-   "url": "https://www.news.cn/politics/20260904/b235ecf7ac7342c5a68377cf38c4bb6b/c.html",
-   "type": "other",
-   "data_date": "2026-09-04"
+   "title": "上海中醫藥大學歷史沿革",
+   "publisher": "上海中醫藥大學",
+   "url": "https://xxgk.shutcm.edu.cn/2020/1102/c1342a127480/page.htm",
+   "type": "official",
+   "data_date": "2020"
   },
   {
    "id": "s12",
@@ -466,6 +466,14 @@
    "url": "https://bjggcx.wjw.beijing.gov.cn/Doctor/Index",
    "type": "official",
    "data_date": "2026-11-01"
+  },
+  {
+   "id": "s24",
+   "title": "我國中醫藥專業在校大學生達70餘萬",
+   "publisher": "中國教育部",
+   "url": "http://www.moe.gov.cn/jyb_xwfb/s5147/201610/t20161027_286236.html",
+   "type": "official",
+   "data_date": "2016-10-27"
   }
  ],
  "primary": [
