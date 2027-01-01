@@ -33,25 +33,25 @@ const primary = c => c.primary.map(p => c.numbers.find(n => n.label_zh === p));
 const link = c => `<a href="#c-${c.id}">${esc(c.name_zh)}</a>`;
 const by = id => C.find(c => c.id === id);
 
-const shelf = `<svg class="shelf" viewBox="0 0 1200 170" preserveAspectRatio="xMidYMax slice" role="img" aria-label="藥櫃上的青瓷罐、研缽和戥子">
-<defs><linearGradient id="g" x2="1"><stop stop-color="#f4fbf7"/><stop offset=".45" stop-color="#9cc9b6"/><stop offset="1" stop-color="#4f8f79"/></linearGradient><linearGradient id="w" x2="1"><stop stop-color="#fff"/><stop offset="1" stop-color="#b9c8d6"/></linearGradient><linearGradient id="b" x2="1"><stop stop-color="#ffdd86"/><stop offset="1" stop-color="#b57f1c"/></linearGradient></defs>
-${[[250, 1, 'g'], [345, .78, 'w'], [820, .9, 'g'], [925, 1.05, 'w'], [60, .9, 'w'], [1090, .85, 'g']].map(([x, k, f]) => `<g transform="translate(${x} 170) scale(${k})"><path d="M-34 0C-52-30-50-82-26-98L-26-108H26V-98C50-82 52-30 34 0Z" fill="url(#${f})"/><path d="M-32-108H32L27-120H-27Z" fill="url(#${f})"/><circle cy="-126" r="8" fill="url(#${f})"/><path d="M-20-72H20V-26H-20Z" fill="#b5301f"/><path d="M-11-60H11M-11-49H11M0-64V-34" stroke="#fff3d6" stroke-width="4" fill="none"/></g>`).join('')}
-<g transform="translate(585 170)"><path d="M-10-62L58-142" stroke="#a7742a" stroke-width="15" stroke-linecap="round"/><path d="M-10-62L58-142" stroke="#e7b45c" stroke-width="5" stroke-linecap="round"/><path d="M-62-74H62C60-38 42-14 24-10V0H-24V-10C-42-14-60-38-62-74Z" fill="url(#b)"/><ellipse cy="-74" rx="62" ry="11" fill="#7d5413"/></g>
-<g transform="translate(700 170)" fill="none" stroke="#8a5d14" stroke-width="2"><path d="M-35-118H75" stroke="#7a1b10" stroke-width="6" stroke-linecap="round"/><path d="M-20-118L-42-44M-20-118L2-44"/><path d="M-46-44Q-20-22 6-44Z" fill="url(#b)"/><path d="M45-118V-76"/><path d="M37-76H53L57-50H33Z" fill="url(#b)"/><path d="M5-118V-140"/></g>
-<g transform="translate(450 170)"><path d="M-46 0Q-50-34 0-36T46 0Z" fill="url(#w)"/><path d="M-34-30C-24-58-8-40 0-56S26-52 34-30Q0-20-34-30Z" fill="#a8622c"/><path d="M-22-34Q-12-50 2-40M4-36Q14-52 26-36" stroke="#5f3010" stroke-width="4" fill="none" stroke-linecap="round"/></g>
+const REGION = [['亞洲', 'tw cn hk mo sg my th vn kr jp'], ['大洋洲', 'au nz'], ['美洲', 'us ca'], ['歐洲', 'uk de ch pt'], ['非洲', 'za']];
+// 銀杏葉：x、y 是葉柄接點，r 是角度，k 是大小，c 是顏色編號
+const leaf = (x, y, r, k, c) => `<g transform="translate(${x} ${y}) rotate(${r}) scale(${k})"><path class="stem" d="M0 0C-1-14 2-26 0-40"/><path class="l${c}" d="M0-38C-14-52-46-60-66-82C-70-92-62-104-54-110C-50-118-40-124-32-124C-26-132-12-134-5-130C-3-118-2-108 0-98C2-108 4-119 7-131C15-135 27-132 33-124C42-124 51-117 54-109C63-103 70-92 66-82C46-60 14-52 0-38Z"/><path class="vein" d="M-3-46C-16-62-40-74-56-90M-2-46C-12-68-30-88-40-112M-1-46C-6-72-14-98-18-122M1-46C6-72 15-98 19-122M2-46C12-68 30-88 41-112M3-46C16-62 40-74 56-90"/></g>`;
+const art = `<svg class="art" viewBox="0 0 640 460" preserveAspectRatio="xMaxYMin slice" role="img" aria-label="銀杏枝葉">
+<path class="twig" d="M660 34C560 60 470 70 380 118C310 156 262 190 196 206"/><path class="twig t2" d="M470 82C450 140 430 180 396 226"/>
+${[[600, 50, 168, .95, 3], [560, 62, 205, 1.05, 1], [520, 68, 150, 1, 2], [470, 84, 20, .8, 3], [452, 120, 128, 1.1, 1], [430, 168, 232, 1, 2], [396, 226, 176, 1.25, 1], [396, 226, 222, 1, 3], [396, 226, 132, 1.05, 2], [372, 122, 338, .85, 1], [330, 146, 196, 1.1, 3], [286, 172, 318, .8, 2], [196, 206, 262, 1.05, 1], [196, 206, 214, .95, 2], [240, 194, 160, .85, 1], [90, 300, 300, .62, 1], [250, 440, 20, .55, 3], [560, 400, 335, .7, 1]].map(v => leaf(...v)).join('')}
 </svg>`;
 
 const V = {
 home() {
   const g = Object.keys(STATUS).map(k => `<li><div><h3>${STATUS[k][0]}</h3><small>${STATUS[k][1]}</small></div><div class="chips">${C.filter(c => c.status === k).map(link).join('')}</div></li>`).join('');
-  return `<section class="band intro"><h1>各國中醫、中醫師與診所</h1><p>收錄19個國家和地區。打開一格抽屜，看當地怎麼管中醫、誰可以看診、保險給不給付、診所去哪裡查。</p></section>
-${shelf}<section class="cab" aria-label="國家和地區目錄"><ul>${C.map(c => `<li><a class="drawer" href="#c-${c.id}"><b>${esc(c.name_zh)}</b><i></i></a></li>`).join('')}<li class="all"><a class="drawer" href="#compare"><b>一起比較</b><i></i></a></li></ul></section>
-<section class="band"><h2>同樣叫中醫，管法差很多</h2><ul class="groups">${g}</ul></section>
-<section class="band cel"><h2>看診前先查三件事</h2><div class="cols">
+  return `<section class="hero"><div><h1>各國中醫、中醫師與診所</h1><p>19個國家和地區怎麼管中醫、誰可以看診、保險給不給付、診所去哪裡查，每一項都附來源。</p><p class="go"><a href="#compare">比較兩個國家</a><a href="#practitioners">查執照</a></p></div>${art}</section>
+<section class="band places" aria-label="國家和地區目錄">${REGION.map(([t, ids]) => `<div><h2>${t}</h2><ul>${ids.split(' ').map(by).map(c => `<li><a href="#c-${c.id}"><b>${esc(c.name_zh)}</b><small>${STATUS[c.status][0]}</small></a></li>`).join('')}</ul></div>`).join('')}</section>
+<section class="band cel"><h2>同樣叫中醫，管法差很多</h2><ul class="groups">${g}</ul></section>
+<section class="band"><h2>看診前先查三件事</h2><div class="cols">
 <div><h3>這個人有沒有執照</h3><p>多數地方有公開名冊可以查。名冊上的職稱也要看，例如香港的「註冊中醫」和「表列中醫」不一樣。</p><p><a href="#practitioners">各國查執照的地方</a></p></div>
 <div><h3>這家診所有沒有登記</h3><p>有些地方管診所，有些只管人。能查到的官方名單整理在診所頁。</p><p><a href="#clinics">各國診所資料</a></p></div>
 <div><h3>保險給不給付</h3><p>有的全民健保給付，有的只給付特定病症的針灸，有的要自費。</p><p><a href="#compare">各國保險比較</a></p></div></div></section>
-<section class="band"><h2>名字相近，不一定是同一套</h2><div class="cols">
+<section class="band cel"><h2>名字相近，不一定是同一套</h2><div class="cols">
 <div><h3>韓醫學</h3><p>韓國自己發展的體系，有《東醫寶鑑》和四象體質醫學。和中醫共享古代漢文醫學的源頭，韓醫師另外考照。</p><p><a href="#c-kr">看韓國</a></p></div>
 <div><h3>漢方</h3><p>源自古代中國，在日本發展了一千多年。由一般醫師開立，診斷重視腹診。</p><p><a href="#c-jp">看日本</a></p></div>
 <div><h3>越南傳統醫學</h3><p>深受中國古代醫學影響，又發展出以本地藥材為主的「南藥」。</p><p><a href="#c-vn">看越南</a></p></div></div></section>`;
@@ -95,14 +95,14 @@ country(c) {
   const S = c.sources, i = C.indexOf(c), p = C[(i + C.length - 1) % C.length], n = C[(i + 1) % C.length];
   const secs = Object.keys(SEC).filter(k => c.sections[k].length);
   const J = c.jurisdictions;
-  return `<section class="band head"><h1>${esc(c.name_zh)}</h1><p class="term">${esc(c.local_term)}</p><p>${esc(c.summary)}</p></section>
+  return `<section class="band head"><div><h1>${esc(c.name_zh)}</h1><p class="term">${esc(c.local_term)}</p><p>${esc(c.summary)}</p></div><svg viewBox="-90 -150 180 160" aria-hidden="true">${leaf(0, 0, 14, 1, 1)}</svg></section>
 <div class="band toc" style="padding-block:6px">${[...secs.map(k => [k, SEC[k]]), ['lic', '查執照'], ['miss', '還缺什麼'], ['src', '資料來源']].map(([k, t]) => `<button type="button" data-go="${k}">${t}</button>`).join('')}</div>
-<section class="band cel"><h2>${STATUS[c.status][0]}</h2><p>${esc(c.status_note)}</p><p><b>公共保險：</b>${esc(c.cover.text)}。</p>
+<section class="band"><h2>${STATUS[c.status][0]}</h2><p>${esc(c.status_note)}</p><p><b>公共保險：</b>${esc(c.cover.text)}。</p>
 <div class="nums">${c.numbers.map(x => `<div>${num(c, x)}<p>${esc(x.label_zh)}</p><small>${esc(x.note)}${x.note ? '。' : ''}${date(x.as_of)}</small><span class="meta">${cite(x.src, S)}</span></div>`).join('')}</div></section>
-<section class="band" id="lic"><h2>查執照</h2>${c.check_licence ? `<p>${ext(c.check_licence.url, c.check_licence.name_zh)}</p><p>${esc(c.check_licence.how)}<span class="meta">${cite(c.check_licence.src, S)}</span></p>` : '<p>沒有找到民眾可以用的公開查詢頁。</p>'}
+<section class="band cel" id="lic"><h2>查執照</h2>${c.check_licence ? `<p>${ext(c.check_licence.url, c.check_licence.name_zh)}</p><p>${esc(c.check_licence.how)}<span class="meta">${cite(c.check_licence.src, S)}</span></p>` : '<p>沒有找到民眾可以用的公開查詢頁。</p>'}
 <h3 style="margin-top:28px">主管和辦理單位</h3><ul class="items">${c.regulator.map(r => `<li><b>${ext(r.url, r.name_zh)}</b>${r.name_local && r.name_local !== r.name_zh ? ` <small>${esc(r.name_local)}</small>` : ''}<br>${esc(r.role)}<span class="meta">${cite(r.src, S)}</span></li>`).join('')}</ul>
 ${J ? `<h3 style="margin-top:28px">各${c.id === 'ca' ? '省' : '州'}情況</h3><table class="stack"><thead><tr><th>${c.id === 'ca' ? '省' : '州'}</th><th>要不要執照</th><th>人數</th><th>主管機構</th></tr></thead><tbody>${J.map(j => `<tr><th>${esc(j.name_zh)}</th><td data-l="執照">${j.regulated ? '要' : '不要求針灸執照'}</td><td data-l="人數"><span>${j.practitioners ? `${fmt(j.practitioners)}人（${date(j.as_of)}）` : '沒有資料'}<span class="meta">${cite(j.src, S)}</span></span></td><td data-l="主管機構"><span>${esc(j.regulator || '無')}${safe(j.lookup_url) ? `，${ext(j.lookup_url, '查執照')}` : ''}</span></td></tr>`).join('')}</tbody></table><p><small>各地算法不同，不能直接相加。</small></p>` : ''}</section>
-${secs.map((k, x) => `<section class="band${x % 2 ? '' : ' cel'}" id="${k}"><h2>${SEC[k]}</h2>${k === 'history' ? `<ul class="items hist">${c.sections[k].map(h => `<li><b>${esc(h.year)}</b><span>${esc(h.text)}<span class="meta">${cite(h.src, S)}</span></span></li>`).join('')}</ul>` : items(c.sections[k], S)}${k === 'clinics' ? `<h3 style="margin-top:28px">官方診所資料</h3><p>${esc(c.clinic_data.text)}<span class="meta">${cite(c.clinic_data.src, S)}</span></p>${safe(c.clinic_data.url) ? `<p>${ext(c.clinic_data.url, '打開官方頁面')}</p>` : ''}${c.id === 'tw' || c.id === 'hk' ? '<p><a href="#clinics">看' + (c.id === 'tw' ? '各縣市診所數' : '18區公營診所地址') + '</a></p>' : ''}` : ''}</section>`).join('')}
+${secs.map((k, x) => `<section class="band${x % 2 ? ' cel' : ''}" id="${k}"><h2>${SEC[k]}</h2>${k === 'history' ? `<ul class="items hist">${c.sections[k].map(h => `<li><b>${esc(h.year)}</b><span>${esc(h.text)}<span class="meta">${cite(h.src, S)}</span></span></li>`).join('')}</ul>` : items(c.sections[k], S)}${k === 'clinics' ? `<h3 style="margin-top:28px">官方診所資料</h3><p>${esc(c.clinic_data.text)}<span class="meta">${cite(c.clinic_data.src, S)}</span></p>${safe(c.clinic_data.url) ? `<p>${ext(c.clinic_data.url, '打開官方頁面')}</p>` : ''}${c.id === 'tw' || c.id === 'hk' ? '<p><a href="#clinics">看' + (c.id === 'tw' ? '各縣市診所數' : '18區公營診所地址') + '</a></p>' : ''}` : ''}</section>`).join('')}
 <section class="band" id="miss"><h2>還缺什麼</h2><ul class="items">${c.missing.map(x => `<li>${esc(x)}</li>`).join('')}</ul></section>
 ${sources(S)}<div class="band pn"><a href="#c-${p.id}">上一個：${esc(p.name_zh)}</a><a href="#c-${n.id}">下一個：${esc(n.name_zh)}</a></div>`;
 }};
