@@ -1,0 +1,666 @@
+{
+ "id": "hk",
+ "name_zh": "香港",
+ "name_en": "Hong Kong",
+ "local_term": "註冊中醫；另有過渡安排下的表列中醫",
+ "status": "statutory",
+ "status_note": "《中醫藥條例》規定中醫必須註冊，或在過渡安排下列入名單，才可以執業，適用於全香港。",
+ "summary": "香港用一部專門的法律管理中醫，執業者分成註冊中醫和表列中醫兩類，可以在官方網站查名單。要成為註冊中醫，一般要讀完認可的中醫學位並通過執業資格試。多數中醫在私人市場執業，政府也在18區各設一間有資助的中醫診所，首間中醫醫院已在2025年12月啟用。",
+ "regulator": [
+  {
+   "name_zh": "香港中醫藥管理委員會（中醫組）",
+   "name_local": "Chinese Medicine Council of Hong Kong",
+   "url": "https://www.cmchk.org.hk/",
+   "role": "負責中醫註冊、執業資格試、表列中醫名單、進修要求與紀律事務",
+   "src": [
+    "s2",
+    "s3",
+    "s4",
+    "s6"
+   ]
+  },
+  {
+   "name_zh": "醫務衞生局",
+   "name_local": "Health Bureau",
+   "url": "https://www.healthbureau.gov.hk/",
+   "role": "制定中醫藥政策，2025年12月發表《中醫藥發展藍圖》",
+   "src": [
+    "s7",
+    "s18"
+   ]
+  }
+ ],
+ "sections": {
+  "legal": [
+   {
+    "text": "《中醫藥條例》（第549章）所說的中醫執業，包括以傳統中醫學為基礎，在全科、針灸或骨傷方面診斷、治療、預防疾病，以及開中藥處方。",
+    "as_of": "2018-06-28",
+    "src": [
+     "s2"
+    ]
+   },
+   {
+    "text": "沒有註冊、也不在表列名單上的人執業屬於犯罪，可處第6級罰款及監禁三年；循公訴程序定罪，刑期上限更高。",
+    "as_of": "2025-06-04",
+    "src": [
+     "s2",
+     "s9"
+    ]
+   },
+   {
+    "text": "註冊中醫可以使用「註冊中醫」名銜，並標示全科、針灸或骨傷。表列中醫只能用「中醫」或「中醫師」，兩者名銜不同。",
+    "as_of": "2018-06-28",
+    "src": [
+     "s2"
+    ]
+   },
+   {
+    "text": "表列中醫是過渡安排：2000年1月3日當天已在香港執業、並在期限內申請的人，可以繼續執業，直到轉為註冊、申請遭拒、被除名，或到政府公布的終止日期。截至2025年12月的政府文件，終止日期仍未訂出。",
+    "as_of": "2025-12",
+    "src": [
+     "s2",
+     "s5",
+     "s7"
+    ]
+   },
+   {
+    "text": "政府表示會檢視行業發展，考慮修訂《中醫藥條例》的規管框架，但文件沒有列出時間表。",
+    "as_of": "2026-02-13",
+    "src": [
+     "s7",
+     "s8"
+    ]
+   }
+  ],
+  "qualification": [
+   {
+    "text": "報考執業資格試的人，要先讀完中醫組認可的中醫本科學位課程。課程至少五年全日制，並包含不少於30週的臨床實習；函授、線上或自學課程不獲承認。",
+    "as_of": "2026",
+    "src": [
+     "s3"
+    ]
+   },
+   {
+    "text": "執業資格試分兩部分：第一部分是兩張選擇題筆試卷，第二部分是臨床考試，以口試方式進行。要先通過筆試才能考臨床，及格後仍須申請註冊證明書和執業證明書才可執業。",
+    "as_of": "2026",
+    "src": [
+     "s3"
+    ]
+   },
+   {
+    "text": "執業證明書通常每三年續領一次。註冊中醫每個三年周期要取得至少60分的進修分數，才可續領。",
+    "as_of": "2025-09-26",
+    "src": [
+     "s4"
+    ]
+   },
+   {
+    "text": "外地畢業生也走同一個考試。2023年1月1日起入學的人，必須讀認可課程；更早入學而院校符合條件的，可由中醫組個別審核。",
+    "as_of": "2026",
+    "src": [
+     "s3"
+    ]
+   },
+   {
+    "text": "香港有三所大學開辦由公帑資助的六年制中醫本科課程。",
+    "as_of": "2025-12",
+    "src": [
+     "s7"
+    ]
+   }
+  ],
+  "insurance": [
+   {
+    "text": "政府資助的中醫門診設在18區的中醫診所，供香港居民使用，每次每項服務收費120港元。領取綜援的人，以及75歲或以上領取長者生活津貼的人，可獲豁免。",
+    "as_of": "2027-01",
+    "src": [
+     "s11"
+    ]
+   },
+   {
+    "text": "長者醫療券每年給65歲或以上的合資格長者2,000港元，可用於中醫服務。截至2025年12月，有4,752名中醫參加這個計劃。",
+    "as_of": "2025-12",
+    "src": [
+     "s8",
+     "s16"
+    ]
+   },
+   {
+    "text": "自2006年12月1日起，《僱傭條例》承認註冊中醫簽發的病假證明等文件。勞工處說明，只有註冊中醫（包括有限制註冊的中醫）獲承認。",
+    "as_of": "2006-12-01",
+    "src": [
+     "s10"
+    ]
+   }
+  ],
+  "history": [
+   {
+    "year": "1999",
+    "text": "立法會通過《中醫藥條例》，同年成立中醫藥管理委員會。",
+    "src": [
+     "s7"
+    ]
+   },
+   {
+    "year": "2000",
+    "text": "中醫註冊制度開始實施，已在執業的中醫可在8月16日至12月30日申請成為表列中醫。",
+    "src": [
+     "s5",
+     "s7"
+    ]
+   },
+   {
+    "year": "2002",
+    "text": "中醫組在年底完成對表列中醫的註冊資格評核。",
+    "src": [
+     "s7"
+    ]
+   },
+   {
+    "year": "2003",
+    "text": "政府開始在18區各設一間中醫診所暨教研中心，並提供資助。",
+    "src": [
+     "s7"
+    ]
+   },
+   {
+    "year": "2006",
+    "text": "12月1日起，註冊中醫簽發的病假證明在《僱傭條例》下獲承認。",
+    "src": [
+     "s10"
+    ]
+   },
+   {
+    "year": "2023",
+    "text": "10月1日起，每年資助門診名額由約60萬增至80萬。",
+    "src": [
+     "s7",
+     "s8"
+    ]
+   },
+   {
+    "year": "2025",
+    "text": "12月11日香港中醫醫院分階段投入服務，12月18日政府公布首份《中醫藥發展藍圖》。",
+    "src": [
+     "s14",
+     "s18"
+    ]
+   },
+   {
+    "year": "2026",
+    "text": "12月11日起，香港中醫醫院分階段開展24小時住院服務。",
+    "src": [
+     "s15"
+    ]
+   }
+  ],
+  "clinics": [
+   {
+    "text": "規管私人診所處所的《私營醫療機構條例》，對象是註冊醫生和牙醫執業的處所。中醫診所主要透過「執業者必須註冊或表列」來規管。",
+    "as_of": "2025-06-04",
+    "src": [
+     "s9"
+    ]
+   },
+   {
+    "text": "公營體系的基層服務是18區各一間的中醫診所暨教研中心，提供內科和針灸，部分診所另有骨傷推拿。",
+    "as_of": "2027-01",
+    "src": [
+     "s11"
+    ]
+   },
+   {
+    "text": "超過九成的中醫在私人市場執業。",
+    "as_of": "2025-12",
+    "src": [
+     "s7"
+    ]
+   },
+   {
+    "text": "香港中醫醫院設有六個中醫分科，由香港浸會大學投得承辦合約，另設公司負責營運。2026年12月首階段先開93張24小時住院病床，預計2030年年底啟用全部400張。",
+    "as_of": "2026-12-09",
+    "src": [
+     "s7",
+     "s14",
+     "s15",
+     "s18"
+    ]
+   },
+   {
+    "text": "27間公立醫院提供中西醫協作服務，共有70個服務點。",
+    "as_of": "2025-12",
+    "src": [
+     "s8",
+     "s13"
+    ]
+   }
+  ]
+ },
+ "numbers": [
+  {
+   "key": "practitioners",
+   "label_zh": "註冊中醫",
+   "value": 8720,
+   "unit": "人",
+   "as_of": "2026-09-30",
+   "src": [
+    "s1"
+   ],
+   "note": "不含有限制註冊中醫及表列中醫"
+  },
+  {
+   "key": "practitioners",
+   "label_zh": "表列中醫",
+   "value": 1959,
+   "unit": "人",
+   "as_of": "2026-09-30",
+   "src": [
+    "s1"
+   ],
+   "note": "過渡安排下仍可執業、尚未註冊者"
+  },
+  {
+   "key": "practitioners",
+   "label_zh": "有限制註冊中醫",
+   "value": 34,
+   "unit": "人",
+   "as_of": "2026-09-30",
+   "src": [
+    "s1"
+   ],
+   "note": "只可在核准的限定範圍內執業"
+  },
+  {
+   "key": "clinics",
+   "label_zh": "政府資助的18區中醫診所",
+   "value": 18,
+   "unit": "間",
+   "as_of": "2025",
+   "src": [
+    "s12",
+    "s13"
+   ],
+   "note": "只計公營資助診所，不含私人診所"
+  },
+  {
+   "key": "visits",
+   "label_zh": "18區中醫診所每年資助門診名額",
+   "value": 800000,
+   "unit": "個",
+   "as_of": "2025",
+   "src": [
+    "s13",
+    "s11"
+   ],
+   "note": "名額，不是實際就診人次"
+  },
+  {
+   "key": "visits",
+   "label_zh": "18區中醫診所就診人次",
+   "value": 1600000,
+   "unit": "人次",
+   "as_of": "2025",
+   "src": [
+    "s13",
+    "s8"
+   ],
+   "note": "約數，含資助與非資助服務"
+  },
+  {
+   "key": "visits",
+   "label_zh": "私人中醫診所就診人次",
+   "value": 17000000,
+   "unit": "人次",
+   "as_of": "2025",
+   "src": [
+    "s13"
+   ],
+   "note": "約數"
+  },
+  {
+   "key": "hospitals",
+   "label_zh": "香港中醫醫院首階段24小時住院病床",
+   "value": 93,
+   "unit": "張",
+   "as_of": "2026-12-11",
+   "src": [
+    "s15"
+   ],
+   "note": "不含臨床試驗病床20張與加護病床2張；全部規劃為400張"
+  },
+  {
+   "key": "visits",
+   "label_zh": "香港中醫醫院門診人次",
+   "value": 140000,
+   "unit": "人次",
+   "as_of": "2026-11-30",
+   "src": [
+    "s15"
+   ],
+   "note": "原文為「逾14萬」，自2025年12月啟用起計"
+  }
+ ],
+ "check_licence": {
+  "name_zh": "註冊中醫名單與表列中醫名單",
+  "url": "https://www.cmchk.org.hk/cmp/chi/index.html",
+  "how": "在中醫藥管理委員會的中醫規管頁，選「註冊中醫名單」或「表列中醫名單」，查看執業者是否在名單上。兩份名單分開，要先確認對方屬於哪一類。",
+  "src": [
+   "s6"
+  ]
+ },
+ "clinic_data": {
+  "availability": "partial_list",
+  "text": "公營部分有開放資料：醫院管理局在資料一線通提供18間中醫診所暨教研中心的名稱、地區和地址，格式為JSON和XLSX，每年更新，註明來源即可使用，包括商業用途。該檔案沒有電話，電話在醫管局網頁。私人中醫診所沒有找到官方名單或總數。",
+  "url": "https://data.gov.hk/en-data/dataset/hospital-hadata-cmctr-facilities",
+  "src": [
+   "s11",
+   "s12",
+   "s17"
+  ]
+ },
+ "public_clinics": [
+  {
+   "name": "中西區中醫診所暨教研中心",
+   "district": "中西區",
+   "address": "香港上環普仁街12號東華醫院鶴堅士樓及楊國璋樓1樓",
+   "src": [
+    "s12"
+   ]
+  },
+  {
+   "name": "東區中醫診所暨教研中心",
+   "district": "東區",
+   "address": "香港柴灣樂民道3號東區尤德夫人那打素醫院專科門診大樓地庫4樓西翼",
+   "src": [
+    "s12"
+   ]
+  },
+  {
+   "name": "南區中醫診所暨教研中心",
+   "district": "南區",
+   "address": "香港香港仔水塘道10號賽馬會診療所2樓",
+   "src": [
+    "s12"
+   ]
+  },
+  {
+   "name": "灣仔區中醫診所暨教研中心",
+   "district": "灣仔區",
+   "address": "香港灣仔皇后大道東282號鄧肇堅醫院社區日間醫療中心2樓",
+   "src": [
+    "s12"
+   ]
+  },
+  {
+   "name": "九龍城區中醫診所暨教研中心",
+   "district": "九龍城區",
+   "address": "九龍何文田愛民邨保民樓401-412室",
+   "src": [
+    "s12"
+   ]
+  },
+  {
+   "name": "油尖旺區中醫診所暨教研中心",
+   "district": "油尖旺區",
+   "address": "九龍佐敦加士居道30號伊利沙伯醫院R座9樓",
+   "src": [
+    "s12"
+   ]
+  },
+  {
+   "name": "深水埗區中醫診所暨教研中心",
+   "district": "深水埗區",
+   "address": "九龍深水埗長沙灣道303號長沙灣政府合署1樓",
+   "src": [
+    "s12"
+   ]
+  },
+  {
+   "name": "黃大仙區中醫診所暨教研中心",
+   "district": "黃大仙區",
+   "address": "九龍樂富杏林街10號香港佛教醫院C座地下及閣樓",
+   "src": [
+    "s12"
+   ]
+  },
+  {
+   "name": "觀塘區中醫診所暨教研中心",
+   "district": "觀塘區",
+   "address": "九龍牛頭角定安街60號牛頭角賽馬會診所4樓",
+   "src": [
+    "s12"
+   ]
+  },
+  {
+   "name": "大埔區中醫診所暨教研中心",
+   "district": "大埔區",
+   "address": "新界大埔全安路11號雅麗氏何妙齡那打素醫院J座地下",
+   "src": [
+    "s12"
+   ]
+  },
+  {
+   "name": "元朗區中醫診所暨教研中心",
+   "district": "元朗區",
+   "address": "新界元朗西菁街26號容鳳書健康中心3樓",
+   "src": [
+    "s12"
+   ]
+  },
+  {
+   "name": "屯門區中醫診所暨教研中心",
+   "district": "屯門區",
+   "address": "新界屯門屯利街6號仁愛分科診所5樓",
+   "src": [
+    "s12"
+   ]
+  },
+  {
+   "name": "北區中醫診所暨教研中心",
+   "district": "北區",
+   "address": "新界粉嶺璧峰路2號粉嶺健康中心7樓",
+   "src": [
+    "s12"
+   ]
+  },
+  {
+   "name": "沙田區中醫診所暨教研中心",
+   "district": "沙田區",
+   "address": "新界沙田大圍文禮路2號沙田(大圍)診所地下",
+   "src": [
+    "s12"
+   ]
+  },
+  {
+   "name": "西貢區中醫診所暨教研中心",
+   "district": "西貢區",
+   "address": "新界將軍澳坑口寶寧里2號將軍澳醫院日間醫療大樓6樓",
+   "src": [
+    "s12"
+   ]
+  },
+  {
+   "name": "荃灣區中醫診所暨教研中心",
+   "district": "荃灣區",
+   "address": "新界荃灣仁濟街7-11號仁濟醫院C座4樓",
+   "src": [
+    "s12"
+   ]
+  },
+  {
+   "name": "葵青區中醫診所暨教研中心",
+   "district": "葵青區",
+   "address": "新界葵涌麗祖路77號下葵涌分科診所及特殊教育服務中心地下",
+   "src": [
+    "s12"
+   ]
+  },
+  {
+   "name": "離島區中醫診所暨教研中心",
+   "district": "離島區",
+   "address": "新界大嶼山東涌富東街6號東涌健康中心第2座1樓",
+   "src": [
+    "s12"
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "id": "s1",
+   "title": "中醫師數目（psi-nsp-num-of-cmp_tc.csv）",
+   "publisher": "香港中醫藥管理委員會／衞生署",
+   "url": "https://www.cmchk.org.hk/datagovhk/psistore/stat/psi-nsp-num-of-cmp_tc.csv",
+   "type": "official",
+   "data_date": "2026-09-30"
+  },
+  {
+   "id": "s2",
+   "title": "Chinese Medicine Ordinance (Cap. 549)，2018年6月28日版本",
+   "publisher": "香港律政司（世界貿易組織網站所載副本）",
+   "url": "https://www.importlicensing.wto.org/sites/default/files/members/64/Chinese%20Medicine%20Ordinance%20Cap%20549_28.06.2018.pdf",
+   "type": "law",
+   "data_date": "2018-06-28"
+  },
+  {
+   "id": "s3",
+   "title": "中醫執業資格試考生手冊2026",
+   "publisher": "香港中醫藥管理委員會中醫組",
+   "url": "https://www.cmchk.org.hk/cmp/pdf/Handbook2026LE.pdf",
+   "type": "official",
+   "data_date": "2026"
+  },
+  {
+   "id": "s4",
+   "title": "註冊中醫進修中醫藥學手冊",
+   "publisher": "香港中醫藥管理委員會中醫組",
+   "url": "https://www.cmchk.org.hk/cmp/pdf/handbk_RCMP_c_softcopy_20250926.pdf",
+   "type": "official",
+   "data_date": "2025-09-26"
+  },
+  {
+   "id": "s5",
+   "title": "中醫註冊過渡性安排",
+   "publisher": "香港中醫藥管理委員會",
+   "url": "https://www.cmchk.org.hk/cmp/chi/main_rcmp09.htm",
+   "type": "official",
+   "data_date": ""
+  },
+  {
+   "id": "s6",
+   "title": "中醫規管制度（首頁）",
+   "publisher": "香港中醫藥管理委員會",
+   "url": "https://www.cmchk.org.hk/cmp/chi/index.html",
+   "type": "official",
+   "data_date": ""
+  },
+  {
+   "id": "s7",
+   "title": "中醫藥發展藍圖 補充文件",
+   "publisher": "香港醫務衞生局",
+   "url": "https://www.healthbureau.gov.hk/CMDevBlueprint/pdf/CMDevBlueprint_Supplement_tc.pdf",
+   "type": "official",
+   "data_date": "2025-12"
+  },
+  {
+   "id": "s8",
+   "title": "立法會衞生事務委員會：中醫藥發展（2026年2月13日討論文件）",
+   "publisher": "香港醫務衞生局／立法會",
+   "url": "https://www.legco.gov.hk/yr2026/chinese/panels/hs/papers/hs20260213cb3-101-3-c.pdf",
+   "type": "official",
+   "data_date": "2026-02-13"
+  },
+  {
+   "id": "s9",
+   "title": "立法會十五題：規管中式養生和保健處所",
+   "publisher": "香港政府新聞公報",
+   "url": "https://www.info.gov.hk/gia/general/202506/04/P2025060400428.htm",
+   "type": "official",
+   "data_date": "2025-06-04"
+  },
+  {
+   "id": "s10",
+   "title": "Certification for Employee Benefits (Chinese Medicine)(Miscellaneous Amendments) Ordinance 2006 – FAQ",
+   "publisher": "香港勞工處",
+   "url": "https://www.labour.gov.hk/eng/public/wcp/ChineseMedicineFAQ.pdf",
+   "type": "official",
+   "data_date": "2006"
+  },
+  {
+   "id": "s11",
+   "title": "政府資助中醫門診服務",
+   "publisher": "香港醫院管理局中醫部",
+   "url": "https://cmk.ha.org.hk/zh-cht/services/GovtSubsidisedCMServices",
+   "type": "official",
+   "data_date": ""
+  },
+  {
+   "id": "s12",
+   "title": "List of Chinese Medicine Clinics cum Training and Research Centres（facility-cmctr.json）",
+   "publisher": "香港醫院管理局／資料一線通",
+   "url": "https://www.ha.org.hk/opendata/cmctr/facility-cmctr.json",
+   "type": "official",
+   "data_date": ""
+  },
+  {
+   "id": "s13",
+   "title": "Chapter 19: Health – Hong Kong Yearbook 2025",
+   "publisher": "香港特別行政區政府",
+   "url": "https://www.yearbook.gov.hk/2025/en/pdf/E19.pdf",
+   "type": "official",
+   "data_date": "2025"
+  },
+  {
+   "id": "s14",
+   "title": "The Chinese Medicine Hospital of Hong Kong commences operations today",
+   "publisher": "香港政府新聞公報",
+   "url": "https://www.info.gov.hk/gia/general/202512/11/P2025121100320.htm",
+   "type": "official",
+   "data_date": "2025-12-11"
+  },
+  {
+   "id": "s15",
+   "title": "香港中醫醫院投入服務一周年 開展24小時住院服務",
+   "publisher": "香港政府新聞公報",
+   "url": "https://www.info.gov.hk/gia/general/202612/09/P2026120900303.htm",
+   "type": "official",
+   "data_date": "2026-12-09"
+  },
+  {
+   "id": "s16",
+   "title": "立法會衞生事務委員會：長者醫療券計劃文件",
+   "publisher": "香港醫務衞生局／立法會",
+   "url": "https://www.legco.gov.hk/yr2025/chinese/panels/hs/papers/hs20250509cb3-639-4-c.pdf",
+   "type": "official",
+   "data_date": "2025-05-09"
+  },
+  {
+   "id": "s17",
+   "title": "使用條款及條件",
+   "publisher": "資料一線通 DATA.GOV.HK",
+   "url": "https://data.gov.hk/tc/terms-and-conditions",
+   "type": "official",
+   "data_date": ""
+  },
+  {
+   "id": "s18",
+   "title": "立法會衞生事務委員會：中醫藥發展背景資料簡介（2026年2月13日）",
+   "publisher": "香港立法會秘書處",
+   "url": "https://www.legco.gov.hk/yr2026/chinese/panels/hs/papers/hs20260213cb3-101-4-c.pdf",
+   "type": "official",
+   "data_date": "2026-02-13"
+  }
+ ],
+ "primary": [
+  "註冊中醫",
+  "表列中醫"
+ ],
+ "cover": {
+  "level": "partial",
+  "text": "18區公營診所有資助門診；長者醫療券可用於中醫"
+ },
+ "missing": [
+  "私人中醫診所總數沒有官方數字。",
+  "《中醫藥條例》讀的是2018年版本，之後的修訂沒有逐條核對。",
+  "私人醫療保險的保障情況。"
+ ]
+}

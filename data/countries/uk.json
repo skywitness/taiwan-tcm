@@ -1,0 +1,472 @@
+{
+ "id": "uk",
+ "name_zh": "英國",
+ "name_en": "United Kingdom",
+ "local_term": "acupuncturist（針灸師）、traditional Chinese medicine practitioner（中醫從業者）；都不是法定職稱",
+ "status": "voluntary",
+ "status_note": "針灸師與中草藥從業者沒有全國性的法定註冊，靠專業團體的自願名冊；各地只管扎針場所與衛生。",
+ "summary": "在英國，沒有醫師身分的人也可以學針灸、執業，法律不要求向全國性機構註冊。想確認對方背景，可以查經專業標準局認可的自願名冊。地方政府管的是場所和衛生，威爾斯從2024年底起改採強制執照。",
+ "regulator": [
+  {
+   "name_zh": "專業標準局（認可自願名冊）",
+   "name_local": "Professional Standards Authority (PSA)",
+   "url": "https://professionalstandards.org.uk/what-we-do/accredited-registers/find-a-register/detail/british-acupuncture-council",
+   "role": "審查並認可未受法律規範職業的名冊，本身不發執照給針灸師",
+   "src": [
+    "s1",
+    "s2"
+   ]
+  },
+  {
+   "name_zh": "英國針灸協會（自願名冊）",
+   "name_local": "British Acupuncture Council (BAcC)",
+   "url": "https://acupuncture.org.uk/find-an-acupuncturist/",
+   "role": "管理傳統針灸師名冊，名冊獲專業標準局認可",
+   "src": [
+    "s1",
+    "s3"
+   ]
+  },
+  {
+   "name_zh": "地方政府",
+   "name_local": "Local authorities",
+   "url": "https://www.legislation.gov.uk/ukpga/1982/30/part/VIII",
+   "role": "依各地法規登記或核發扎針執照，著重場所清潔與器具消毒",
+   "src": [
+    "s4",
+    "s6",
+    "s7"
+   ]
+  },
+  {
+   "name_zh": "藥品與醫療產品管理局",
+   "name_local": "Medicines and Healthcare products Regulatory Agency (MHRA)",
+   "url": "https://gov.uk/guidance/guidance-on-new-provisions-for-traditional-herbal-medicinal-products-and-homoeopathic-medicinal-products",
+   "role": "管理草藥產品的上市與傳統草藥註冊",
+   "src": [
+    "s9",
+    "s10"
+   ]
+  }
+ ],
+ "sections": {
+  "legal": [
+   {
+    "text": "國民保健署的說明指出，整脊師和整骨師必須依法註冊，其他輔助療法治療師與草藥從業者則不用。醫師做針灸時，受的是醫師本身的法律規範。",
+    "as_of": "2026-05-01",
+    "src": [
+     "s5",
+     "s8"
+    ]
+   },
+   {
+    "text": "英格蘭的地方議會可以決定在轄區採用1982年地方政府法的規定。採用後，做針灸的人和場所都要向地方政府登記。醫師、牙醫師以及在他們監督下的人員不在此限。",
+    "as_of": "1982",
+    "src": [
+     "s4"
+    ]
+   },
+   {
+    "text": "威爾斯自2024年11月29日起實施特殊處置執照制度，針灸（含乾針）列入其中。個人要有執照，場所或車輛要有核准證明。",
+    "as_of": "2024-11-29",
+    "src": [
+     "s6",
+     "s11"
+    ]
+   },
+   {
+    "text": "蘇格蘭把針灸列入皮膚穿刺業務，2006年4月1日起經營者要有執照，受法律規範的醫療專業人員除外。",
+    "as_of": "2006-04-01",
+    "src": [
+     "s7"
+    ]
+   },
+   {
+    "text": "從業者可以在自己的場所，當面判斷求診者的需要後為他個別調製草藥，不必取得上市許可；但不可大量或以工業方式製造，也不能含法規列明的禁用成分。",
+    "as_of": "2012",
+    "src": [
+     "s12"
+    ]
+   }
+  ],
+  "qualification": [
+   {
+    "text": "法律沒有規定針灸師要念什麼學校或考什麼試。要成為英國針灸協會正式會員，需完成經英國針灸認證委員會認證的課程，程度相當於榮譽學士（第6級），或走同等學歷審查。",
+    "as_of": "2025",
+    "src": [
+     "s1"
+    ]
+   },
+   {
+    "text": "就業資訊網站 Prospects 說明，經認證的課程涵蓋中醫理論、西方醫學、研究方法與執業管理，學生至少要在臨床環境實習400小時。",
+    "as_of": "",
+    "src": [
+     "s13"
+    ]
+   },
+   {
+    "text": "協會每年抽查會員的繼續教育紀錄，正式會員原則上要加入團體責任保險。",
+    "as_of": "2025",
+    "src": [
+     "s1"
+    ]
+   },
+   {
+    "text": "另一個團體「英國中醫藥學會（ATCM）」涵蓋針灸、中草藥與推拿，已通過專業標準局第一階段的暫定審查，正在申請完整認可；在取得之前不能使用認可標章。",
+    "as_of": "2024-10",
+    "src": [
+     "s14",
+     "s15"
+    ]
+   }
+  ],
+  "insurance": [
+   {
+    "text": "國民保健署網站說，可能依證據提供部分輔助療法，例如為長期疼痛、偏頭痛或嚴重打嗝的人提供針灸；草藥則不在服務範圍。",
+    "as_of": "2026-05-01",
+    "src": [
+     "s5"
+    ]
+   },
+   {
+    "text": "英國國家健康與照顧卓越研究院（NICE）2021年的慢性疼痛指引，把一個療程的針灸或乾針列為原發性慢性疼痛可考慮的選項，並限制醫療人員總時數不超過5小時，也有場所、人員職級與成本條件。這是政策建議，不代表保證有效。",
+    "as_of": "2021-04-07",
+    "src": [
+     "s16"
+    ]
+   },
+   {
+    "text": "NICE 的頭痛指引把針灸列為慢性緊縮型頭痛的預防選項之一；偏頭痛則是在幾種藥物無效、不能耐受或不適合時才考慮。偏頭痛建議在2025年修訂。",
+    "as_of": "2025",
+    "src": [
+     "s17"
+    ]
+   }
+  ],
+  "history": [
+   {
+    "year": "1982",
+    "text": "國會通過地方政府法，讓英格蘭與威爾斯的地方政府可以登記針灸業者與場所。",
+    "src": [
+     "s4"
+    ]
+   },
+   {
+    "year": "2000",
+    "text": "上議院科學與技術委員會的報告認為，針灸與草藥是可以走向法定規範的兩個領域。",
+    "src": [
+     "s18"
+    ]
+   },
+   {
+    "year": "2006",
+    "text": "蘇格蘭開始要求提供皮膚穿刺（含針灸）的業者領執照。",
+    "src": [
+     "s7"
+    ]
+   },
+   {
+    "year": "2013",
+    "text": "英國針灸協會的名冊在3月14日首次獲得認可。",
+    "src": [
+     "s1"
+    ]
+   },
+   {
+    "year": "2014",
+    "text": "5月1日起，在英國販售的成品草藥必須有上市許可或傳統草藥註冊，過渡期庫存不得再賣。",
+    "src": [
+     "s10"
+    ]
+   },
+   {
+    "year": "2015",
+    "text": "政府公布專家報告，討論是否規範草藥從業者與產品。",
+    "src": [
+     "s19"
+    ]
+   },
+   {
+    "year": "2017",
+    "text": "政府表示暫不建立法定註冊，改以認可的自願名冊累積經驗，日後有更多證據再考慮。",
+    "src": [
+     "s20"
+    ]
+   },
+   {
+    "year": "2024",
+    "text": "威爾斯率先在英國實施針灸等特殊處置的強制執照。",
+    "src": [
+     "s11"
+    ]
+   }
+  ],
+  "clinics": [
+   {
+    "text": "開針灸場所不限醫師，但要看所在地的規定。英格蘭採登記制，由各地議會決定是否採用，並可訂清潔與消毒細則；蘇格蘭和威爾斯則採執照制。",
+    "as_of": "2024",
+    "src": [
+     "s4",
+     "s6",
+     "s7"
+    ]
+   },
+   {
+    "text": "威爾斯政府估計，約有2,000多處場所需要核准、4,000多名從業者需要執照，但這包含刺青、穿孔和電解除毛，不能當成針灸診所數。",
+    "as_of": "2024-11-29",
+    "src": [
+     "s11"
+    ]
+   },
+   {
+    "text": "2009年的全國調查推估，英國一年約有380萬次針灸治療，約三分之一在國民保健署體系內進行。",
+    "as_of": "2009",
+    "src": [
+     "s21"
+    ]
+   },
+   {
+    "text": "中草藥成品要在市面販售，須申請傳統草藥註冊。除了英國單獨適用的規定外，申請人要提出該產品或相當產品在歐盟或歐洲經濟區使用15年的證據。",
+    "as_of": "2024-12-31",
+    "src": [
+     "s9"
+    ]
+   }
+  ]
+ },
+ "numbers": [
+  {
+   "key": "acupuncturists",
+   "label_zh": "英國針灸協會名冊人數",
+   "value": 2159,
+   "unit": "人",
+   "as_of": "2025-02",
+   "src": [
+    "s1"
+   ],
+   "note": "自願名冊，只含傳統針灸師；沒有加入的人、做針灸的醫師與物理治療師不在內"
+  },
+  {
+   "key": "practitioners",
+   "label_zh": "英國中醫藥學會（ATCM）名冊人數",
+   "value": 695,
+   "unit": "人",
+   "as_of": "2024-10",
+   "src": [
+    "s14"
+   ],
+   "note": "自願名冊，涵蓋針灸、中草藥、推拿，其中7人在海外；日期為報告公布日，原表沒有標統計日。可能與其他名冊重複，不可相加"
+  },
+  {
+   "key": "visits",
+   "label_zh": "一年針灸治療次數（推估）",
+   "value": 3800000,
+   "unit": "次",
+   "as_of": "2009",
+   "src": [
+    "s21"
+   ],
+   "note": "依2009年4至5月對從業者的問卷推估，包含醫師、物理治療師、護理師與獨立針灸師；資料已舊"
+  }
+ ],
+ "check_licence": {
+  "name_zh": "英國針灸協會：尋找針灸師（自願名冊）",
+  "url": "https://acupuncture.org.uk/find-an-acupuncturist/",
+  "how": "輸入地點並選擇搜尋範圍（2到100英里），結果依距離排列會員。這是自願名冊，查不到不代表違法，只代表不是該會會員。",
+  "src": [
+   "s3",
+   "s2"
+  ]
+ },
+ "clinic_data": {
+  "availability": "lookup_only",
+  "text": "沒有全國性的中醫或針灸診所清單。場所登記分散在各地方政府；協會網站只能依地點查會員，頁面沒有顯示總筆數，也沒有看到可下載的檔案。",
+  "url": "https://acupuncture.org.uk/find-an-acupuncturist/",
+  "src": [
+   "s3",
+   "s4"
+  ]
+ },
+ "sources": [
+  {
+   "id": "s1",
+   "title": "BAcC Full Renewal Assessment Outcome 2025",
+   "publisher": "Professional Standards Authority",
+   "url": "https://www.professionalstandards.org.uk/sites/default/files/attachments/BAcC%20Full%20Renewal%20Assessment%20Outcome%202025%20V2.pdf",
+   "type": "official",
+   "data_date": "2025-02"
+  },
+  {
+   "id": "s2",
+   "title": "British Acupuncture Council (Find a register)",
+   "publisher": "Professional Standards Authority",
+   "url": "https://professionalstandards.org.uk/what-we-do/accredited-registers/find-a-register/detail/british-acupuncture-council",
+   "type": "official",
+   "data_date": ""
+  },
+  {
+   "id": "s3",
+   "title": "Find an acupuncturist",
+   "publisher": "British Acupuncture Council",
+   "url": "https://acupuncture.org.uk/find-an-acupuncturist/",
+   "type": "other",
+   "data_date": ""
+  },
+  {
+   "id": "s4",
+   "title": "Local Government (Miscellaneous Provisions) Act 1982, Part VIII",
+   "publisher": "legislation.gov.uk",
+   "url": "https://www.legislation.gov.uk/ukpga/1982/30/part/VIII",
+   "type": "law",
+   "data_date": "1982"
+  },
+  {
+   "id": "s5",
+   "title": "Herbal medicines and complementary therapies",
+   "publisher": "NHS",
+   "url": "https://www.nhs.uk/conditions/Acupuncture",
+   "type": "official",
+   "data_date": "2026-05-01"
+  },
+  {
+   "id": "s6",
+   "title": "New licensing rules for special procedures",
+   "publisher": "Welsh Government",
+   "url": "https://www.gov.wales/new-licensing-rules-special-procedures",
+   "type": "official",
+   "data_date": "2026-07-30"
+  },
+  {
+   "id": "s7",
+   "title": "The Civic Government (Scotland) Act 1982 (Licensing of Skin Piercing and Tattooing) Order 2006 (SSI 2006/43)",
+   "publisher": "legislation.gov.uk",
+   "url": "https://www.legislation.gov.uk/ssi/2006/43/data.htm",
+   "type": "law",
+   "data_date": "2006"
+  },
+  {
+   "id": "s8",
+   "title": "Acupuncture safety tips",
+   "publisher": "Professional Standards Authority",
+   "url": "https://professionalstandards.org.uk/acupuncture-safety-tips",
+   "type": "official",
+   "data_date": ""
+  },
+  {
+   "id": "s9",
+   "title": "Guidance on new provisions for traditional herbal medicinal products and homoeopathic medicinal products",
+   "publisher": "MHRA",
+   "url": "https://gov.uk/guidance/guidance-on-new-provisions-for-traditional-herbal-medicinal-products-and-homoeopathic-medicinal-products",
+   "type": "official",
+   "data_date": "2024-12-31"
+  },
+  {
+   "id": "s10",
+   "title": "Proposal to end sell-through period for unlicensed herbal medicines",
+   "publisher": "MHRA",
+   "url": "https://www.gov.uk/government/consultations/proposal-to-end-sell-through-period-for-unlicensed-herbal-medicines",
+   "type": "official",
+   "data_date": "2014-05-01"
+  },
+  {
+   "id": "s11",
+   "title": "Wales first in UK to implement licensing for special procedures like tattoos",
+   "publisher": "Welsh Government",
+   "url": "https://www.gov.wales/wales-first-uk-implement-licensing-special-procedures-tattoos",
+   "type": "official",
+   "data_date": "2024-11-29"
+  },
+  {
+   "id": "s12",
+   "title": "The Human Medicines Regulations 2012, regulation 3",
+   "publisher": "legislation.gov.uk",
+   "url": "https://www.legislation.gov.uk/uksi/2012/1916/regulation/3/made",
+   "type": "law",
+   "data_date": "2012"
+  },
+  {
+   "id": "s13",
+   "title": "Acupuncturist job profile",
+   "publisher": "Prospects (Jisc)",
+   "url": "https://www.prospects.ac.uk/job-profiles/acupuncturist",
+   "type": "other",
+   "data_date": ""
+  },
+  {
+   "id": "s14",
+   "title": "ATCM Initial Standard One Assessment (October 2024)",
+   "publisher": "Professional Standards Authority",
+   "url": "https://professionalstandards.org.uk/sites/default/files/attachments/ATCM%20Initial%20Standard%20One%20Assessment%20%28October%202024%29.pdf",
+   "type": "official",
+   "data_date": "2024-10"
+  },
+  {
+   "id": "s15",
+   "title": "Accreditation decisions",
+   "publisher": "Professional Standards Authority",
+   "url": "https://professionalstandards.org.uk/node/1485",
+   "type": "official",
+   "data_date": "2026-12"
+  },
+  {
+   "id": "s16",
+   "title": "Chronic pain (primary and secondary) in over 16s, NG193",
+   "publisher": "NICE",
+   "url": "https://nice.org.uk/guidance/ng193/resources/chronic-pain-primary-and-secondary-in-over-16s-assessment-of-all-chronic-pain-and-management-of-chronic-primary-pain-pdf-66142080468421",
+   "type": "official",
+   "data_date": "2021-04-07"
+  },
+  {
+   "id": "s17",
+   "title": "Headaches in over 12s, CG150: Guidance",
+   "publisher": "NICE",
+   "url": "https://nice.org.uk/guidance/cg150/chapter/1-Guidance",
+   "type": "official",
+   "data_date": "2025"
+  },
+  {
+   "id": "s18",
+   "title": "PMC1119419（BMJ 2001，談上議院輔助與另類醫學報告）",
+   "publisher": "BMJ / PubMed Central",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC1119419",
+   "type": "academic",
+   "data_date": "2001-01"
+  },
+  {
+   "id": "s19",
+   "title": "Advice on regulating herbal medicines and practitioners",
+   "publisher": "Department of Health",
+   "url": "https://www.gov.uk/government/publications/advice-on-regulating-herbal-medicines-and-practitioners",
+   "type": "official",
+   "data_date": "2015-03-26"
+  },
+  {
+   "id": "s20",
+   "title": "Regulation of Herbal Medicines and Practitioners（書面聲明，2017-02-28）",
+   "publisher": "Parallel Parliament（轉載國會紀錄）",
+   "url": "https://parallelparliament.co.uk/debate/2017-02-28/commons/written-statements/regulation-of-herbal-medicines-and-practitioners",
+   "type": "other",
+   "data_date": "2017-02-28"
+  },
+  {
+   "id": "s21",
+   "title": "Hopton et al., acupuncture in practice survey, BMJ Open 2012;2:e000456",
+   "publisher": "BMJ Open / PubMed Central",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3278493",
+   "type": "academic",
+   "data_date": "2009-05"
+  }
+ ],
+ "primary": [
+  "英國針灸協會名冊人數"
+ ],
+ "cover": {
+  "level": "narrow",
+  "text": "國民保健署可能為長期疼痛或偏頭痛提供針灸；草藥不在內"
+ },
+ "missing": [
+  "從業者總數：沒有法定註冊，只有各自願名冊的人數。",
+  "中醫或針灸診所總數。",
+  "北愛爾蘭與倫敦的場所規定。"
+ ]
+}

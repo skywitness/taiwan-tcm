@@ -1,0 +1,34 @@
+{
+ "updated": "2027-01-01",
+ "evidence": [
+  {"title": "頭痛", "items": [
+   {"text": "考科藍（Cochrane）2016年回顧12項試驗、2,349人，認為現有結果顯示針灸可減少頻繁或慢性的緊縮型頭痛，但還需要更多與其他治療比較的試驗。", "src": ["g1"]},
+   {"text": "同年另一份回顧收了22項偏頭痛試驗、4,985人。在發作時的治療之外加上針灸，頭痛次數會減少；和假針灸相比仍有差別，但差別很小。", "src": ["g2"]}]},
+  {"title": "慢性下背痛", "items": [
+   {"text": "2020年的考科藍回顧（期刊版2021年刊登）收了33項研究、8,270人。治療剛結束時，針灸和假針灸的止痛差距沒有達到臨床上有意義的程度，證據確定性低。", "src": ["g3"]}]},
+  {"title": "中藥", "items": [
+   {"text": "美國國家補充與整合健康中心（NCCIH）說明，中藥產品研究過許多疾病，但許多研究品質不佳，還不能對效果下定論。", "src": ["g4"]}]}
+ ],
+ "safety": [
+  {"text": "NCCIH指出，有些中藥產品驗出沒有標示的動植物成分、西藥、砷、鉛、鎘等重金屬，也有農藥或亞硫酸鹽。", "src": ["g4"]},
+  {"text": "台灣衛生福利部在2003年11月4日公告禁用廣防己、青木香、關木通、馬兜鈴、天仙藤五種藥材和製劑，因為所含的馬兜鈴酸會傷害腎臟。", "src": ["g5"]},
+  {"text": "針灸的併發症通報不多，但操作不當可能造成感染等嚴重傷害。", "src": ["g4"]},
+  {"text": "衛生福利部提醒民眾：不信偏方、找合格中醫師、看診時說清楚病情、選有許可證字號的藥品、照指示用藥。", "src": ["g6"]}
+ ],
+ "who": [
+  {"text": "世界衛生大會在2025年5月26日通過《2025至2034年全球傳統醫學戰略》，四個目標是證據、規範、整合與合作。", "src": ["g7", "g8"]},
+  {"text": "2023年世衛調查中，回覆的106個會員國有90個表示有傳統醫學的國家政策；1999年只有25個。", "src": ["g8"]},
+  {"text": "國際疾病分類第11版（ICD-11）有傳統醫學章節，用途是統一記錄。世衛說明，這不是評斷或背書傳統醫學的科學性與療效。", "src": ["g9"]}
+ ],
+ "sources": [
+  {"id": "g1", "title": "Acupuncture for the prevention of tension-type headache", "publisher": "Cochrane Database of Systematic Reviews", "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4955729", "type": "academic", "data_date": "2016"},
+  {"id": "g2", "title": "Acupuncture for the prevention of episodic migraine（摘要）", "publisher": "Cochrane Database of Systematic Reviews", "url": "https://www.cochranelibrary.com/cdsr/doi/10.1002/14651858.CD001218.pub3/pdf/CDSR/CD001218/CD001218_abstract.pdf", "type": "academic", "data_date": "2016"},
+  {"id": "g3", "title": "Acupuncture for chronic nonspecific low back pain", "publisher": "Cochrane 回顧期刊版（PMC）", "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8095030", "type": "academic", "data_date": "2020"},
+  {"id": "g4", "title": "Traditional Chinese Medicine: What You Need To Know", "publisher": "美國國家補充與整合健康中心 NCCIH", "url": "https://www.nccih.nih.gov/health/traditional-chinese-medicine-what-you-need-to-know", "type": "official", "data_date": "2019-04"},
+  {"id": "g5", "title": "含馬兜鈴酸中藥材相關說明", "publisher": "衛生福利部", "url": "https://mohw.gov.tw/cp-16-37801-1.html", "type": "official", "data_date": "2017-10-19"},
+  {"id": "g6", "title": "中藥用藥安全五撇步 正確使用養生又樂活", "publisher": "衛生福利部", "url": "https://www.mohw.gov.tw/fp-3791-39778-1.html", "type": "official", "data_date": "2018-02-11"},
+  {"id": "g7", "title": "WHA78: Traditional medicine takes centre stage", "publisher": "世界衛生組織", "url": "https://www.who.int/news/item/02-06-2025-wha78--traditional-medicine-takes-centre-stage", "type": "who", "data_date": "2025-06-02"},
+  {"id": "g8", "title": "Policy implications of WHO's Global traditional medicine strategy 2025–2034", "publisher": "PMC 期刊文章", "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12578523/", "type": "academic", "data_date": "2025"},
+  {"id": "g9", "title": "Frequently Asked Questions: Traditional medicine", "publisher": "世界衛生組織", "url": "https://www.who.int/standards/classifications/frequently-asked-questions/traditional-medicine", "type": "who", "data_date": ""}
+ ]
+}

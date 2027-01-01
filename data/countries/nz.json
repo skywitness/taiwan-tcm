@@ -1,0 +1,405 @@
+{
+ "id": "nz",
+ "name_zh": "紐西蘭",
+ "name_en": "New Zealand",
+ "local_term": "Chinese medicine practitioner（註冊中醫師，含針灸、中藥、推拿等執業範圍）",
+ "status": "statutory",
+ "status_note": "中醫服務自2021年11月起列入《2003年醫療人員能力保證法》管理，全國一體適用。",
+ "summary": "紐西蘭在2021年把中醫列為法定醫療專業，並成立紐西蘭中醫管理委員會。現在要以中醫師身分工作，必須完成註冊，並持有有效的年度執業證書。意外傷害的治療費用，符合條件時可以由意外賠償局（ACC）負擔一部分。",
+ "regulator": [
+  {
+   "name_zh": "紐西蘭中醫管理委員會",
+   "name_local": "Chinese Medicine Council of New Zealand",
+   "url": "https://www.chinesemedicinecouncil.org.nz/",
+   "role": "訂定執業範圍和註冊標準、發給執業證書、處理對執業者的疑慮",
+   "src": [
+    "s1",
+    "s2"
+   ]
+  }
+ ],
+ "sections": {
+  "legal": [
+   {
+    "text": "2021年的行政命令把中醫服務指定為醫療專業，同時成立中醫管理委員會，自2021年11月1日生效。",
+    "as_of": "2021-11-01",
+    "src": [
+     "s3"
+    ]
+   },
+   {
+    "text": "受管理專業的人員必須向主管機構註冊、持有有效的年度執業證書，並留在自己登記的執業範圍內。只有註冊者能使用相關職稱。",
+    "as_of": "2026",
+    "src": [
+     "s4",
+     "s5"
+    ]
+   },
+   {
+    "text": "執業範圍分為針灸、中藥、推拿、專科和特殊目的五類。現行公告自2026年3月13日起適用。",
+    "as_of": "2026-03-13",
+    "src": [
+     "s6"
+    ]
+   }
+  ],
+  "qualification": [
+   {
+    "text": "本地途徑以學士學位為主，例如針灸學士、三年制中藥學士，或四年制針灸加中藥學士。申請人只能申請自己學歷對應的範圍。",
+    "as_of": "2026-10-09",
+    "src": [
+     "s6",
+     "s5"
+    ]
+   },
+   {
+    "text": "國外學歷要送委員會審查，必要時還要參加能力評估。已在澳洲註冊且狀況良好的人，可以依兩國相互承認的規定申請。",
+    "as_of": "2026",
+    "src": [
+     "s5"
+    ]
+   },
+   {
+    "text": "執業者每年至少要完成22小時進修，其中至少2小時是文化安全或文化能力課程，並須維持有效的急救證書。",
+    "as_of": "2025-03-31",
+    "src": [
+     "s7"
+    ]
+   },
+   {
+    "text": "2026年10月9日起，認可學歷新增一項針灸專業證書和一項中藥專業文憑。",
+    "as_of": "2026-10-09",
+    "src": [
+     "s6"
+    ]
+   },
+   {
+    "text": "國內學歷首次註冊費是300紐元，應屆畢業生200紐元，國外學歷一般途徑1,500紐元。",
+    "as_of": "2026-01-16",
+    "src": [
+     "s8"
+    ]
+   }
+  ],
+  "insurance": [
+   {
+    "text": "意外賠償局（ACC）只支付與意外受傷復原直接相關的治療，一般保健要自費。",
+    "as_of": "",
+    "src": [
+     "s9"
+    ]
+   },
+   {
+    "text": "不必事先核准的額度是12週內最多12次，而且要在受傷後52週內。需要更多次數時，由針灸師附上臨床證據另外申請。",
+    "as_of": "",
+    "src": [
+     "s9",
+     "s10"
+    ]
+   },
+   {
+    "text": "法規把針灸師列為特定治療提供者。ACC 的固定給付是每次27.42紐元；也可選擇按時間計算，每小時最高68.99紐元。",
+    "as_of": "2026-07-10",
+    "src": [
+     "s11"
+    ]
+   },
+   {
+    "text": "ACC 法規對針灸師的定義，是在中醫管理委員會註冊、並持有有效執業證書的人。中醫師也列入註冊醫療專業人員，所以治療造成的傷害適用 ACC 的治療傷害規定。",
+    "as_of": "",
+    "src": [
+     "s12",
+     "s13"
+    ]
+   }
+  ],
+  "history": [
+   {
+    "year": "2021",
+    "text": "10月 ACC 宣布，12月15日起針灸給付改為12週12次；原本是52週16次。",
+    "src": [
+     "s10"
+    ]
+   },
+   {
+    "year": "2021",
+    "text": "11月1日中醫成為法定醫療專業，管理委員會成立。",
+    "src": [
+     "s3",
+     "s2"
+    ]
+   },
+   {
+    "year": "2022",
+    "text": "委員會成員在5月獲得任命，7月首次開會。",
+    "src": [
+     "s2"
+    ]
+   },
+   {
+    "year": "2023",
+    "text": "5月29日執業範圍生效，7月1日起必須持有年度執業證書。",
+    "src": [
+     "s14"
+    ]
+   },
+   {
+    "year": "2024",
+    "text": "6月30日，給原本已在執業者使用的過渡註冊途徑結束。",
+    "src": [
+     "s7"
+    ]
+   },
+   {
+    "year": "2026",
+    "text": "3月13日新版執業範圍與認可學歷公告生效。",
+    "src": [
+     "s6"
+    ]
+   }
+  ],
+  "clinics": [
+   {
+    "text": "委員會發布過診所與場所自我檢查表，內容包括展示執業證書、收費說明、洗手設備、通風和隱私。這份表是自願使用，不具強制力。",
+    "as_of": "2026-07",
+    "src": [
+     "s15"
+    ]
+   },
+   {
+    "text": "檢查表提醒執業者，地方議會要求衛生許可時要先取得。各地規定沒有逐一查證。",
+    "as_of": "2026-07",
+    "src": [
+     "s15"
+    ]
+   },
+   {
+    "text": "要向 ACC 請款的針灸師，必須先登記為 ACC 的服務提供者，並持有主管機構發的有效執業證書。",
+    "as_of": "",
+    "src": [
+     "s16"
+    ]
+   }
+  ]
+ },
+ "numbers": [
+  {
+   "key": "other",
+   "label_zh": "公開名冊筆數",
+   "value": 1377,
+   "unit": "筆",
+   "as_of": "2027-01-01",
+   "src": [
+    "s17"
+   ],
+   "note": "名冊下載頁顯示的筆數，日期是查閱日。名冊列有執業狀態欄，所以不等於正在執業的人數"
+  },
+  {
+   "key": "practitioners",
+   "label_zh": "註冊中醫師",
+   "value": 1238,
+   "unit": "人",
+   "as_of": "2025-03-31",
+   "src": [
+    "s7"
+   ],
+   "note": "含未執業者154人"
+  },
+  {
+   "key": "practitioners",
+   "label_zh": "持有年度執業證書者",
+   "value": 1084,
+   "unit": "人",
+   "as_of": "2025-03-31",
+   "src": [
+    "s7"
+   ],
+   "note": "註冊者中正在執業的人"
+  },
+  {
+   "key": "practitioners",
+   "label_zh": "註冊中醫師（前一年）",
+   "value": 1029,
+   "unit": "人",
+   "as_of": "2024-03-31",
+   "src": [
+    "s2"
+   ],
+   "note": "其中910人持有執業證書，可用來比較趨勢"
+  }
+ ],
+ "check_licence": {
+  "name_zh": "中醫管理委員會公開名冊",
+  "url": "https://www.chinesemedicinecouncil.org.nz/Public/Public-Register/Find-a-Practitioner.aspx",
+  "how": "輸入姓名、註冊號碼、郵遞區號或城市查詢。結果會顯示執業範圍、註冊狀態、執業證書狀態、執業限制，以及對方提供的工作地址。",
+  "src": [
+   "s18"
+  ]
+ },
+ "clinic_data": {
+  "availability": "lookup_only",
+  "text": "沒有官方診所名單，但有可下載的執業者名冊，查閱時顯示1,377筆，可匯出 Word、Excel、PDF、CSV、XML。欄位是註冊號碼、姓名、執業狀態和證書到期日，沒有診所地址。頁面沒有寫再利用授權。",
+  "url": "https://www.chinesemedicinecouncil.org.nz/Public/Public-Register/Public-Register-Download.aspx",
+  "src": [
+   "s17"
+  ]
+ },
+ "sources": [
+  {
+   "id": "s1",
+   "title": "About Us",
+   "publisher": "Chinese Medicine Council of New Zealand",
+   "url": "https://www.chinesemedicinecouncil.org.nz/Public/Public/About/About-Us.aspx",
+   "type": "official",
+   "data_date": "2026"
+  },
+  {
+   "id": "s2",
+   "title": "Annual Report 2024, year ending 31 March",
+   "publisher": "Chinese Medicine Council of New Zealand",
+   "url": "https://www.chinesemedicinecouncil.org.nz/common/Uploaded%20files/FINAL%20Annual%20Report%20YE%2031.03.24%20incl%20financials.pdf",
+   "type": "official",
+   "data_date": "2024-03-31"
+  },
+  {
+   "id": "s3",
+   "title": "Health Practitioners Competence Assurance (Designation of Chinese Medicine Services as Health Profession) Order 2021",
+   "publisher": "New Zealand Legislation",
+   "url": "https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2021/265/en/latest/",
+   "type": "law",
+   "data_date": "2021-11-01"
+  },
+  {
+   "id": "s4",
+   "title": "Responsible authorities",
+   "publisher": "Ministry of Health NZ",
+   "url": "https://www.health.govt.nz/regulation-legislation/health-practitioners/responsible-authorities",
+   "type": "official",
+   "data_date": ""
+  },
+  {
+   "id": "s5",
+   "title": "Pathways to Registration",
+   "publisher": "Chinese Medicine Council of New Zealand",
+   "url": "https://www.chinesemedicinecouncil.org.nz/Public/Registration/Pathways-to-Registration.aspx",
+   "type": "official",
+   "data_date": ""
+  },
+  {
+   "id": "s6",
+   "title": "Scopes of Practice",
+   "publisher": "Chinese Medicine Council of New Zealand",
+   "url": "https://www.chinesemedicinecouncil.org.nz/Public/Public/Registration/Scopes-of-Practice.aspx",
+   "type": "official",
+   "data_date": "2026-10-09"
+  },
+  {
+   "id": "s7",
+   "title": "Annual Report 2025, year ending 31 March",
+   "publisher": "Chinese Medicine Council of New Zealand",
+   "url": "https://www.chinesemedicinecouncil.org.nz/common/Uploaded%20files/RegistrationsDocs/Communications/CMCNZ%20AnnReport%202025E%20FINAL.pdf",
+   "type": "official",
+   "data_date": "2025-03-31"
+  },
+  {
+   "id": "s8",
+   "title": "Chinese Medicine Council (Fees) Notice 2026",
+   "publisher": "New Zealand Gazette",
+   "url": "https://gazette.govt.nz/notice/id/2025-sl7145",
+   "type": "law",
+   "data_date": "2026-01-16"
+  },
+  {
+   "id": "s9",
+   "title": "Acupuncturist quick guide",
+   "publisher": "ACC",
+   "url": "https://www.acc.co.nz/assets/provider/acupuncturist-quick-guide.pdf",
+   "type": "official",
+   "data_date": ""
+  },
+  {
+   "id": "s10",
+   "title": "Changes to acupuncture treatment",
+   "publisher": "ACC",
+   "url": "https://www.acc.co.nz/newsroom/stories/changes-to-acupuncture-treatment",
+   "type": "official",
+   "data_date": "2021-10-07"
+  },
+  {
+   "id": "s11",
+   "title": "Accident Compensation (Liability to Pay or Contribute to Cost of Treatment) Regulations 2003",
+   "publisher": "New Zealand Legislation",
+   "url": "https://legislation.govt.nz/secondary-legislation/pco-drafted/2003/388/en/latest/",
+   "type": "law",
+   "data_date": "2026-07-10"
+  },
+  {
+   "id": "s12",
+   "title": "Accident Compensation (Definitions) Regulations 2019",
+   "publisher": "New Zealand Legislation",
+   "url": "https://www.legislation.govt.nz/act/public/2022/51/en/latest/LMS89655",
+   "type": "law",
+   "data_date": ""
+  },
+  {
+   "id": "s13",
+   "title": "Accident Compensation (Definitions) and Other Amendment Regulations (proactive release)",
+   "publisher": "MBIE",
+   "url": "https://mbie.govt.nz/dmsdocument/29971-accident-compensation-definitions-and-other-amendment-regulations-proactiverelease-pdf",
+   "type": "official",
+   "data_date": "2024"
+  },
+  {
+   "id": "s14",
+   "title": "Changes to ACC regulations for Chinese medicine, paramedic and audiometrists (proactive release)",
+   "publisher": "MBIE",
+   "url": "https://mbie.govt.nz/dmsdocument/29578-changes-to-acc-regulations-for-chinese-medicine-paramedic-and-audiometrists-proactiverelease-pdf",
+   "type": "official",
+   "data_date": "2024"
+  },
+  {
+   "id": "s15",
+   "title": "Clinical Practice and Premises Checklist July 2026",
+   "publisher": "Chinese Medicine Council of New Zealand",
+   "url": "https://www.chinesemedicinecouncil.org.nz/common/Uploaded%20files/RegistrationsDocs/Standards%20Statement%20and%20Policies/Clinical%20Practice%20and%20Premises%20Checklist%20July%202026.pdf",
+   "type": "official",
+   "data_date": "2026-07"
+  },
+  {
+   "id": "s16",
+   "title": "Register with us as a health provider",
+   "publisher": "ACC",
+   "url": "https://acc.co.nz/for-providers/provide-services/register-health-provider",
+   "type": "official",
+   "data_date": ""
+  },
+  {
+   "id": "s17",
+   "title": "Public Register Download",
+   "publisher": "Chinese Medicine Council of New Zealand",
+   "url": "https://www.chinesemedicinecouncil.org.nz/Public/Public-Register/Public-Register-Download.aspx",
+   "type": "official",
+   "data_date": "2027-01-01"
+  },
+  {
+   "id": "s18",
+   "title": "Find a Practitioner",
+   "publisher": "Chinese Medicine Council of New Zealand",
+   "url": "https://www.chinesemedicinecouncil.org.nz/Public/Public-Register/Find-a-Practitioner.aspx",
+   "type": "official",
+   "data_date": ""
+  }
+ ],
+ "primary": [
+  "註冊中醫師"
+ ],
+ "cover": {
+  "level": "narrow",
+  "text": "意外受傷的針灸，由意外賠償局負擔一部分"
+ },
+ "missing": [
+  "全國中醫診所數。",
+  "2026年3月底的年度人數，還沒有找到年報。",
+  "國外申請人的英語能力要求。"
+ ]
+}

@@ -1,0 +1,585 @@
+{
+ "id": "us",
+ "name_zh": "美國",
+ "name_en": "United States",
+ "local_term": "Licensed Acupuncturist, L.Ac.（持照針灸師）；華盛頓州稱 Acupuncture and Eastern Medicine Practitioner",
+ "status": "subnational",
+ "status_note": "沒有全國性執照，由各州自行發給針灸師執照，法律管理的重點是針灸。",
+ "summary": "美國把針灸交給各州管理，猶他州政府2026年的報告指出，只有三個州不要求針灸執照。各州的考試和資格要求不同，例如加州不承認其他州的執照，要另外考試。聯邦醫療保險 Medicare 目前只為慢性下背痛給付針灸。",
+ "regulator": [
+  {
+   "name_zh": "各州主管機關（無全國單一機關）",
+   "name_local": "State licensing boards",
+   "url": "",
+   "role": "各州自行訂定資格並發照，例如加州由針灸委員會負責",
+   "src": [
+    "s1",
+    "s4"
+   ]
+  },
+  {
+   "name_zh": "加州針灸委員會",
+   "name_local": "California Acupuncture Board",
+   "url": "https://acupuncture.ca.gov/",
+   "role": "辦理加州針灸師考試、發照和紀律處分",
+   "src": [
+    "s4",
+    "s5",
+    "s6"
+   ]
+  },
+  {
+   "name_zh": "全國針灸與草藥認證委員會",
+   "name_local": "National Certification Board for Acupuncture and Herbal Medicine (NCBAHM，原名 NCCAOM)",
+   "url": "",
+   "role": "民間認證機構，考試或認證為猶他州、華盛頓州等採用；認證本身不是執照",
+   "src": [
+    "s1",
+    "s8",
+    "s9"
+   ]
+  }
+ ],
+ "sections": {
+  "legal": [
+   {
+    "text": "猶他州政府2026年1月公布的報告指出，只有阿拉巴馬、奧克拉荷馬、南達科他三個州不要求針灸執照，也就是有47個州要求。",
+    "as_of": "2026-01",
+    "src": [
+     "s1"
+    ]
+   },
+   {
+    "text": "不發照不代表誰都能做。同一份報告指出，阿拉巴馬只准醫師施行針灸，奧克拉荷馬則沒有相關法律。",
+    "as_of": "2026-01",
+    "src": [
+     "s1"
+    ]
+   },
+   {
+    "text": "北卡羅來納州議會的文件也寫到，包含該州在內共47州加上華盛頓特區要求針灸執照。",
+    "as_of": "",
+    "src": [
+     "s2"
+    ]
+   },
+   {
+    "text": "醫師施行針灸的規定另計。2017年的研究指出，夏威夷、新墨西哥、蒙大拿三州要求醫師也要取得針灸執照。",
+    "as_of": "2017",
+    "src": [
+     "s3"
+    ]
+   }
+  ],
+  "qualification": [
+   {
+    "text": "加州申請人可從認可學校、師徒制訓練或同等的國外訓練取得應考資格，再通過州委員會的筆試。已有其他州執照或全國認證的人，仍要考加州考試。",
+    "as_of": "2026",
+    "src": [
+     "s5",
+     "s6"
+    ]
+   },
+   {
+    "text": "加州考試提供英文、中文（官方寫為 Mandarin）和韓文。2025年下半年的整體通過率是54%。",
+    "as_of": "2025-12-31",
+    "src": [
+     "s6",
+     "s7"
+    ]
+   },
+   {
+    "text": "華盛頓州要求至少450小時基礎醫學、750小時針灸與東方醫學課程，以及500小時受督導的臨床訓練，還要通過三科考試並完成潔淨針刺課程。",
+    "as_of": "2026",
+    "src": [
+     "s8"
+    ]
+   },
+   {
+    "text": "全國認證機構 NCCAOM 在2026年改名為 NCBAHM，改名前發出的認證仍然有效。",
+    "as_of": "2026",
+    "src": [
+     "s8",
+     "s9"
+    ]
+   }
+  ],
+  "insurance": [
+   {
+    "text": "Medicare 自2020年1月21日起給付慢性下背痛的針灸，90天內最多12次，有改善者可再加8次，一年不超過20次。其他病症不給付。",
+    "as_of": "2020-01-21",
+    "src": [
+     "s10"
+    ]
+   },
+   {
+    "text": "Medicare 對施行者有限制。醫師以外的施行者要有認可學校的針灸或東方醫學碩士以上學位，並持有州執照；輔助人員還必須在規定的監督下進行。",
+    "as_of": "2020-01-21",
+    "src": [
+     "s10"
+    ]
+   },
+   {
+    "text": "各州的低收入醫療補助 Medicaid 做法不同。2024年的回顧文章列出俄亥俄、紐澤西、明尼蘇達、加州、奧勒岡、麻州有針灸給付。",
+    "as_of": "2024",
+    "src": [
+     "s11"
+    ]
+   },
+   {
+    "text": "退伍軍人事務部也僱用持照針灸師，2024年的文章記載有152人。",
+    "as_of": "2024",
+    "src": [
+     "s11"
+    ]
+   }
+  ],
+  "history": [
+   {
+    "year": "1972",
+    "text": "加州開始管理針灸。",
+    "src": [
+     "s4"
+    ]
+   },
+   {
+    "year": "1973",
+    "text": "內華達州成為第一個立法管理並發照的州。",
+    "src": [
+     "s12"
+    ]
+   },
+   {
+    "year": "1976",
+    "text": "加州成為第八個發照給針灸師的州。",
+    "src": [
+     "s4"
+    ]
+   },
+   {
+    "year": "1978",
+    "text": "加州把針灸列為第一線醫療專業，取消必須先由其他醫師轉介的規定。",
+    "src": [
+     "s4"
+    ]
+   },
+   {
+    "year": "1982",
+    "text": "全國性的學校認證機構和針灸師認證機構成立。",
+    "src": [
+     "s12"
+    ]
+   },
+   {
+    "year": "2018",
+    "text": "聯邦勞工統計局把針灸師列為正式職業類別。",
+    "src": [
+     "s12"
+    ]
+   },
+   {
+    "year": "2020",
+    "text": "Medicare 開始給付慢性下背痛的針灸。",
+    "src": [
+     "s10"
+    ]
+   },
+   {
+    "year": "2026",
+    "text": "全國認證機構 NCCAOM 改名為 NCBAHM。",
+    "src": [
+     "s8",
+     "s9"
+    ]
+   }
+  ],
+  "clinics": []
+ },
+ "numbers": [
+  {
+   "key": "other",
+   "label_zh": "要求針灸執照的州數",
+   "value": 47,
+   "unit": "州",
+   "as_of": "2026-01",
+   "src": [
+    "s1"
+   ],
+   "note": "由「除三州外都要求」換算，不含華盛頓特區"
+  },
+  {
+   "key": "acupuncturists",
+   "label_zh": "全美有效執照針灸師",
+   "value": 37886,
+   "unit": "人",
+   "as_of": "2018-01-01",
+   "src": [
+    "s13"
+   ],
+   "note": "各州執照加總，同一人持有多州執照可能重複計算；這是找得到的最新全國數字"
+  },
+  {
+   "key": "acupuncturists",
+   "label_zh": "加州有效執照",
+   "value": 10084,
+   "unit": "張",
+   "as_of": "2026-03-31",
+   "src": [
+    "s7"
+   ],
+   "note": "2026年第一季，不含停用1,447張和逾期1,247張"
+  },
+  {
+   "key": "acupuncturists",
+   "label_zh": "紐約州登記針灸師",
+   "value": 5221,
+   "unit": "人",
+   "as_of": "2026-07-01",
+   "src": [
+    "s14"
+   ],
+   "note": "其中4,170人的通訊地址在紐約州內"
+  },
+  {
+   "key": "acupuncturists",
+   "label_zh": "佛州有效執照（州內）",
+   "value": 2215,
+   "unit": "人",
+   "as_of": "2025/26年度",
+   "src": [
+    "s15"
+   ],
+   "note": "另有州外有效執照231人；含其他狀態共2,952人"
+  },
+  {
+   "key": "acupuncturists",
+   "label_zh": "德州針灸師",
+   "value": 1032,
+   "unit": "人",
+   "as_of": "2026-09",
+   "src": [
+    "s16"
+   ],
+   "note": "依性別和郡別統計表的總計"
+  },
+  {
+   "key": "schools",
+   "label_zh": "針灸與東方醫學認可學校",
+   "value": 62,
+   "unit": "所",
+   "as_of": "2018-01-01",
+   "src": [
+    "s13"
+   ],
+   "note": "共開設100個課程；資料較舊"
+  }
+ ],
+ "check_licence": {
+  "name_zh": "各州執照查詢（以加州為例）",
+  "url": "https://search.dca.ca.gov/",
+  "how": "美國沒有全國統一的名冊，要到執業所在州的網站查詢。加州針灸委員會把民眾導向州消費者事務部的查詢系統，可確認執照和執照狀態。",
+  "src": [
+   "s17"
+  ]
+ },
+ "clinic_data": {
+  "availability": "lookup_only",
+  "text": "沒有找到全國性的官方針灸診所名單。各州可查的是個人執照，部分州另外公布人數統計。",
+  "url": "https://search.dca.ca.gov/",
+  "src": [
+   "s17",
+   "s14"
+  ]
+ },
+ "jurisdictions": [
+  {
+   "name_zh": "加州",
+   "name_en": "California",
+   "regulated": true,
+   "regulator": "California Acupuncture Board",
+   "lookup_url": "https://search.dca.ca.gov/",
+   "practitioners": 10084,
+   "as_of": "2026-03-31",
+   "src": [
+    "s7",
+    "s17"
+   ]
+  },
+  {
+   "name_zh": "紐約州",
+   "name_en": "New York",
+   "regulated": true,
+   "regulator": "New York State Education Department, Office of the Professions",
+   "lookup_url": "",
+   "practitioners": 5221,
+   "as_of": "2026-07-01",
+   "src": [
+    "s14"
+   ]
+  },
+  {
+   "name_zh": "佛羅里達州",
+   "name_en": "Florida",
+   "regulated": true,
+   "regulator": "Florida Department of Health（佛州衛生廳）",
+   "lookup_url": "",
+   "practitioners": 2215,
+   "as_of": "2025/26年度",
+   "src": [
+    "s15"
+   ]
+  },
+  {
+   "name_zh": "華盛頓州",
+   "name_en": "Washington",
+   "regulated": true,
+   "regulator": "Washington State Department of Health",
+   "lookup_url": "",
+   "practitioners": 1682,
+   "as_of": "2025-06-30",
+   "src": [
+    "s18",
+    "s8"
+   ]
+  },
+  {
+   "name_zh": "德州",
+   "name_en": "Texas",
+   "regulated": true,
+   "regulator": "Texas Medical Board",
+   "lookup_url": "",
+   "practitioners": 1032,
+   "as_of": "2026-09",
+   "src": [
+    "s16"
+   ]
+  },
+  {
+   "name_zh": "維吉尼亞州",
+   "name_en": "Virginia",
+   "regulated": true,
+   "regulator": "Virginia Department of Health Professions, Board of Medicine",
+   "lookup_url": "",
+   "practitioners": 686,
+   "as_of": "2026-06-30",
+   "src": [
+    "s19"
+   ]
+  },
+  {
+   "name_zh": "猶他州",
+   "name_en": "Utah",
+   "regulated": true,
+   "regulator": "Utah Division of Professional Licensing (DOPL)",
+   "lookup_url": "",
+   "practitioners": 226,
+   "as_of": "2025-09-26",
+   "src": [
+    "s1"
+   ]
+  },
+  {
+   "name_zh": "阿拉巴馬州",
+   "name_en": "Alabama",
+   "regulated": false,
+   "regulator": "",
+   "lookup_url": "",
+   "practitioners": null,
+   "as_of": "2026-01",
+   "src": [
+    "s1"
+   ]
+  },
+  {
+   "name_zh": "奧克拉荷馬州",
+   "name_en": "Oklahoma",
+   "regulated": false,
+   "regulator": "",
+   "lookup_url": "",
+   "practitioners": null,
+   "as_of": "2026-01",
+   "src": [
+    "s1"
+   ]
+  },
+  {
+   "name_zh": "南達科他州",
+   "name_en": "South Dakota",
+   "regulated": false,
+   "regulator": "",
+   "lookup_url": "",
+   "practitioners": null,
+   "as_of": "2026-01",
+   "src": [
+    "s1"
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "id": "s1",
+   "title": "Acupuncture Report",
+   "publisher": "Utah Department of Commerce",
+   "url": "https://commerce.utah.gov/wp-content/uploads/2026/01/Acupuncture-Report.pdf",
+   "type": "official",
+   "data_date": "2026-01"
+  },
+  {
+   "id": "s2",
+   "title": "North Carolina General Assembly document 84617",
+   "publisher": "North Carolina General Assembly",
+   "url": "https://webservices.ncleg.gov/ViewDocSiteFile/84617",
+   "type": "official",
+   "data_date": ""
+  },
+  {
+   "id": "s3",
+   "title": "The Regulation of the Practice of Acupuncture by Physicians in the United States",
+   "publisher": "Medical Acupuncture / PMC",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5512332",
+   "type": "academic",
+   "data_date": "2017"
+  },
+  {
+   "id": "s4",
+   "title": "Acupuncture Board History",
+   "publisher": "California Acupuncture Board",
+   "url": "https://www.acupuncture.ca.gov/about_us/history.shtml",
+   "type": "official",
+   "data_date": "2016"
+  },
+  {
+   "id": "s5",
+   "title": "Education Requirements",
+   "publisher": "California Acupuncture Board",
+   "url": "https://acupuncture.ca.gov/students/edu_require.shtml",
+   "type": "official",
+   "data_date": ""
+  },
+  {
+   "id": "s6",
+   "title": "Exam Requirements",
+   "publisher": "California Acupuncture Board",
+   "url": "https://acupuncture.ca.gov/students/exam_require.shtml",
+   "type": "official",
+   "data_date": ""
+  },
+  {
+   "id": "s7",
+   "title": "Board meeting materials, May 15, 2026",
+   "publisher": "California Acupuncture Board",
+   "url": "https://www.acupuncture.ca.gov/about_us/materials/20260515_materials.pdf",
+   "type": "official",
+   "data_date": "2026-03-31"
+  },
+  {
+   "id": "s8",
+   "title": "Acupuncture and Eastern Medicine Practitioner: Licensing Requirements",
+   "publisher": "Washington State Department of Health",
+   "url": "https://doh.wa.gov/licenses-permits-and-certificates/professions-new-renew-or-update/acupuncture-and-eastern-medicine-practitioner/licensing-requirements",
+   "type": "official",
+   "data_date": "2026"
+  },
+  {
+   "id": "s9",
+   "title": "Acupuncture Home",
+   "publisher": "Indiana Professional Licensing Agency",
+   "url": "https://www.in.gov/pla/professions/acupuncture-home/",
+   "type": "official",
+   "data_date": "2026"
+  },
+  {
+   "id": "s10",
+   "title": "NCD 30.3.3 Acupuncture for Chronic Low Back Pain (cLBP)",
+   "publisher": "Centers for Medicare & Medicaid Services",
+   "url": "https://www.cms.gov/medicare-coverage-database/view/ncd.aspx?ncdid=373",
+   "type": "official",
+   "data_date": "2020-01-21"
+  },
+  {
+   "id": "s11",
+   "title": "The State of 21st Century Acupuncture in the United States",
+   "publisher": "Journal of Pain Research / PMC",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11472758",
+   "type": "academic",
+   "data_date": "2024-10-10"
+  },
+  {
+   "id": "s12",
+   "title": "The regulation of Chinese Medicine in the U.S.",
+   "publisher": "Longhua Chinese Medicine",
+   "url": "https://lcm.amegroups.org/article/view/6638/html",
+   "type": "academic",
+   "data_date": "2020-12-30"
+  },
+  {
+   "id": "s13",
+   "title": "Distribution of licensed acupuncturists and educational institutions in the United States at the start of 2018",
+   "publisher": "PubMed",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/30477857/",
+   "type": "academic",
+   "data_date": "2018-01-01"
+  },
+  {
+   "id": "s14",
+   "title": "License Statistics: Acupuncture",
+   "publisher": "New York State Education Department",
+   "url": "https://www.op.nysed.gov/professions/acupuncture/license-statistics",
+   "type": "official",
+   "data_date": "2026-07-01"
+  },
+  {
+   "id": "s15",
+   "title": "FY25-26 MQA Annual Report and Long-Range Plan",
+   "publisher": "Florida Department of Health",
+   "url": "https://www.floridahealth.gov/wp-content/uploads/2026/11/FY25-26-MQA-Annual-Report-and-Long-Range-Plan.pdf",
+   "type": "official",
+   "data_date": "2025/26"
+  },
+  {
+   "id": "s16",
+   "title": "Statistics: Acupuncturists by gender and county, September 2026",
+   "publisher": "Texas Medical Board",
+   "url": "https://www.tmb.texas.gov/file/statistics-acupuncturists-by-gender-and-county-september-2026",
+   "type": "official",
+   "data_date": "2026-09"
+  },
+  {
+   "id": "s17",
+   "title": "California Acupuncture Board home page",
+   "publisher": "California Acupuncture Board",
+   "url": "https://acupuncture.ca.gov/",
+   "type": "official",
+   "data_date": ""
+  },
+  {
+   "id": "s18",
+   "title": "Uniform Disciplinary Act Report 2023-2025",
+   "publisher": "Washington State Department of Health",
+   "url": "https://doh.wa.gov/sites/default/files/2026-01/631093-UDAReport2023-2025.pdf",
+   "type": "official",
+   "data_date": "2025-06-30"
+  },
+  {
+   "id": "s19",
+   "title": "Current License Count Q4 FY2026",
+   "publisher": "Virginia Department of Health Professions",
+   "url": "https://www.dhp.virginia.gov/about/stats/2026Q4/04CurrentLicenseCountQ4FY2026.pdf",
+   "type": "official",
+   "data_date": "2026-06-30"
+  }
+ ],
+ "primary": [
+  "全美有效執照針灸師",
+  "加州有效執照"
+ ],
+ "cover": {
+  "level": "narrow",
+  "text": "Medicare 只給付慢性下背痛的針灸；各州 Medicaid 不同"
+ },
+ "missing": [
+  "2018年以後的全國持照人數。",
+  "全國針灸診所數，以及各州對中藥的規定。",
+  "要求執照的州數，各來源說法略有不同，這裡採2026年州政府報告的47州。"
+ ]
+}

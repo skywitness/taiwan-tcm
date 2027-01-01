@@ -1,0 +1,411 @@
+{
+ "id": "vn",
+ "name_zh": "越南",
+ "name_en": "Vietnam",
+ "local_term": "Y học cổ truyền（傳統醫學），民間也稱 Đông y（東醫）；執業者有傳統醫學醫師、傳統醫學醫士與 lương y（良醫）",
+ "status": "statutory",
+ "status_note": "《醫療法》（15/2023/QH15）適用全國，傳統醫學醫師、醫士、良醫與祖傳藥方持有人都要有執業執照才能看診。",
+ "summary": "越南把傳統醫學正式納入國家醫療體系，有大學培養的傳統醫學醫師，也有以師承和經驗取得證明的良醫。越南傳統醫學深受中國古代醫學影響，又發展出以本地藥材為主的「南藥」，與源自中國的「北藥」並稱，不能單純當成中醫。公立體系有傳統醫學醫院，健康保險也給付傳統藥材。",
+ "regulator": [
+  {
+   "name_zh": "衛生部",
+   "name_local": "Bộ Y tế",
+   "url": "https://moh.gov.vn/",
+   "role": "訂定傳統醫學執業、良醫證明、處方與健康保險給付的規定",
+   "src": [
+    "s1",
+    "s2"
+   ]
+  },
+  {
+   "name_zh": "國家醫學委員會",
+   "name_local": "Hội đồng Y khoa Quốc gia",
+   "url": "",
+   "role": "由總理設立，主辦醫療人員執業能力檢定",
+   "src": [
+    "s1"
+   ]
+  },
+  {
+   "name_zh": "省級人民委員會",
+   "name_local": "Ủy ban nhân dân cấp tỉnh",
+   "url": "",
+   "role": "核發、補發與撤銷良醫證明",
+   "src": [
+    "s2"
+   ]
+  }
+ ],
+ "sections": {
+  "legal": [
+   {
+    "text": "《醫療法》第26條列出十種必須有執照的職稱，其中包括醫師、醫士、良醫，以及祖傳藥方或祖傳療法的持有人。",
+    "as_of": "2026-12",
+    "src": [
+     "s1"
+    ]
+   },
+   {
+    "text": "法律明定的國家政策是繼承並發揚傳統醫學，並與現代醫學結合。公立綜合醫院必須提供傳統醫學看診。",
+    "as_of": "2026-12",
+    "src": [
+     "s1"
+    ]
+   },
+   {
+    "text": "傳統醫學與現代醫學合併治療只能在有執照的醫療機構進行，而且只有符合條件的執業人員可以開合併處方。",
+    "as_of": "2026-12",
+    "src": [
+     "s1"
+    ]
+   },
+   {
+    "text": "《醫療法》在2026年11月21日由54/2026/QH16號法修正，2027年3月1日生效，修正條文涉及機構類型與營業執照等規定。",
+    "as_of": "2026-11-21",
+    "src": [
+     "s1"
+    ]
+   },
+   {
+    "text": "2026年10月13日總理核定傳統醫學國家戰略（1976/QĐ-TTg），取代2019年的1893號決定，目標是2030年各省市都有傳統醫學醫院。",
+    "as_of": "2026-10-13",
+    "src": [
+     "s3"
+    ]
+   }
+  ],
+  "qualification": [
+   {
+    "text": "執業執照效期五年。展延要符合繼續教育規定、健康條件，並在到期前至少60天提出。",
+    "as_of": "2026-12",
+    "src": [
+     "s1"
+    ]
+   },
+   {
+    "text": "傳統醫學醫師從2027年起，申請執照要先通過國家醫學委員會的能力檢定。首次考試預定2027年3月下旬，傳統醫學類共280題、360分鐘。",
+    "as_of": "2026-12-23",
+    "src": [
+     "s4"
+    ]
+   },
+   {
+    "text": "醫士等職稱預計從2028年起納入檢定。",
+    "as_of": "2026-12-23",
+    "src": [
+     "s4"
+    ]
+   },
+   {
+    "text": "良醫另走一條路：先取得省級人民委員會核發的良醫證明，再申請執業執照。1960年以後出生者要有高中畢業或同等學歷；其中一種以經驗認定的途徑，要求在合法機構以傳統醫學看診滿30年。",
+    "as_of": "2026-12",
+    "src": [
+     "s2",
+     "s1"
+    ]
+   },
+   {
+    "text": "外國人申請執照要符合政府規定的越南語能力。",
+    "as_of": "2026-12",
+    "src": [
+     "s1"
+    ]
+   }
+  ],
+  "insurance": [
+   {
+    "text": "健康保險基金給付醫療機構使用的傳統藥、藥材與藥材製劑，依實際用量與採購價格計算，也給付機構內的煎藥費用。現行規則在2025年9月1日生效。",
+    "as_of": "2025-09-01",
+    "src": [
+     "s5"
+    ]
+   },
+   {
+    "text": "給付清單包含229種東藥與藥材製劑，以及349味傳統藥材。",
+    "as_of": "2026-05-29",
+    "src": [
+     "s6",
+     "s7"
+    ]
+   },
+   {
+    "text": "2025年傳統藥占健保藥品支出約5.42%。",
+    "as_of": "2025",
+    "src": [
+     "s6"
+    ]
+   },
+   {
+    "text": "國家戰略要求2030年健保對傳統醫學的給付至少達到2025年的兩倍。",
+    "as_of": "2026-10-13",
+    "src": [
+     "s3"
+    ]
+   }
+  ],
+  "history": [
+   {
+    "year": "14世紀",
+    "text": "本地藥學著作《南藥神效》相傳由慧靖所著，「南藥治南人」後來成為越南傳統醫學的口號。",
+    "src": [
+     "s8"
+    ]
+   },
+   {
+    "year": "18世紀",
+    "text": "黎有晫（海上懶翁）參考中國經典《黃帝內經》寫成《海上醫宗心領》，被尊為越南傳統醫學的奠基者。",
+    "src": [
+     "s8"
+    ]
+   },
+   {
+    "year": "1955",
+    "text": "胡志明致信衛生部，主張東西醫結合；同年衛生部設立東醫部門。",
+    "src": [
+     "s8"
+    ]
+   },
+   {
+    "year": "1957",
+    "text": "北越衛生部成立東醫研究所。",
+    "src": [
+     "s8"
+    ]
+   },
+   {
+    "year": "1972",
+    "text": "南越通過傳統醫學執照法，但到1975年都沒有完整施行。",
+    "src": [
+     "s8"
+    ]
+   },
+   {
+    "year": "2024",
+    "text": "《醫療法》（2023年通過）於1月1日施行，執業執照效期五年。",
+    "src": [
+     "s1"
+    ]
+   },
+   {
+    "year": "2026",
+    "text": "總理核定到2030年、展望2045年的傳統醫學國家戰略。",
+    "src": [
+     "s3"
+    ]
+   }
+  ],
+  "clinics": [
+   {
+    "text": "法律把「傳統醫學診治室」（phòng chẩn trị y học cổ truyền）列為獨立的醫療機構類型，須有營業執照才能開業。",
+    "as_of": "2026-12",
+    "src": [
+     "s1"
+    ]
+   },
+   {
+    "text": "負責人必須是有執照的傳統醫學醫師、傳統醫學醫士、良醫，或祖傳藥方與祖傳療法持有人。",
+    "as_of": "2023",
+    "src": [
+     "s9"
+    ]
+   },
+   {
+    "text": "診間至少10平方公尺；做針灸等技術操作要另有10平方公尺以上的房間。",
+    "as_of": "2023",
+    "src": [
+     "s9"
+    ]
+   },
+   {
+    "text": "衛生部2026年5月的報告：中央部會所屬的傳統醫學醫院5家，省級61家，私立10家。",
+    "as_of": "2026-05-29",
+    "src": [
+     "s10",
+     "s7"
+    ]
+   },
+   {
+    "text": "衛生部副部長在2026年8月說，越南東醫協會在全國有一萬多個診治室與東醫中心。這是協會體系的數字，不是全國診所總數。",
+    "as_of": "2026-08-20",
+    "src": [
+     "s11"
+    ]
+   }
+  ]
+ },
+ "numbers": [
+  {
+   "key": "hospitals",
+   "label_zh": "傳統醫學醫院",
+   "value": 76,
+   "unit": "家",
+   "as_of": "2026-05",
+   "src": [
+    "s10"
+   ],
+   "note": "由三個數字相加：中央部會所屬5家、省級61家、私立10家"
+  },
+  {
+   "key": "clinics",
+   "label_zh": "越南東醫協會的診治室與中心",
+   "value": 10000,
+   "unit": "家以上",
+   "as_of": "2026-08-20",
+   "src": [
+    "s11"
+   ],
+   "note": "協會體系的概數，原文為「超過一萬」；不是政府統計的全國診所總數"
+  },
+  {
+   "key": "visits",
+   "label_zh": "傳統醫學看診人次",
+   "value": 7000000,
+   "unit": "人次",
+   "as_of": "2025",
+   "src": [
+    "s6",
+    "s7"
+   ],
+   "note": "約數，約占全部看診的3.3%"
+  },
+  {
+   "key": "other",
+   "label_zh": "健保給付的傳統藥材",
+   "value": 349,
+   "unit": "味",
+   "as_of": "2026-05-29",
+   "src": [
+    "s6"
+   ],
+   "note": "另有229種東藥與藥材製劑"
+  }
+ ],
+ "check_licence": null,
+ "clinic_data": {
+  "availability": "none",
+  "text": "沒有找到全國性的傳統醫學診所名單或開放資料。衛生部正在推動全國執業與醫療機構管理系統，但計畫文件沒有提到民眾查詢功能。胡志明市衛生廳2024年10月試辦過執業資訊查詢平台，可依專科與機構類型找醫療機構，報導沒有寫網址。",
+  "url": "",
+  "src": [
+   "s12",
+   "s13"
+  ]
+ },
+ "sources": [
+  {
+   "id": "s1",
+   "title": "Luật Khám bệnh, chữa bệnh（合併文本，VBHN-VPQH，2026年12月）",
+   "publisher": "越南政府法規資料庫（chinhphu.vn）",
+   "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/12/214-vbhn-vpqh.signed.pdf",
+   "type": "law",
+   "data_date": "2026-12"
+  },
+  {
+   "id": "s2",
+   "title": "Thông tư quy định cấp giấy chứng nhận lương y…（02/2024/TT-BYT 合併文本）",
+   "publisher": "越南衛生部（chinhphu.vn）",
+   "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/12/23-vbhn-byt.signed.pdf",
+   "type": "law",
+   "data_date": "2026-12"
+  },
+  {
+   "id": "s3",
+   "title": "Quyết định 1976/QĐ-TTg：Chiến lược quốc gia phát triển nền y học cổ truyền Việt Nam đến năm 2030, tầm nhìn đến năm 2045",
+   "publisher": "越南總理（chinhphu.vn）",
+   "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/10/1976_qd-ttg_13102026_2-signed.signed.pdf",
+   "type": "official",
+   "data_date": "2026-10-13"
+  },
+  {
+   "id": "s4",
+   "title": "Bác sĩ y khoa, y học cổ truyền sẽ làm 280 câu hỏi để được đánh giá năng lực",
+   "publisher": "Tuổi Trẻ",
+   "url": "https://tuoitre.vn/bac-si-y-khoa-y-hoc-co-truyen-se-lam-280-cau-hoi-de-duoc-danh-gia-nang-luc-100261223103241273.htm",
+   "type": "other",
+   "data_date": "2026-12-23"
+  },
+  {
+   "id": "s5",
+   "title": "Thông tư 27/2025/TT-BYT（健保給付傳統藥與藥材的原則與付款說明）",
+   "publisher": "越南衛生部（萊州省網站刊載）",
+   "url": "https://svhttdl.laichau.gov.vn/upload/105045/20250708/27_TT_BYT_6fb0f.pdf",
+   "type": "law",
+   "data_date": "2025-09-01"
+  },
+  {
+   "id": "s6",
+   "title": "Hoàn thiện cơ chế để phát huy thế mạnh của y học cổ truyền",
+   "publisher": "越南政府報（baochinhphu.vn）",
+   "url": "https://baochinhphu.vn/hoan-thien-co-che-de-phat-huy-the-manh-cua-y-hoc-co-truyen-102260529181152552.htm",
+   "type": "official",
+   "data_date": "2026-05-29"
+  },
+  {
+   "id": "s7",
+   "title": "Ministry targets stronger role for traditional medicine in public care",
+   "publisher": "Viet Nam News（越南通訊社）",
+   "url": "https://vietnamnews.vn/society/1782611/ministry-targets-stronger-role-for-traditional-medicine-in-public-care.html",
+   "type": "other",
+   "data_date": "2026-06-03"
+  },
+  {
+   "id": "s8",
+   "title": "南ベトナム（ベトナム共和国）における伝統医学の制度化：華僑・華人との関わりに着目して",
+   "publisher": "東南アジア研究 53(2)（京都大學）",
+   "url": "https://repository.kulib.kyoto-u.ac.jp/server/api/core/bitstreams/c3b016c1-c791-4e67-8bb4-5ad4446fee84/content",
+   "type": "academic",
+   "data_date": "2016-01"
+  },
+  {
+   "id": "s9",
+   "title": "Nghị định 96/2023/NĐ-CP：Chương 3, Mục 1",
+   "publisher": "hethongphapluat.com（私人法規網站）",
+   "url": "https://hethongphapluat.com/nghi-dinh-96-2023-nd-cp-huong-dan-luat-kham-benh-chua-benh/chuong-3/muc-1",
+   "type": "other",
+   "data_date": "2023"
+  },
+  {
+   "id": "s10",
+   "title": "Bàn giải pháp nâng cao hiệu quả công tác khám bệnh, chữa bệnh bằng y, dược cổ truyền",
+   "publisher": "人民報（nhandan.vn）",
+   "url": "https://nhandan.vn/ban-giai-phap-nang-cao-hieu-qua-cong-tac-kham-benh-chua-benh-bang-y-duoc-co-truyen-post965694.html",
+   "type": "other",
+   "data_date": "2026-05-29"
+  },
+  {
+   "id": "s11",
+   "title": "Thách thức và cơ hội phát huy thế mạnh của y học cổ truyền",
+   "publisher": "越南政府報（baochinhphu.vn）",
+   "url": "https://baochinhphu.vn/thach-thuc-va-co-hoi-phat-huy-the-manh-cua-y-hoc-co-truyen-102260820191125736.htm",
+   "type": "official",
+   "data_date": "2026-08-20"
+  },
+  {
+   "id": "s12",
+   "title": "Kế hoạch triển khai Hệ thống Quản lý Quốc gia về hành nghề và hoạt động khám bệnh, chữa bệnh",
+   "publisher": "越南衛生部醫療管理局（kcb.vn）",
+   "url": "https://kcb.vn/upload/2005611/20251118/2_Ke_hoach_trien_khai_He_thong_11_11_2025_signed_9dbb1.pdf",
+   "type": "official",
+   "data_date": "2025-11-11"
+  },
+  {
+   "id": "s13",
+   "title": "TPHCM: Người dân có thể tra cứu thông tin người hành nghề y dược tại nhà",
+   "publisher": "Sài Gòn Giải Phóng",
+   "url": "https://www.sggp.org.vn/tphcm-nguoi-dan-co-the-tra-cuu-thong-tin-nguoi-hanh-nghe-y-duoc-tai-nha-post763841.html",
+   "type": "other",
+   "data_date": "2024-10-16"
+  }
+ ],
+ "primary": [
+  "傳統醫學醫院"
+ ],
+ "cover": {
+  "level": "broad",
+  "text": "健保給付傳統藥材和藥材製劑"
+ },
+ "missing": [
+  "全國傳統醫學醫師、醫士和良醫的總人數。",
+  "民眾可用的全國執照查詢頁。",
+  "部分診所規定讀自私人法規網站，醫院家數來自官方媒體報導。"
+ ]
+}

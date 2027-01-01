@@ -1,0 +1,447 @@
+{
+ "id": "au",
+ "name_zh": "澳洲",
+ "name_en": "Australia",
+ "local_term": "Registered Chinese medicine practitioner（註冊中醫師，分針灸師、中藥師、中藥配藥師三個類別）",
+ "status": "statutory",
+ "status_note": "全國法律規定，使用中醫相關職稱的人必須向澳洲中醫管理局註冊，適用於所有州和領地。",
+ "summary": "澳洲從2012年7月起，把中醫納入全國統一的醫療人員註冊制度。註冊分成針灸師、中藥師、中藥配藥師三類，一個人可以同時登記多類。民眾可以在官方網站查詢註冊狀態。",
+ "regulator": [
+  {
+   "name_zh": "澳洲中醫管理局",
+   "name_local": "Chinese Medicine Board of Australia",
+   "url": "https://www.chinesemedicineboard.gov.au",
+   "role": "訂定註冊標準、審查申請並決定是否准許註冊",
+   "src": [
+    "s3",
+    "s5"
+   ]
+  },
+  {
+   "name_zh": "澳洲醫療人員管理署",
+   "name_local": "Australian Health Practitioner Regulation Agency (Ahpra)",
+   "url": "https://www.ahpra.gov.au",
+   "role": "與管理局合作管理中醫師的註冊與管理紀錄，並提供公開名冊",
+   "src": [
+    "s5",
+    "s12"
+   ]
+  }
+ ],
+ "sections": {
+  "legal": [
+   {
+    "text": "受法律保護的是職稱，包括中醫師、針灸師、中藥師、中藥配藥師和東方醫學師。沒有註冊而使用這些職稱，可能被調查和起訴。",
+    "as_of": "2026",
+    "src": [
+     "s4"
+    ]
+   },
+   {
+    "text": "法律沒有列出哪些行為一定要註冊才能做，管的是職稱，不是針灸或中醫行為本身。",
+    "as_of": "2026",
+    "src": [
+     "s4"
+    ]
+   },
+   {
+    "text": "其他醫療專業的註冊人員，如果註冊上另有針灸認可，也可以使用針灸師職稱。",
+    "as_of": "2026",
+    "src": [
+     "s4",
+     "s11"
+    ]
+   },
+   {
+    "text": "要在澳洲執業，國外取得資格的人也必須先完成註冊。",
+    "as_of": "2026",
+    "src": [
+     "s6"
+    ]
+   }
+  ],
+  "qualification": [
+   {
+    "text": "管理局列出的認證課程來自五所院校，以學士學位為主，另有一個針灸碩士課程。其中兩個學士課程正在逐步結束，期限分別是2030年底和2031年底。",
+    "as_of": "2026",
+    "src": [
+     "s9"
+    ]
+   },
+   {
+    "text": "英語能力可用求學背景證明，也可以用考試成績證明。以雅思學術組為例，總分要7分，聽、讀、說各7分，寫作6.5分。現行標準自2025年3月18日生效，最低分數在2026年4月23日調整過。",
+    "as_of": "2026-04-23",
+    "src": [
+     "s7",
+     "s8",
+     "s10"
+    ]
+   },
+   {
+    "text": "部分申請人要先通過管理局的考試。考試分兩關，先考選擇題筆試，通過後才能考臨床技能測驗。筆試在多個國家設有考場，臨床測驗只在澳洲舉行。",
+    "as_of": "2026",
+    "src": [
+     "s13"
+    ]
+   },
+   {
+    "text": "註冊後每年要完成至少20小時的持續進修。",
+    "as_of": "2019-12-01",
+    "src": [
+     "s14"
+    ]
+   },
+   {
+    "text": "已在紐西蘭註冊的人，可以走兩國相互承認的途徑申請；其他國外學歷可能要先送審，才知道該走哪一條途徑。",
+    "as_of": "2026",
+    "src": [
+     "s6"
+    ]
+   }
+  ],
+  "insurance": [
+   {
+    "text": "公共保險 Medicare 的針灸項目（193、195、197、199）限由註冊上有針灸認可的醫師施行。條文寫的是醫師，不是中醫師。",
+    "as_of": "2026-07-01",
+    "src": [
+     "s15"
+    ]
+   },
+   {
+    "text": "私人健康保險的附加項目中，政府的說明網站把針灸和中醫列為常見服務項目。實際給付內容要看各家保單。",
+    "as_of": "",
+    "src": [
+     "s16"
+    ]
+   },
+   {
+    "text": "2019年4月1日起，有16種自然療法不能再由私人健康保險給付，名單包括順勢療法、自然療法、太極和西方草藥。針灸和中藥不在這份名單上。",
+    "as_of": "2019-04-01",
+    "src": [
+     "s17",
+     "s18"
+    ]
+   }
+  ],
+  "history": [
+   {
+    "year": "1995",
+    "text": "維多利亞州開始檢討傳統中醫的管理方式。",
+    "src": [
+     "s19"
+    ]
+   },
+   {
+    "year": "1996",
+    "text": "維州委託的全澳中醫執業狀況報告在11月出版。",
+    "src": [
+     "s19"
+    ]
+   },
+   {
+    "year": "2000",
+    "text": "維州通過《2000年中醫註冊法》，是澳洲第一個讓中醫師註冊的州。",
+    "src": [
+     "s19"
+    ]
+   },
+   {
+    "year": "2007",
+    "text": "維州把這部法律併入適用多種醫療專業的新法，7月1日生效。",
+    "src": [
+     "s19"
+    ]
+   },
+   {
+    "year": "2012",
+    "text": "7月1日起中醫納入全國註冊制度，當時約有3,804人註冊。在此之前只有維州有管理規定。",
+    "src": [
+     "s5"
+    ]
+   },
+   {
+    "year": "2019",
+    "text": "4月1日起，16種自然療法退出私人健康保險給付範圍。",
+    "src": [
+     "s17"
+    ]
+   },
+   {
+    "year": "2025",
+    "text": "3月18日起適用新版英語能力標準。",
+    "src": [
+     "s7"
+    ]
+   }
+  ],
+  "clinics": [
+   {
+    "text": "新南威爾斯州把針灸列為穿刺皮膚的行為，做這類服務的場所要向地方議會登記。註冊醫療人員在提供醫療服務時施行的穿刺不算在內。",
+    "as_of": "",
+    "src": [
+     "s20"
+    ]
+   },
+   {
+    "text": "管理局登記的是個人，不是診所。官方統計也只有註冊人數，沒有診所數。",
+    "as_of": "2026-09-30",
+    "src": [
+     "s1",
+     "s12"
+    ]
+   },
+   {
+    "text": "註冊人員集中在東岸。2026年9月底，新南威爾斯州有1,891人、維多利亞州1,403人、昆士蘭州919人、西澳281人、南澳239人、首都領地58人、塔斯馬尼亞48人、北領地13人，另有117人沒有登記主要執業地點。",
+    "as_of": "2026-09-30",
+    "src": [
+     "s1"
+    ]
+   }
+  ]
+ },
+ "numbers": [
+  {
+   "key": "practitioners",
+   "label_zh": "註冊中醫師總數",
+   "value": 4969,
+   "unit": "人",
+   "as_of": "2026-09-30",
+   "src": [
+    "s1"
+   ],
+   "note": "包含一般註冊、非執業註冊；以主要執業地點統計"
+  },
+  {
+   "key": "other",
+   "label_zh": "其中持一般註冊者",
+   "value": 4624,
+   "unit": "人",
+   "as_of": "2026-09-30",
+   "src": [
+    "s1"
+   ],
+   "note": "不含非執業註冊334人，以及同時持一般與非執業註冊的11人"
+  },
+  {
+   "key": "acupuncturists",
+   "label_zh": "登記針灸師類別者",
+   "value": 4887,
+   "unit": "人",
+   "as_of": "2026-09-30",
+   "src": [
+    "s1"
+   ],
+   "note": "由官方表1.4中所有含針灸師的組合加總（1,741＋4＋1,344＋1,798），包含同時登記其他類別的人"
+  },
+  {
+   "key": "practitioners",
+   "label_zh": "2025/26 年度報告的註冊人數",
+   "value": 4945,
+   "unit": "人",
+   "as_of": "2025/26年度",
+   "src": [
+    "s2"
+   ],
+   "note": "年度摘要頁沒有寫明確的基準日"
+  }
+ ],
+ "check_licence": {
+  "name_zh": "Ahpra 醫療人員公開名冊",
+  "url": "https://www.ahpra.gov.au/registration/registers-of-practitioners.aspx",
+  "how": "選擇專業類別和州別，輸入姓名或註冊號碼，也可以用郊區名或郵遞區號找。結果會列出專業和地點，也看得到註冊類型和執業限制。查不到時可改用註冊號碼，因為對方可能用別的名字註冊。",
+  "src": [
+   "s12",
+   "s21"
+  ]
+ },
+ "clinic_data": {
+  "availability": "lookup_only",
+  "text": "沒有找到官方的中醫診所名單。公開名冊只能逐筆查詢個人，不能查診所。每季公布的統計表有PDF和Word檔，內容是人數，不是名單。",
+  "url": "https://www.chinesemedicineboard.gov.au/About/Statistics",
+  "src": [
+   "s3",
+   "s12"
+  ]
+ },
+ "sources": [
+  {
+   "id": "s1",
+   "title": "Chinese Medicine Board of Australia Registrant data, 30 September 2026",
+   "publisher": "Chinese Medicine Board of Australia / Ahpra",
+   "url": "https://www.ahpra.gov.au/documents/default.aspx?record=WD26%2f36809&dbid=AP&chksum=2Dq981t0rCY1xKKIcHEPgA%3d%3d",
+   "type": "official",
+   "data_date": "2026-09-30"
+  },
+  {
+   "id": "s2",
+   "title": "2025/26 annual summary",
+   "publisher": "Chinese Medicine Board of Australia",
+   "url": "https://www.chinesemedicineboard.gov.au/News/Annual-report.aspx",
+   "type": "official",
+   "data_date": "2025/26"
+  },
+  {
+   "id": "s3",
+   "title": "Statistics",
+   "publisher": "Chinese Medicine Board of Australia",
+   "url": "https://www.chinesemedicineboard.gov.au/About/Statistics",
+   "type": "official",
+   "data_date": "2026-09-30"
+  },
+  {
+   "id": "s4",
+   "title": "Protected titles, endorsement and 'holding out'",
+   "publisher": "Chinese Medicine Board of Australia",
+   "url": "https://www.chinesemedicineboard.gov.au/Codes-Guidelines/FAQ/Protected-titles.aspx",
+   "type": "official",
+   "data_date": ""
+  },
+  {
+   "id": "s5",
+   "title": "Ten years of Chinese medicine practitioners in the National Scheme",
+   "publisher": "Chinese Medicine Board of Australia",
+   "url": "https://chinesemedicineboard.gov.au/News/2022-07-01-10-year-anniversary.aspx",
+   "type": "official",
+   "data_date": "2022-07-01"
+  },
+  {
+   "id": "s6",
+   "title": "Meeting the registration requirements",
+   "publisher": "Chinese Medicine Board of Australia",
+   "url": "https://chinesemedicineboard.gov.au/Registration/Internationally-qualified-Chinese-medicine-practitioners/Meeting-the-registration-requirements.aspx",
+   "type": "official",
+   "data_date": ""
+  },
+  {
+   "id": "s7",
+   "title": "Registration Standards",
+   "publisher": "Chinese Medicine Board of Australia",
+   "url": "https://www.chinesemedicineboard.gov.au/Registration-Standards",
+   "type": "official",
+   "data_date": "2026"
+  },
+  {
+   "id": "s8",
+   "title": "English language skills registration standard",
+   "publisher": "Ahpra and National Boards",
+   "url": "https://www.ahpra.gov.au/documents/default.aspx?record=WD24%2f34389%5bv3%5d&dbid=AP&chksum=iIBL8ndcVRLbTaOPFQBUf%2fdL0SBGdbX5GD%2fGgJWUPYc%3d",
+   "type": "official",
+   "data_date": "2025-03-18"
+  },
+  {
+   "id": "s9",
+   "title": "Accredited programs",
+   "publisher": "Chinese Medicine Board of Australia",
+   "url": "https://www.chinesemedicineboard.gov.au/Accreditation/Accredited-programs.aspx",
+   "type": "official",
+   "data_date": ""
+  },
+  {
+   "id": "s10",
+   "title": "English language skills",
+   "publisher": "Ahpra",
+   "url": "https://www.ahpra.gov.au/Registration/Registration-Standards/English-language-skills",
+   "type": "official",
+   "data_date": "2026-04-23"
+  },
+  {
+   "id": "s11",
+   "title": "Health Practitioner Regulation National Law (NSW), s 114",
+   "publisher": "AustLII",
+   "url": "https://austlii.edu.au/au/legis/nsw/consol_act/hprnl460/s114.html",
+   "type": "law",
+   "data_date": ""
+  },
+  {
+   "id": "s12",
+   "title": "Register of practitioners",
+   "publisher": "Ahpra",
+   "url": "https://www.ahpra.gov.au/registration/registers-of-practitioners.aspx",
+   "type": "official",
+   "data_date": ""
+  },
+  {
+   "id": "s13",
+   "title": "CMBA regulatory examinations",
+   "publisher": "Chinese Medicine Board of Australia",
+   "url": "https://www.chinesemedicineboard.gov.au/Registration/CMBA-regulatory-examination.aspx",
+   "type": "official",
+   "data_date": "2026"
+  },
+  {
+   "id": "s14",
+   "title": "Registration standard: Continuing professional development",
+   "publisher": "Chinese Medicine Board of Australia",
+   "url": "https://www.chinesemedicineboard.gov.au/documents/default.aspx?record=WD19%2f28893&dbid=AP&chksum=LmQGRURh9tZknRRtXPxhng%3d%3d",
+   "type": "official",
+   "data_date": "2019-12-01"
+  },
+  {
+   "id": "s15",
+   "title": "Health Insurance (General Medical Services Table) Regulations 2021, compilation 1 July 2026",
+   "publisher": "Federal Register of Legislation",
+   "url": "https://www.legislation.gov.au/F2021L00678/2026-07-01/2026-07-01/text/original/epub/OEBPS/document_1/document_1.html",
+   "type": "law",
+   "data_date": "2026-07-01"
+  },
+  {
+   "id": "s16",
+   "title": "General Treatments",
+   "publisher": "privatehealth.gov.au",
+   "url": "https://privatehealth.gov.au/health_insurance/howitworks/treatments.htm",
+   "type": "official",
+   "data_date": ""
+  },
+  {
+   "id": "s17",
+   "title": "Natural Therapies Review 2024",
+   "publisher": "Australian Government Department of Health",
+   "url": "https://health.gov.au/topics/private-health-insurance/reforms/natural-therapies-review",
+   "type": "official",
+   "data_date": ""
+  },
+  {
+   "id": "s18",
+   "title": "Changing coverage for some natural therapies (fact sheet)",
+   "publisher": "Australian Government Department of Health",
+   "url": "https://www.health.gov.au/sites/default/files/changing-coverage-for-some-natural-therapies-fact-sheet.docx",
+   "type": "official",
+   "data_date": "2019-04-01"
+  },
+  {
+   "id": "s19",
+   "title": "Chinese Medicine Registration Act 2000",
+   "publisher": "Department of Health, Victoria",
+   "url": "https://www.health.vic.gov.au/health-workforce-regulation/chinese-medicine-registration-act-2000",
+   "type": "official",
+   "data_date": ""
+  },
+  {
+   "id": "s20",
+   "title": "Skin penetration",
+   "publisher": "NSW Health",
+   "url": "https://www.health.nsw.gov.au/environment/skinpenetration/Pages/default.aspx",
+   "type": "official",
+   "data_date": ""
+  },
+  {
+   "id": "s21",
+   "title": "Top tips: Using the register",
+   "publisher": "Ahpra",
+   "url": "https://www.ahpra.gov.au/Registration/Registers-of-Practitioners/Tips-for-using-the-public-register.aspx",
+   "type": "official",
+   "data_date": ""
+  }
+ ],
+ "primary": [
+  "註冊中醫師總數"
+ ],
+ "cover": {
+  "level": "narrow",
+  "text": "公共保險的針灸項目只限具針灸認可的醫師施行"
+ },
+ "missing": [
+  "全國中醫診所數：官方只登記個人。",
+  "其他州對針灸場所的規定，只確認了新南威爾斯州。"
+ ]
+}

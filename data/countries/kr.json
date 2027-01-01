@@ -1,0 +1,480 @@
+{
+ "id": "kr",
+ "name_zh": "韓國",
+ "name_en": "South Korea",
+ "local_term": "한의사（韓醫師）；醫學稱한의학（韓醫學），藥稱한의약（韓醫藥）",
+ "status": "statutory",
+ "status_note": "《醫療法》把韓醫師與醫師、牙醫師並列為全國性的醫療人員，須通過國家考試並取得保健福祉部長官發給的執照。",
+ "summary": "韓國的傳統醫學叫韓醫學，是韓國自己發展出來的體系，不等於中醫。它和中醫共享古代漢文醫學的源頭，但有朝鮮時代的《東醫寶鑑》與四象體質醫學等自己的傳統。韓醫師另外考照，與西醫並行，在韓醫院與韓方醫院看診，部分項目由國民健康保險給付。",
+ "regulator": [
+  {
+   "name_zh": "保健福祉部",
+   "name_local": "보건복지부",
+   "url": "https://www.mohw.go.kr/",
+   "role": "發給韓醫師執照，主管韓醫藥政策與國家考試資格認定",
+   "src": [
+    "s1",
+    "s3",
+    "s4"
+   ]
+  },
+  {
+   "name_zh": "韓國保健醫療人國家考試院",
+   "name_local": "한국보건의료인국가시험원",
+   "url": "https://www.kuksiwon.or.kr/",
+   "role": "受託辦理韓醫師等醫療人員的國家考試，並受理外國學校認定審查",
+   "src": [
+    "s1",
+    "s4"
+   ]
+  }
+ ],
+ "sections": {
+  "legal": [
+   {
+    "text": "《醫療法》第2條把韓醫師列為醫療人員，任務是提供韓方醫療與韓方保健指導，和醫師、牙醫師分屬不同執照。",
+    "as_of": "2025-03-18",
+    "src": [
+     "s1"
+    ]
+   },
+   {
+    "text": "執照分流：沒有執照的人不得行醫，有執照的人也不得做執照範圍以外的醫療行為，所以韓醫師與西醫師的業務是分開的。",
+    "as_of": "2025-03-18",
+    "src": [
+     "s2"
+    ]
+   },
+   {
+    "text": "保健福祉部把韓醫藥說明為從祖先傳下來、以韓醫學為基礎的醫療行為，官方定位是韓國自身的傳統醫學。",
+    "as_of": "2019-12",
+    "src": [
+     "s3"
+    ]
+   },
+   {
+    "text": "和中醫的關係：學術回顧把中國與韓國都歸為傳統醫學與西醫並行的雙軌制，同時指出韓國的四象體質醫學與中醫的特徵不同。",
+    "as_of": "2012-10",
+    "src": [
+     "s5"
+    ]
+   },
+   {
+    "text": "《東醫寶鑑》在1613年成書後長期是韓國醫學的標準教科書；四象醫學把人分成四種體質，是今日韓醫學的主要特色之一。",
+    "as_of": "2017",
+    "src": [
+     "s6"
+    ]
+   }
+  ],
+  "qualification": [
+   {
+    "text": "養成教育以六年制大學課程為主，當時由11所私立大學開設，約占畢業生的92%。",
+    "as_of": "2012-10",
+    "src": [
+     "s5"
+    ]
+   },
+   {
+    "text": "必須主修韓醫學畢業並通過國家考試，才能由保健福祉部長官發給執照。",
+    "as_of": "2025-03-18",
+    "src": [
+     "s1"
+    ]
+   },
+   {
+    "text": "外國學校畢業者：學校要先符合保健福祉部的認定標準，取得當地執照後，還要先通過預備考試，才能參加韓醫師國家考試。",
+    "as_of": "2026-12",
+    "src": [
+     "s4"
+    ]
+   },
+   {
+    "text": "取得執照後，每三年要向保健福祉部申報執業狀況；沒有完成繼續教育的人，申報可能被退回。",
+    "as_of": "2025-03-18",
+    "src": [
+     "s2"
+    ]
+   },
+   {
+    "text": "韓醫師也有專科制度，1999年建立，取得執照後再受訓四年，共設八個臨床科別。",
+    "as_of": "2012-10",
+    "src": [
+     "s5"
+    ]
+   },
+   {
+    "text": "保健福祉部的執照網站提供證書驗證與機關查詢；機關查詢須登錄事業者登記號碼並以憑證登入，用於聘用查核等用途，且不顯示行政處分，一般民眾不能用姓名自由查詢。",
+    "as_of": "2026-12",
+    "src": [
+     "s7"
+    ]
+   }
+  ],
+  "insurance": [
+   {
+    "text": "國民健康保險從1987年起納入韓醫服務。",
+    "as_of": "1987",
+    "src": [
+     "s8"
+    ]
+   },
+   {
+    "text": "給付範圍有限：2023年8,776個給付項目中，韓醫相關項目只有69項，包含針灸與拔罐。",
+    "as_of": "2023",
+    "src": [
+     "s8"
+    ]
+   },
+   {
+    "text": "推拿（추나요법）從2019年4月8日起納入健保，自付比率以50%為主，部分複雜項目為80%，每人每年最多20次。",
+    "as_of": "2019-04-08",
+    "src": [
+     "s9"
+    ]
+   },
+   {
+    "text": "煎藥（첩약）仍是試辦：第二階段自2024年4月29日開始，適用六種疾病，原訂辦到2026年12月；自付比率為韓醫院30%、韓方醫院與醫院40%、綜合醫院50%。",
+    "as_of": "2024-04-29",
+    "src": [
+     "s10"
+    ]
+   },
+   {
+    "text": "煎藥試辦第二階段的成效評估在2026年4月到10月進行，保健福祉部正在檢討是否增減適用疾病。2027年起的安排，查到的資料沒有寫明。",
+    "as_of": "2026-12-29",
+    "src": [
+     "s11"
+    ]
+   }
+  ],
+  "history": [
+   {
+    "year": "1613",
+    "text": "許浚的《東醫寶鑑》問世，後來成為韓國醫學的標準教科書。",
+    "src": [
+     "s6"
+    ]
+   },
+   {
+    "year": "1951",
+    "text": "國會通過《國民醫療法》，在國家執照制度下同時承認西醫與韓醫。",
+    "src": [
+     "s12",
+     "s3"
+    ]
+   },
+   {
+    "year": "1987",
+    "text": "國民健康保險開始給付韓醫服務。",
+    "src": [
+     "s8",
+     "s5"
+    ]
+   },
+   {
+    "year": "1988",
+    "text": "公共保健韓醫師首次派駐農漁村的保健所。",
+    "src": [
+     "s3"
+    ]
+   },
+   {
+    "year": "1999",
+    "text": "建立韓醫專科醫師訓練制度。",
+    "src": [
+     "s5"
+    ]
+   },
+   {
+    "year": "2019",
+    "text": "推拿納入國民健康保險給付。",
+    "src": [
+     "s9"
+    ]
+   },
+   {
+    "year": "2024",
+    "text": "煎藥健保試辦進入第二階段，適用疾病由三種增為六種。",
+    "src": [
+     "s10"
+    ]
+   }
+  ],
+  "clinics": [
+   {
+    "text": "韓醫師可以開設韓醫院、韓方醫院或療養醫院；非醫療人員的個人不能開設。",
+    "as_of": "2020",
+    "src": [
+     "s13"
+    ]
+   },
+   {
+    "text": "開韓醫院採申報制，向市長、郡守或區廳長提出；開韓方醫院則要取得市長或道知事的許可。",
+    "as_of": "2020",
+    "src": [
+     "s13",
+     "s14"
+    ]
+   },
+   {
+    "text": "韓方醫院至少要有30張病床；韓醫院以門診為主。",
+    "as_of": "2025-03-18",
+    "src": [
+     "s1"
+    ]
+   },
+   {
+    "text": "醫療人員不得借用他人名義開設或經營醫療機構。",
+    "as_of": "2025-03-18",
+    "src": [
+     "s1"
+    ]
+   },
+   {
+    "text": "2024年全國有14,738家韓醫院與582家韓方醫院；韓方醫院十年間約增為2.2倍。",
+    "as_of": "2024",
+    "src": [
+     "s15"
+    ]
+   }
+  ]
+ },
+ "numbers": [
+  {
+   "key": "practitioners",
+   "label_zh": "持有執照的韓醫師",
+   "value": 28909,
+   "unit": "人",
+   "as_of": "2024",
+   "src": [
+    "s15"
+   ],
+   "note": "執照累計人數，不等於執業人數；原始資料為《2024韓國韓醫藥年鑑》，此處引自韓醫新聞的報導"
+  },
+  {
+   "key": "practitioners",
+   "label_zh": "在健保特約機構工作的韓醫師",
+   "value": 24072,
+   "unit": "人",
+   "as_of": "2025",
+   "src": [
+    "s16"
+   ],
+   "note": "原始資料為《2025年健康保險統計年報》，此處引自韓醫新聞的報導"
+  },
+  {
+   "key": "clinics",
+   "label_zh": "韓醫院（診所級）",
+   "value": 14738,
+   "unit": "家",
+   "as_of": "2024",
+   "src": [
+    "s15"
+   ],
+   "note": "한의원；引自韓醫新聞對年鑑的報導"
+  },
+  {
+   "key": "hospitals",
+   "label_zh": "韓方醫院（醫院級）",
+   "value": 582,
+   "unit": "家",
+   "as_of": "2024",
+   "src": [
+    "s15"
+   ],
+   "note": "한방병원；引自韓醫新聞對年鑑的報導"
+  },
+  {
+   "key": "other",
+   "label_zh": "韓醫院與韓方醫院合計",
+   "value": 15420,
+   "unit": "家",
+   "as_of": "2025",
+   "src": [
+    "s16"
+   ],
+   "note": "健保特約機構，兩類合計；報導未拆開"
+  },
+  {
+   "key": "schools",
+   "label_zh": "韓醫科大學",
+   "value": 12,
+   "unit": "所",
+   "as_of": "2019-12",
+   "src": [
+    "s3"
+   ],
+   "note": "保健福祉部兒童網站韓醫藥頁面的2019年底數字，沒有找到更新的官方數字"
+  }
+ ],
+ "check_licence": null,
+ "clinic_data": {
+  "availability": "open_data",
+  "text": "有官方資料。健康保險審查評價院在公共資料入口網提供全國醫院、診所與藥局現況檔，CSV格式，每季更新，最新一版基準日為2026年9月30日，授權為公共著作第1類（註明出處即可使用）。頁面沒有寫總筆數，也沒有明說韓醫院的筆數，要下載後依機構類別篩選。另有醫院資訊開放API。",
+  "url": "https://www.data.go.kr/data/15051059/fileData.do",
+  "src": [
+   "s17",
+   "s18"
+  ]
+ },
+ "sources": [
+  {
+   "id": "s1",
+   "title": "영문/국문 이단 법령보기：의료법（Medical Service Act, Act No. 20817）",
+   "publisher": "韓國法制研究院（KLRI）",
+   "url": "https://elaw.klri.re.kr/kor_service/lawViewMultiContent.do?hseq=71217",
+   "type": "law",
+   "data_date": "2025-03-18"
+  },
+  {
+   "id": "s2",
+   "title": "MEDICAL SERVICE ACT",
+   "publisher": "韓國法制研究院（KLRI）",
+   "url": "https://elaw.klri.re.kr/eng_service/lawViewContent.do?hseq=71217",
+   "type": "law",
+   "data_date": "2025-03-18"
+  },
+  {
+   "id": "s3",
+   "title": "한의약정책：보건복지부 어린이홈페이지",
+   "publisher": "韓國保健福祉部",
+   "url": "https://www.mohw.go.kr/menu.es?mid=a30101090000",
+   "type": "official",
+   "data_date": "2019-12"
+  },
+  {
+   "id": "s4",
+   "title": "외국학교 졸업자의 보건의료인국가시험 응시절차",
+   "publisher": "韓國保健福祉部",
+   "url": "https://www.mohw.go.kr/menu.es?mid=a10702020300",
+   "type": "official",
+   "data_date": "2026-12"
+  },
+  {
+   "id": "s5",
+   "title": "Traditional Medicine in China, Korea, and Japan: A Brief Introduction and Comparison",
+   "publisher": "Evidence-Based Complementary and Alternative Medicine（PMC）",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3486438",
+   "type": "academic",
+   "data_date": "2012-10-24"
+  },
+  {
+   "id": "s6",
+   "title": "Traditional Indian medicine (TIM) and traditional Korean medicine (TKM): a constitutional-based concept and comparison",
+   "publisher": "Integrative Medicine Research（PMC）",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5478252",
+   "type": "academic",
+   "data_date": "2017"
+  },
+  {
+   "id": "s7",
+   "title": "보건복지부 면허민원안내：기관조회",
+   "publisher": "韓國保健福祉部",
+   "url": "https://lic.mohw.go.kr/instt/instt_srch_each.do?MENU_ID=I-02-01",
+   "type": "official",
+   "data_date": "2026-12"
+  },
+  {
+   "id": "s8",
+   "title": "National Health Insurance Data as a Research Tool in Korean Medicine: a guide to database utilization and methodological approaches",
+   "publisher": "Journal of Pharmacopuncture 28(1)（PMC）",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11933915/",
+   "type": "academic",
+   "data_date": "2023（2025-03-31刊登）"
+  },
+  {
+   "id": "s9",
+   "title": "한방 추나요법, 다음달 8일부터 건강보험 적용",
+   "publisher": "大韓民國政策簡報（korea.kr）",
+   "url": "https://www.korea.kr/news/policyNewsView.do?newsId=148859526",
+   "type": "official",
+   "data_date": "2019-04-08"
+  },
+  {
+   "id": "s10",
+   "title": "한약 건보 적용 확대…알레르기비염·소화불량·요추추간판탈출증 포함",
+   "publisher": "大韓民國政策簡報（korea.kr）",
+   "url": "https://www.korea.kr/news/policyNewsView.do?newsId=148928658",
+   "type": "official",
+   "data_date": "2024-04-29"
+  },
+  {
+   "id": "s11",
+   "title": "한의난임치료 지역별 격차 해소되나…복지부 '공통 지원기준 마련'",
+   "publisher": "韓醫新聞（akomnews.com）",
+   "url": "https://akomnews.com/69418",
+   "type": "other",
+   "data_date": "2026-12-29"
+  },
+  {
+   "id": "s12",
+   "title": "Process of the Legislation of the National Medical Services Law for Traditional Korean Medicine Practitioners in 1951",
+   "publisher": "KoreaScience",
+   "url": "https://koreascience.kr/article/JAKO201021147394345.page",
+   "type": "academic",
+   "data_date": "1951"
+  },
+  {
+   "id": "s13",
+   "title": "Medical Service Act (Act No. 17069) 英譯本",
+   "publisher": "COVID-19 Law Lab",
+   "url": "https://www.covidlawlab.org/wp-content/uploads/2020/07/Medical-Service-Act_17069_207.pdf",
+   "type": "law",
+   "data_date": "2020"
+  },
+  {
+   "id": "s14",
+   "title": "의료법 시행규칙 별지 제14호서식：의료기관개설 신고서",
+   "publisher": "國家法令情報中心（law.go.kr）",
+   "url": "https://www.law.go.kr/LSW/flDownload.do?gubun=&flSeq=149763699&bylClsCd=110202",
+   "type": "law",
+   "data_date": "2024-11-07"
+  },
+  {
+   "id": "s15",
+   "title": "2024 한의약연감으로 본 한의의료의 현재 ②：한의사·한의의료기관",
+   "publisher": "韓醫新聞（akomnews.com）",
+   "url": "https://akomnews.com/67951",
+   "type": "other",
+   "data_date": "2024"
+  },
+  {
+   "id": "s16",
+   "title": "'25년 한의사 2만4천여명, 전년 比 1.8%↑…한방 요양기관, 0.6% 증가",
+   "publisher": "韓醫新聞（akomnews.com）",
+   "url": "https://akomnews.com/69177",
+   "type": "other",
+   "data_date": "2025"
+  },
+  {
+   "id": "s17",
+   "title": "건강보험심사평가원_전국 병의원 및 약국 현황_20260930",
+   "publisher": "公共資料入口網（data.go.kr）",
+   "url": "https://www.data.go.kr/data/15051059/fileData.do",
+   "type": "official",
+   "data_date": "2026-09-30"
+  },
+  {
+   "id": "s18",
+   "title": "건강보험심사평가원_병원정보서비스",
+   "publisher": "公共資料入口網（data.go.kr）",
+   "url": "https://www.data.go.kr/data/15001698/openapi.do",
+   "type": "official",
+   "data_date": "2026-10"
+  }
+ ],
+ "primary": [
+  "持有執照的韓醫師",
+  "韓醫院（診所級）"
+ ],
+ "cover": {
+  "level": "partial",
+  "text": "針灸、拔罐、推拿等納入健保，但項目有限；煎藥仍在試辦"
+ },
+ "missing": [
+  "民眾可用姓名查詢韓醫師執照的公開名冊。",
+  "最新人數與家數引自韓醫新聞對官方年報的報導。",
+  "煎藥健保試辦在2026年12月之後的安排。"
+ ]
+}

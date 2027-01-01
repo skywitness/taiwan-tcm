@@ -1,0 +1,518 @@
+{
+ "id": "jp",
+ "name_zh": "日本",
+ "name_en": "Japan",
+ "local_term": "漢方由醫師（医師）使用；針灸由はり師（針師）、きゅう師（灸師）執業",
+ "status": "physician",
+ "status_note": "日本沒有「中醫師」或「漢方醫」執照：漢方藥由一般醫師在正規醫療中開立，針與灸則另有兩張國家執照，不是醫師資格。",
+ "summary": "日本的漢方源自古代中國，但在日本發展了一千多年，已是自成一格的傳統，不能直接當成中醫。開漢方藥的是一般醫師，148種漢方製劑列入健康保險。針灸由另外考照的針師與灸師提供，要在限定條件下才有保險補助。",
+ "regulator": [
+  {
+   "name_zh": "厚生勞動省",
+   "name_local": "厚生労働省",
+   "url": "https://www.mhlw.go.jp/",
+   "role": "發給醫師、針師、灸師執照，主辦國家考試，訂定健康保險與療養費規則",
+   "src": [
+    "s1",
+    "s6"
+   ]
+  },
+  {
+   "name_zh": "東洋療法研修試驗財團",
+   "name_local": "公益財団法人東洋療法研修試験財団",
+   "url": "https://ahaki.or.jp/",
+   "role": "受指定辦理針師、灸師等的國家考試與登錄，發給附照片的執照持有證",
+   "src": [
+    "s8",
+    "s9"
+   ]
+  }
+ ],
+ "sections": {
+  "legal": [
+   {
+    "text": "漢方沒有獨立執照。日本只有一種醫師執照，醫師可以同時開立漢方藥與西藥。",
+    "as_of": "2013",
+    "src": [
+     "s10"
+    ]
+   },
+   {
+    "text": "官方規定可以掛「漢方內科」這類診療科名稱，所以醫院或診所招牌上的漢方科，看診的是一般醫師。",
+    "as_of": "2008-03-31",
+    "src": [
+     "s5"
+    ]
+   },
+   {
+    "text": "非醫師要以按摩指壓、針或灸為業，必須分別取得該項執照；針師與灸師是兩張不同的執照。",
+    "as_of": "2026-12",
+    "src": [
+     "s1"
+    ]
+   },
+   {
+    "text": "針灸等從業人員不得動手術，也不得給藥或指示用藥，因此針灸師不能開漢方藥。",
+    "as_of": "2026-12",
+    "src": [
+     "s1"
+    ]
+   },
+   {
+    "text": "無照執業可處50萬日圓以下罰金。",
+    "as_of": "2026-12",
+    "src": [
+     "s1"
+    ]
+   },
+   {
+    "text": "和中醫的差別：漢方以古代中國醫學為本，在日本走出自己的形式；診斷上較少倚重陰陽五行理論，重視腹診，直接把症狀對應到處方。",
+    "as_of": "2011",
+    "src": [
+     "s11",
+     "s12"
+    ]
+   }
+  ],
+  "qualification": [
+   {
+    "text": "漢方：先成為醫師。文部科學省在2001年宣布把漢方基礎教學納入所有醫學院的核心課程，調查中98%的醫學院至少有一堂必修的漢方課。",
+    "as_of": "2012",
+    "src": [
+     "s13"
+    ]
+   },
+   {
+    "text": "針師與灸師：具大學入學資格者，在認可的學校或養成機構修業三年以上，再通過各自的國家考試，登錄名冊後取得執照。",
+    "as_of": "2026-12",
+    "src": [
+     "s1"
+    ]
+   },
+   {
+    "text": "國考科目同時涵蓋解剖、生理、病理等基礎醫學，以及東洋醫學概論、經絡經穴概論等傳統理論。",
+    "as_of": "2026-10",
+    "src": [
+     "s7"
+    ]
+   },
+   {
+    "text": "2026年2月的第34回國家考試，針師及格率67.2%，灸師70.5%。",
+    "as_of": "2026-02",
+    "src": [
+     "s6"
+    ]
+   },
+   {
+    "text": "針灸師執照沒有更新制度，學會提供的繼續教育也不是強制的。",
+    "as_of": "2025",
+    "src": [
+     "s14"
+    ]
+   }
+  ],
+  "insurance": [
+   {
+    "text": "漢方製劑從1967年起列入國民健康保險，目前核准為處方藥的漢方萃取製劑有148種。",
+    "as_of": "2013",
+    "src": [
+     "s10"
+    ]
+   },
+   {
+    "text": "針灸不是一般的健保給付，而是以「療養費」方式補助。對象是以慢性疼痛為主、醫師沒有適當治療方法的疾病，列出神經痛、風濕、頸腕症候群、五十肩、腰痛症與頸椎扭傷後遺症六種。",
+    "as_of": "2025-04",
+    "src": [
+     "s3",
+     "s4"
+    ]
+   },
+   {
+    "text": "申請針灸療養費要先由保險醫師診察並開立同意書，同意書的有效補助期間是六個月，要繼續就得重新取得。",
+    "as_of": "2025-04",
+    "src": [
+     "s3"
+    ]
+   },
+   {
+    "text": "同一疾病若正在醫療院所接受治療，就不能同時領針灸的療養費。",
+    "as_of": "2025-04",
+    "src": [
+     "s3"
+    ]
+   },
+   {
+    "text": "針灸療養費在2022年度推估為447億日圓，比前一年度增加1.2%。",
+    "as_of": "2022",
+    "src": [
+     "s15"
+    ]
+   }
+  ],
+  "history": [
+   {
+    "year": "552",
+    "text": "依日本官方史書的說法，中國草藥醫學在這一年經朝鮮半島傳入日本。",
+    "src": [
+     "s12"
+    ]
+   },
+   {
+    "year": "1883",
+    "text": "法律規定漢方醫不再能以漢方取得正式的醫師執照。",
+    "src": [
+     "s12"
+    ]
+   },
+   {
+    "year": "1947",
+    "text": "公布規範按摩、針、灸與柔道整復的法律，非醫師執業須有各自的執照。",
+    "src": [
+     "s16"
+    ]
+   },
+   {
+    "year": "1967",
+    "text": "首批四種漢方萃取製劑列入國民健康保險。",
+    "src": [
+     "s10"
+    ]
+   },
+   {
+    "year": "1988",
+    "text": "修法把針灸師資格從都道府縣知事核發改為國家資格，1993年舉行第一次國家考試。",
+    "src": [
+     "s14"
+    ]
+   },
+   {
+    "year": "2001",
+    "text": "文部科學省宣布把漢方基礎教學納入醫學院核心課程。",
+    "src": [
+     "s13"
+    ]
+   }
+  ],
+  "clinics": [
+   {
+    "text": "開設針灸施術所採事後申報：開業後十天內，把地點與施術者姓名等事項報給都道府縣知事。只做到府服務的人也要申報。",
+    "as_of": "2026-12",
+    "src": [
+     "s1"
+    ]
+   },
+   {
+    "text": "2024年底，提供針與灸的施術所有35,494家，同時提供按摩指壓與針灸的有38,595家，兩類分開計算。",
+    "as_of": "2024-12-31",
+    "src": [
+     "s2"
+    ]
+   },
+   {
+    "text": "漢方門診開在一般醫院和診所裡，沒有「漢方診所」這種獨立的機構類別，所以沒有官方家數。",
+    "as_of": "2008-03-31",
+    "src": [
+     "s5"
+    ]
+   },
+   {
+    "text": "針灸教育機構在2024年有1所國立大學、11所私立大學、84所專門學校與56所視覺障礙學校。",
+    "as_of": "2024",
+    "src": [
+     "s14"
+    ]
+   }
+  ]
+ },
+ "numbers": [
+  {
+   "key": "acupuncturists",
+   "label_zh": "執業針師（はり師）",
+   "value": 136736,
+   "unit": "人",
+   "as_of": "2024-12-31",
+   "src": [
+    "s2"
+   ],
+   "note": "在施術所工作或專做到府服務的人；同一人常同時有針師與灸師執照，不能與灸師相加"
+  },
+  {
+   "key": "acupuncturists",
+   "label_zh": "執業灸師（きゅう師）",
+   "value": 134730,
+   "unit": "人",
+   "as_of": "2024-12-31",
+   "src": [
+    "s2"
+   ],
+   "note": "定義同上，與針師人數大量重疊"
+  },
+  {
+   "key": "practitioners",
+   "label_zh": "漢方專門醫（在醫療機構工作的醫師）",
+   "value": 1498,
+   "unit": "人",
+   "as_of": "2024-12-31",
+   "src": [
+    "s17"
+   ],
+   "note": "醫師自行申報持有的專門醫資格；開漢方藥不需要這項資格"
+  },
+  {
+   "key": "clinics",
+   "label_zh": "針灸施術所",
+   "value": 35494,
+   "unit": "家",
+   "as_of": "2024-12-31",
+   "src": [
+    "s2"
+   ],
+   "note": "只做針與灸的類別"
+  },
+  {
+   "key": "clinics",
+   "label_zh": "按摩指壓兼針灸的施術所",
+   "value": 38595,
+   "unit": "家",
+   "as_of": "2024-12-31",
+   "src": [
+    "s2"
+   ],
+   "note": "同時提供按摩指壓與針灸的類別，與上一項不重複"
+  },
+  {
+   "key": "schools",
+   "label_zh": "開設針灸課程的大學",
+   "value": 12,
+   "unit": "所",
+   "as_of": "2024",
+   "src": [
+    "s14"
+   ],
+   "note": "1所國立、11所私立；另有84所專門學校與56所視覺障礙學校"
+  },
+  {
+   "key": "other",
+   "label_zh": "健保核准的漢方製劑",
+   "value": 148,
+   "unit": "種",
+   "as_of": "2013",
+   "src": [
+    "s10",
+    "s22"
+   ],
+   "note": "2023年的另一篇回顧寫147種內服加1種外用，合計相同"
+  },
+  {
+   "key": "other",
+   "label_zh": "針灸療養費",
+   "value": 447,
+   "unit": "億日圓",
+   "as_of": "2022年度",
+   "src": [
+    "s15"
+   ],
+   "note": "厚生勞動省推估值"
+  }
+ ],
+ "check_licence": {
+  "name_zh": "醫師等資格確認檢索（只查醫師與牙醫師）",
+  "url": "https://licenseif.mhlw.go.jp/search_isei/index.jsp",
+  "how": "輸入醫師完整的漢字姓名，會顯示職別、姓名、性別、登錄年份與行政處分。針師、灸師不在這個系統內，可看施術所張貼的執照或胸前的厚生勞動大臣執照持有證，再向發證財團或當地保健所確認。",
+  "src": [
+   "s18",
+   "s9"
+  ]
+ },
+ "clinic_data": {
+  "availability": "partial_list",
+  "text": "針灸施術所沒有全國名單的開放資料。厚生勞動省的醫療資訊網開放資料是CSV，收錄醫院、診所、牙科、助產所與藥局，最新為2026年12月1日，採PDL1.0授權，但不含針灸施術所，頁面也沒有寫筆數。部分城市自行公布，例如名古屋市提供施術所名單Excel檔，基準日2026年4月30日，CC BY 4.0授權。",
+  "url": "https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/kenkou_iryou/iryou/newpage_43373.html",
+  "src": [
+   "s19",
+   "s20"
+  ]
+ },
+ "sources": [
+  {
+   "id": "s1",
+   "title": "あん摩マツサージ指圧師、はり師、きゆう師等に関する法律",
+   "publisher": "厚生勞動省法令資料庫",
+   "url": "https://www.mhlw.go.jp/web/t_doc?dataId=80138000",
+   "type": "law",
+   "data_date": "2026-12"
+  },
+  {
+   "id": "s2",
+   "title": "令和６年衛生行政報告例（就業医療関係者）の概況",
+   "publisher": "厚生勞動省",
+   "url": "https://www.mhlw.go.jp/toukei/saikin/hw/eisei/24/dl/gaikyo.pdf",
+   "type": "official",
+   "data_date": "2024-12-31"
+  },
+  {
+   "id": "s3",
+   "title": "はり・きゅう及びあん摩マッサージ指圧の同意書の取扱い（令和7年4月版）",
+   "publisher": "厚生勞動省",
+   "url": "https://www.mhlw.go.jp/bunya/iryouhoken/iryouhoken13/dl/250401_01.pdf",
+   "type": "official",
+   "data_date": "2025-04"
+  },
+  {
+   "id": "s4",
+   "title": "支給基準及び同意書の在り方について（あ－２）",
+   "publisher": "厚生勞動省",
+   "url": "https://www.mhlw.go.jp/content/12404000/001696854.pdf",
+   "type": "official",
+   "data_date": "2026-04-30"
+  },
+  {
+   "id": "s5",
+   "title": "広告可能な診療科名の改正について（医政発第0331042号）",
+   "publisher": "厚生勞動省",
+   "url": "https://www.mhlw.go.jp/topics/bukyoku/isei/kokokukisei/dl/koukokukanou.pdf",
+   "type": "official",
+   "data_date": "2008-03-31"
+  },
+  {
+   "id": "s6",
+   "title": "第34回あん摩マッサージ指圧師、はり師及びきゅう師国家試験の合格発表について",
+   "publisher": "厚生勞動省",
+   "url": "https://www.mhlw.go.jp/general/sikaku/successlist/2026/siken13_14_15/about.html",
+   "type": "official",
+   "data_date": "2026-02"
+  },
+  {
+   "id": "s7",
+   "title": "きゅう師国家試験の施行",
+   "publisher": "厚生勞動省",
+   "url": "https://www.mhlw.go.jp/kouseiroudoushou/shikaku_shiken/kyushi/",
+   "type": "official",
+   "data_date": "2026-10"
+  },
+  {
+   "id": "s8",
+   "title": "第34回 国家試験 受験案内",
+   "publisher": "東洋療法研修試験財団",
+   "url": "https://ahaki.or.jp/wordpress/wp-content/uploads/34th_shiken_annai.pdf",
+   "type": "official",
+   "data_date": "2026"
+  },
+  {
+   "id": "s9",
+   "title": "厚生労働大臣免許保有証（說明單）",
+   "publisher": "厚生勞動省",
+   "url": "https://www.mhlw.go.jp/file/06-Seisakujouhou-10800000-Iseikyoku/0000118514.pdf",
+   "type": "official",
+   "data_date": "2016-04"
+  },
+  {
+   "id": "s10",
+   "title": "Prescription of Kampo Drugs in the Japanese Health Care Insurance Program",
+   "publisher": "PMC",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3914391/",
+   "type": "academic",
+   "data_date": "2013-11-30"
+  },
+  {
+   "id": "s11",
+   "title": "Traditional Japanese Kampo Medicine: Clinical Research between Modernity and Traditional Medicine",
+   "publisher": "PMC",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3114407/",
+   "type": "academic",
+   "data_date": "2011"
+  },
+  {
+   "id": "s12",
+   "title": "Evidence-based Reconstruction of Kampo Medicine: Part I—Is Kampo CAM?",
+   "publisher": "PMC",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC442105/",
+   "type": "academic",
+   "data_date": "2004"
+  },
+  {
+   "id": "s13",
+   "title": "Current status of Kampo medicine curricula in all Japanese medical schools",
+   "publisher": "PMC",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3528449/",
+   "type": "academic",
+   "data_date": "2012"
+  },
+  {
+   "id": "s14",
+   "title": "Current Status of Licensing and Education of Acupuncture and Moxibustion for Physicians and Acupuncturists/Moxibustionists in Japan",
+   "publisher": "Medical Acupuncture（PMC）",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11937803/",
+   "type": "academic",
+   "data_date": "2024"
+  },
+  {
+   "id": "s15",
+   "title": "あはき療養費の令和８年度改定の基本的な考え方（案）について",
+   "publisher": "厚生勞動省",
+   "url": "https://www.mhlw.go.jp/content/12404000/001646884.pdf",
+   "type": "official",
+   "data_date": "2022年度"
+  },
+  {
+   "id": "s16",
+   "title": "あん摩、はり、きゆう、柔道整復等営業法（昭和22年法律第217号）",
+   "publisher": "眾議院",
+   "url": "https://www.shugiin.go.jp/internet/itdb_housei.nsf/html/houritsu/00119471220217.htm",
+   "type": "law",
+   "data_date": "1947-12-20"
+  },
+  {
+   "id": "s17",
+   "title": "令和6（2024）年医師・歯科医師・薬剤師統計の概況",
+   "publisher": "厚生勞動省",
+   "url": "https://www.mhlw.go.jp/toukei/saikin/hw/ishi/24/dl/R06_1gaikyo.pdf",
+   "type": "official",
+   "data_date": "2024-12-31"
+  },
+  {
+   "id": "s18",
+   "title": "医師等資格確認検索：ご利用にあたって",
+   "publisher": "厚生勞動省",
+   "url": "https://licenseif.mhlw.go.jp/search_isei/html/readmefirst.htm",
+   "type": "official",
+   "data_date": "2026-12"
+  },
+  {
+   "id": "s19",
+   "title": "医療情報ネットのオープンデータ",
+   "publisher": "厚生勞動省",
+   "url": "https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/kenkou_iryou/iryou/newpage_43373.html",
+   "type": "official",
+   "data_date": "2026-12-01"
+  },
+  {
+   "id": "s20",
+   "title": "名古屋市内の施術所一覧",
+   "publisher": "名古屋市",
+   "url": "https://www.city.nagoya.jp/kenkofukushi/iryou/1009671/1009678/1009679.html",
+   "type": "official",
+   "data_date": "2026-04-30"
+  },
+  {
+   "id": "s22",
+   "title": "The Integration of Traditional Medicine with Conventional Biomedicine: A Narrative Review of the Japanese Perspective",
+   "publisher": "Journal of Integrative and Complementary Medicine（PMC）",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10280171/",
+   "type": "academic",
+   "data_date": "2023"
+  }
+ ],
+ "primary": [
+  "執業針師（はり師）",
+  "針灸施術所"
+ ],
+ "cover": {
+  "level": "partial",
+  "text": "148種漢方製劑有健保；針灸要醫師同意書，且限特定疾病"
+ },
+ "missing": [
+  "全國針灸施術所名單，以及針師、灸師的線上名冊。",
+  "漢方列入健保的年份，文獻有不同說法，這裡採1967年。"
+ ]
+}

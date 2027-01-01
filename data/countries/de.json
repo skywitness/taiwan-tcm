@@ -1,0 +1,420 @@
+{
+ "id": "de",
+ "name_zh": "德國",
+ "name_en": "Germany",
+ "local_term": "Arzt/Ärztin mit Zusatz-Weiterbildung Akupunktur（具針灸附加專長的醫師）、Heilpraktiker（自然療法執業者）；沒有「中醫師」這個法定職業",
+ "status": "partial",
+ "status_note": "沒有中醫師專屬執照；受規範的是醫師的針灸附加專長，以及非醫師從事醫療行為所需的自然療法執業許可。",
+ "summary": "德國沒有獨立的中醫師制度。能替人治病的只有醫師，以及通過衛生局審查的自然療法執業者，兩者都可能提供針灸。法定健保從2007年起，在特定條件下給付慢性腰痛和膝關節炎疼痛的針灸，但只限取得資格的特約醫師。",
+ "regulator": [
+  {
+   "name_zh": "聯邦醫師公會與各邦醫師公會",
+   "name_local": "Bundesärztekammer / Landesärztekammern",
+   "url": "https://www.bundesaerztekammer.de/service/arztsuche/",
+   "role": "訂定針灸附加專長的進修範本，並公布醫師統計；各邦公會掌握醫師的資格資料",
+   "src": [
+    "s1",
+    "s2",
+    "s15"
+   ]
+  },
+  {
+   "name_zh": "聯邦聯合委員會",
+   "name_local": "Gemeinsamer Bundesausschuss (G-BA)",
+   "url": "https://www.g-ba.de/presse/pressemitteilungen/83/",
+   "role": "決定法定健保給付哪些針灸項目與條件",
+   "src": [
+    "s3",
+    "s4"
+   ]
+  },
+  {
+   "name_zh": "法定健保醫師協會",
+   "name_local": "Kassenärztliche Bundesvereinigung (KBV) / Kassenärztliche Vereinigungen",
+   "url": "https://www.kbv.de/documents/infothek/zahlen-und-fakten/qualitaetsbericht/qualitaetsbericht-2024.pdf",
+   "role": "核准特約醫師申報針灸費用，並抽查病歷品質",
+   "src": [
+    "s5",
+    "s6"
+   ]
+  },
+  {
+   "name_zh": "地方衛生局",
+   "name_local": "Gesundheitsamt",
+   "url": "https://www.gesetze-im-internet.de/heilprgdv_1/BJNR002590939.html",
+   "role": "審查自然療法執業者申請人的知識與能力",
+   "src": [
+    "s8"
+   ]
+  }
+ ],
+ "sections": {
+  "legal": [
+   {
+    "text": "自然療法執業者法規定，不是醫師的人要以治病為業，必須先取得許可；無許可執業可處一年以下徒刑或罰金。",
+    "as_of": "2016-12-23",
+    "src": [
+     "s7"
+    ]
+   },
+   {
+    "text": "法律對「從事醫療」的定義很廣，凡是以此為業，去判斷、治療或緩解人的疾病與身體不適都算。這項許可是通用的，不是專為中醫設計。",
+    "as_of": "2016-12-23",
+    "src": [
+     "s7"
+    ]
+   },
+   {
+    "text": "取得自然療法許可的人不能以巡迴方式看診。",
+    "as_of": "2016-12-23",
+    "src": [
+     "s7"
+    ]
+   },
+   {
+    "text": "藥學專業刊物說明，中藥材經藥局加工調配後屬於藥品，藥局必須先做辨識檢驗。這篇文章是2008年的，現行規定請以主管機關為準。",
+    "as_of": "2008-08",
+    "src": [
+     "s9"
+    ]
+   }
+  ],
+  "qualification": [
+   {
+    "text": "醫師要取得針灸附加專長，必須先有直接照護病人領域的專科資格，再完成200小時針灸課程。這是聯邦醫師公會的範本，實際規定以各邦為準。",
+    "as_of": "2026-03",
+    "src": [
+     "s2"
+    ]
+   },
+   {
+    "text": "特約醫師要替健保病人做針灸，除了針灸附加專長，還要有身心醫學基礎照護與80小時疼痛治療課程的證明。",
+    "as_of": "2018-07",
+    "src": [
+     "s6"
+    ]
+   },
+   {
+    "text": "申請自然療法許可的人要年滿25歲、至少完成國民教育，並由衛生局依指引審查知識與能力，確認不會危害民眾健康。",
+    "as_of": "",
+    "src": [
+     "s8"
+    ]
+   }
+  ],
+  "insurance": [
+   {
+    "text": "法定健保給付兩種情況的針灸：持續至少6個月的慢性腰椎疼痛，以及持續至少6個月、由退化性關節炎引起的膝關節疼痛。",
+    "as_of": "2018-07",
+    "src": [
+     "s6",
+     "s4"
+    ]
+   },
+   {
+    "text": "2006年的決定寫明，每個療程最多10次、須在6週內完成；有正當理由的例外情況可到15次、12週內。只有特約醫師可以執行與申報。",
+    "as_of": "2006-04-18",
+    "src": [
+     "s4"
+    ]
+   },
+   {
+    "text": "聯邦聯合委員會當時沒有把緊縮型頭痛與偏頭痛列入給付。",
+    "as_of": "2006-04-18",
+    "src": [
+     "s3"
+    ]
+   }
+  ],
+  "history": [
+   {
+    "year": "1939",
+    "text": "自然療法執業者法公布，非醫師治病須有許可；這部法律經過修正，至今仍在使用。",
+    "src": [
+     "s7"
+    ]
+   },
+   {
+    "year": "2000",
+    "text": "10月16日，當時的醫師與健保聯邦委員會決定，針灸只能在頭痛、腰痛與關節炎疼痛三項的示範計畫中由健保支付。",
+    "src": [
+     "s10",
+     "s11"
+    ]
+   },
+   {
+    "year": "2006",
+    "text": "4月18日，聯邦聯合委員會決定把慢性腰痛與膝痛的針灸納入法定健保。",
+    "src": [
+     "s3",
+     "s4"
+    ]
+   },
+   {
+    "year": "2007",
+    "text": "1月1日起，新規定生效。",
+    "src": [
+     "s10"
+    ]
+   },
+   {
+    "year": "2007",
+    "text": "12月，醫師補足資格的過渡期延長到2008年6月30日。",
+    "src": [
+     "s12"
+    ]
+   },
+   {
+    "year": "2016",
+    "text": "12月，自然療法執業者法做了目前最近的一次修正。",
+    "src": [
+     "s7"
+    ]
+   },
+   {
+    "year": "2024",
+    "text": "聯邦衛生部委託的自然療法執業者實證調查完成，探討其訓練、執業與病人安全。",
+    "src": [
+     "s13"
+    ]
+   }
+  ],
+  "clinics": [
+   {
+    "text": "針灸主要在醫師診所、醫院和自然療法執業者的診所進行，沒有「中醫診所」這種法定類別。",
+    "as_of": "2025-12-31",
+    "src": [
+     "s1",
+     "s7"
+    ]
+   },
+   {
+    "text": "2025年底，具針灸附加專長且仍在執業的醫師有12,432人，其中10,484人在門診服務（含8,524名自行開業者），1,128人在住院部門。",
+    "as_of": "2025-12-31",
+    "src": [
+     "s1"
+    ]
+   },
+   {
+    "text": "2024年底有7,467名醫師獲准向法定健保申報針灸，比2023年底的7,776名少。",
+    "as_of": "2024-12-31",
+    "src": [
+     "s5",
+     "s18"
+    ]
+   },
+   {
+    "text": "一份自然療法執業者團體整理的聯邦衛生部調查摘要指出，2017到2022年平均約有45,945家自然療法診所；受訪者中46%使用針灸，但摘要也提醒這一題的調查方法不夠精確。這不等於針灸診所數。",
+    "as_of": "2022",
+    "src": [
+     "s14"
+    ]
+   }
+  ]
+ },
+ "numbers": [
+  {
+   "key": "acupuncturists",
+   "label_zh": "具針灸附加專長的執業醫師",
+   "value": 12432,
+   "unit": "人",
+   "as_of": "2025-12-31",
+   "src": [
+    "s1"
+   ],
+   "note": "全體登記15,783人，扣除未從事醫療工作者3,351人；不含自然療法執業者"
+  },
+  {
+   "key": "acupuncturists",
+   "label_zh": "具針灸附加專長的醫師（含未執業）",
+   "value": 15783,
+   "unit": "人",
+   "as_of": "2025-12-31",
+   "src": [
+    "s1"
+   ],
+   "note": "包含退休等未從事醫療工作的醫師"
+  },
+  {
+   "key": "other",
+   "label_zh": "獲准向法定健保申報針灸的醫師",
+   "value": 7467,
+   "unit": "人",
+   "as_of": "2024-12-31",
+   "src": [
+    "s5"
+   ],
+   "note": "與上列醫師人數重疊，不可相加"
+  },
+  {
+   "key": "practitioners",
+   "label_zh": "持自然療法執業許可者（平均）",
+   "value": 63393,
+   "unit": "人",
+   "as_of": "2017 至 2022 年平均",
+   "src": [
+    "s14"
+   ],
+   "note": "所有自然療法執業者，不只針灸或中醫；數字取自執業者團體整理的摘要，沒有對到官方報告全文"
+  }
+ ],
+ "check_licence": {
+  "name_zh": "聯邦醫師公會：找醫師",
+  "url": "https://www.bundesaerztekammer.de/service/arztsuche/",
+  "how": "先選所在的邦，再連到該邦醫師公會或健保醫師協會的查詢服務，可確認醫師資格；有些邦只提供電話詢問。自然療法執業者不在這個系統內。",
+  "src": [
+   "s15"
+  ]
+ },
+ "clinic_data": {
+  "availability": "lookup_only",
+  "text": "沒有全國性的中醫或針灸診所清單。醫師要到各邦的查詢網站逐一查找；自然療法執業者的許可由地方機關核發，沒有找到全國公開名冊。也沒有找到可下載的開放資料。",
+  "url": "https://www.bundesaerztekammer.de/service/arztsuche/",
+  "src": [
+   "s15",
+   "s8"
+  ]
+ },
+ "sources": [
+  {
+   "id": "s1",
+   "title": "Ärztestatistik zum 31.12.2025, Tabelle 11",
+   "publisher": "Bundesärztekammer",
+   "url": "https://www.bundesaerztekammer.de/fileadmin/user_upload/BAEK/Ueber_uns/Statistik/AErztestatistik_2025.pdf",
+   "type": "official",
+   "data_date": "2025-12-31"
+  },
+  {
+   "id": "s2",
+   "title": "Muster-Kursbuch Akupunktur gem. MWBO 2018",
+   "publisher": "Bundesärztekammer",
+   "url": "https://www.bundesaerztekammer.de/fileadmin/user_upload/BAEK/Themen/Aus-Fort-Weiterbildung/Weiterbildung/Kursbuecher/2018/20260312_13_MKB_Akupunktur_AEnd_gem._MWBO_2018_.pdf",
+   "type": "official",
+   "data_date": "2026-03-12"
+  },
+  {
+   "id": "s3",
+   "title": "Pressemitteilung Methodenbewertung, 18. April 2006",
+   "publisher": "Gemeinsamer Bundesausschuss",
+   "url": "https://www.g-ba.de/presse/pressemitteilungen/83/",
+   "type": "official",
+   "data_date": "2006-04-18"
+  },
+  {
+   "id": "s4",
+   "title": "Beschluss zur Akupunktur vom 18.04.2006",
+   "publisher": "Gemeinsamer Bundesausschuss",
+   "url": "https://www.g-ba.de/downloads/39-261-295/2006-04-18-RMvV-Akupunktur-Beschluss_WZ.pdf",
+   "type": "law",
+   "data_date": "2006-04-18"
+  },
+  {
+   "id": "s5",
+   "title": "Qualitätsbericht 2024",
+   "publisher": "Kassenärztliche Bundesvereinigung",
+   "url": "https://www.kbv.de/documents/infothek/zahlen-und-fakten/qualitaetsbericht/qualitaetsbericht-2024.pdf",
+   "type": "official",
+   "data_date": "2024-12-31"
+  },
+  {
+   "id": "s6",
+   "title": "Qualitätssicherungsvereinbarung Akupunktur",
+   "publisher": "Kassenärztliche Vereinigung Sachsen（轉載全國協議）",
+   "url": "https://kvsachsen.de/fileadmin/KV-Sachsen_Website/01_Praxen/Qualit%C3%A4t/Genehmigungspflichtige_Leistungen/Akkupunktur/180703_QS-Vereinbarung_Akupunktur.pdf",
+   "type": "official",
+   "data_date": "2018-07-03"
+  },
+  {
+   "id": "s7",
+   "title": "Gesetz über die berufsmäßige Ausübung der Heilkunde ohne Bestallung (Heilpraktikergesetz)",
+   "publisher": "Bundesministerium der Justiz / Bundesamt für Justiz",
+   "url": "https://www.gesetze-im-internet.de/heilprg/BJNR002510939.html",
+   "type": "law",
+   "data_date": "2016-12-23"
+  },
+  {
+   "id": "s8",
+   "title": "Erste Durchführungsverordnung zum Heilpraktikergesetz",
+   "publisher": "Bundesministerium der Justiz / Bundesamt für Justiz",
+   "url": "https://www.gesetze-im-internet.de/heilprgdv_1/BJNR002590939.html",
+   "type": "law",
+   "data_date": ""
+  },
+  {
+   "id": "s9",
+   "title": "Fernöstliches aus der Apotheke",
+   "publisher": "Pharmazeutische Zeitung",
+   "url": "https://www.pharmazeutische-zeitung.de/ausgabe-322008/fernoestliches-aus-der-apotheke/",
+   "type": "other",
+   "data_date": "2008-08"
+  },
+  {
+   "id": "s10",
+   "title": "Abschlussbericht Akupunktur, 27.09.2007",
+   "publisher": "Gemeinsamer Bundesausschuss",
+   "url": "https://www.g-ba.de/downloads/40-268-487/2007-09-27-Abschluss-Akupunktur.pdf",
+   "type": "official",
+   "data_date": "2007-09-27"
+  },
+  {
+   "id": "s11",
+   "title": "Beschluss BUB-Richtlinien Akupunktur, 16. Oktober 2000",
+   "publisher": "Bundesausschuss der Ärzte und Krankenkassen / G-BA",
+   "url": "https://www.g-ba.de/downloads/39-261-180/2000-10-16-BUB-Akupunktur.pdf",
+   "type": "law",
+   "data_date": "2000-10-16"
+  },
+  {
+   "id": "s12",
+   "title": "Übergangsregelung für Akupunktur-Qualifikation verlängert",
+   "publisher": "Gemeinsamer Bundesausschuss",
+   "url": "https://www.g-ba.de/presse/pressemitteilungen/214",
+   "type": "official",
+   "data_date": "2007-12-21"
+  },
+  {
+   "id": "s13",
+   "title": "Empirisches Gutachten zum Heilpraktikerwesen",
+   "publisher": "Bundesministerium für Gesundheit",
+   "url": "https://www.bundesgesundheitsministerium.de/service/publikationen/details/empirisches-gutachten-zum-heilpraktikerwesen",
+   "type": "official",
+   "data_date": "2024-11"
+  },
+  {
+   "id": "s14",
+   "title": "66 Kernaussagen mit Einleitung（自然療法執業者團體對官方調查的摘要）",
+   "publisher": "Freie Heilpraktiker e.V.",
+   "url": "https://freieheilpraktiker.com/images/Aktuelle_Berufspolitik/BMG-Gutachten/Empirisches/66_Kernaussagen_mit_Einleitung.pdf",
+   "type": "other",
+   "data_date": "2026-02-05"
+  },
+  {
+   "id": "s15",
+   "title": "Arztsuche",
+   "publisher": "Bundesärztekammer",
+   "url": "https://www.bundesaerztekammer.de/service/arztsuche/",
+   "type": "official",
+   "data_date": ""
+  },
+  {
+   "id": "s18",
+   "title": "Qualitätsbericht 2023",
+   "publisher": "Kassenärztliche Bundesvereinigung",
+   "url": "https://www.kbv.de/documents/infothek/zahlen-und-fakten/qualitaetsbericht/qualitaetsbericht-2023.pdf",
+   "type": "official",
+   "data_date": "2023-12-31"
+  }
+ ],
+ "primary": [
+  "具針灸附加專長的執業醫師"
+ ],
+ "cover": {
+  "level": "narrow",
+  "text": "法定健保給付慢性腰痛和膝關節炎疼痛的針灸，限特約醫師"
+ },
+ "missing": [
+  "自然療法執業者人數，官方報告引用約4.7萬，執業者團體的摘要寫約6.3萬。",
+  "診所總數：德國沒有「中醫診所」這個類別。",
+  "中藥材的現行規定只找到2008年的藥學刊物。"
+ ]
+}

@@ -1,0 +1,380 @@
+{
+ "id": "ch",
+ "name_zh": "瑞士",
+ "name_en": "Switzerland",
+ "local_term": "Naturheilpraktiker/in mit eidgenössischem Diplom, Fachrichtung TCM（聯邦文憑自然療法師，中醫專業）；醫師則持 Fähigkeitsausweis Akupunktur – Chinesische Arzneitherapie – TCM",
+ "status": "subnational",
+ "status_note": "聯邦有全國性的中醫專業文憑，但能不能執業、要不要執照由各邦決定；醫師另走醫師進修資格。",
+ "summary": "瑞士有兩條路。醫師進修後做的針灸與中藥治療，屬於全民必保的基本醫療保險給付。非醫師可以考聯邦文憑，成為中醫專業的自然療法師，執業規定各邦不同，費用則多靠自選的附加保險。",
+ "regulator": [
+  {
+   "name_zh": "聯邦公共衛生署",
+   "name_local": "Bundesamt für Gesundheit (BAG)",
+   "url": "https://www.bag.admin.ch/de/arztliche-komplementaermedizin",
+   "role": "管理基本醫療保險給付的輔助醫學項目，以及醫師登記系統",
+   "src": [
+    "s1",
+    "s2"
+   ]
+  },
+  {
+   "name_zh": "瑞士醫學進修協會",
+   "name_local": "Schweizerisches Institut für ärztliche Weiter- und Fortbildung (SIWF)",
+   "url": "https://www.siwf.ch/files/pdf19/fa_akupunktur_d.pdf",
+   "role": "訂定醫師的針灸與中醫進修資格",
+   "src": [
+    "s3"
+   ]
+  },
+  {
+   "name_zh": "各邦衛生主管機關（例如蘇黎世邦衛生局）",
+   "name_local": "Kantonale Gesundheitsbehörden",
+   "url": "https://www.zh.ch/content/dam/zhweb/bilder-dokumente/themen/gesundheit/gesundheitsberufe/merkblaetter_neu/merkblatt_akupunktur_nov_2023.pdf",
+   "role": "核發或管理非醫師的執業許可",
+   "src": [
+    "s5",
+    "s6"
+   ]
+  },
+  {
+   "name_zh": "替代醫學職業組織",
+   "name_local": "Organisation der Arbeitswelt Alternativmedizin Schweiz (OdA AM)",
+   "url": "https://nhk.tocco.ch/campus/Schulinformationen/Allgemeine-Informationen/OdA-AM/QSK-NO-Wegleitung-AM-150428_DE.pdf",
+   "role": "負責聯邦自然療法師高等專業考試",
+   "src": [
+    "s7"
+   ]
+  },
+  {
+   "name_zh": "瑞士藥品管理局",
+   "name_local": "Swissmedic",
+   "url": "https://www.swissmedic.ch/de/market-access/complementary-herbal-medicines/asiatische-arzneimittel",
+   "role": "管理亞洲傳統藥品（包括中藥）的上市",
+   "src": [
+    "s8",
+    "s9"
+   ]
+  }
+ ],
+ "sections": {
+  "legal": [
+   {
+    "text": "執業規定由各邦訂定。蘇黎世邦要求，自行負專業責任並收費做針灸的人，必須取得邦衛生局的執業許可。",
+    "as_of": "2023-11",
+    "src": [
+     "s5"
+    ]
+   },
+   {
+    "text": "格勞賓登邦要求以中醫執業的自然療法師提出聯邦中醫文憑，民間登記機構的登錄或協會考試不再是核准條件。",
+    "as_of": "",
+    "src": [
+     "s6"
+    ]
+   },
+   {
+    "text": "亞洲傳統藥品屬於輔助醫學藥品，可走簡化核准；不標示適應症的產品，符合規定時可用通報方式取得許可。",
+    "as_of": "",
+    "src": [
+     "s8",
+     "s9"
+    ]
+   }
+  ],
+  "qualification": [
+   {
+    "text": "醫師要取得針灸與中醫資格，須先有專科醫師頭銜，再完成360小時進修並通過四個單元考試。資格效期3年，換證前要累積至少24個進修學分。",
+    "as_of": "2017-06-23",
+    "src": [
+     "s3"
+    ]
+   },
+   {
+    "text": "非醫師可參加聯邦自然療法師高等專業考試。中醫是四個專業之一，底下分為針灸與推拿、中藥治療兩個重點。",
+    "as_of": "2015-04-28",
+    "src": [
+     "s7"
+    ]
+   },
+   {
+    "text": "考生要先完成各單元、取得職業組織證書，並提出在導師指導下執業的證明，才能參加最後考試。",
+    "as_of": "2015-04-28",
+    "src": [
+     "s7"
+    ]
+   },
+   {
+    "text": "在蘇黎世邦，持外國文憑的針灸師須提出瑞士紅十字會的認可證明。",
+    "as_of": "2023-11",
+    "src": [
+     "s5"
+    ]
+   }
+  ],
+  "insurance": [
+   {
+    "text": "基本醫療保險給付針灸與中藥治療，但必須由具專科頭銜並完成相關進修的醫師提供。",
+    "as_of": "2026-04",
+    "src": [
+     "s1"
+    ]
+   },
+   {
+    "text": "非醫師治療師的服務不在基本保險內，要看個人是否另買附加保險。",
+    "as_of": "2026-04",
+    "src": [
+     "s1"
+    ]
+   },
+   {
+    "text": "給付清單顯示，針灸與中醫藥物治療最近一次生效日期都是2017年8月1日。",
+    "as_of": "2025-07-01",
+    "src": [
+     "s2"
+    ]
+   },
+   {
+    "text": "民間的經驗醫學登記處（EMR）從1999年起為治療師做品質認證，登錄的人涵蓋各種輔助療法，不只中醫。",
+    "as_of": "2021-11",
+    "src": [
+     "s10",
+     "s11"
+    ]
+   }
+  ],
+  "history": [
+   {
+    "year": "1999",
+    "text": "包括中醫在內的五種醫師輔助療法暫時納入基本醫療保險。",
+    "src": [
+     "s1"
+    ]
+   },
+   {
+    "year": "1999",
+    "text": "6月7日，聯邦最高法院判決，針灸師受過的訓練如果不輸醫師，各邦一概禁止其獨立執業並不合比例。",
+    "src": [
+     "s12"
+    ]
+   },
+   {
+    "year": "2005",
+    "text": "聯邦內政部評估後，決定停止這些療法的給付義務。",
+    "src": [
+     "s1"
+    ]
+   },
+   {
+    "year": "2009",
+    "text": "5月17日，公民投票通過憲法條文，要求重視輔助醫學。",
+    "src": [
+     "s1"
+    ]
+   },
+   {
+    "year": "2012",
+    "text": "中醫藥物治療等項目恢復暫時給付。",
+    "src": [
+     "s1",
+     "s2"
+    ]
+   },
+   {
+    "year": "2015",
+    "text": "4月28日，聯邦自然療法師高等專業考試的考試指引生效，中醫列為專業之一。",
+    "src": [
+     "s7"
+    ]
+   },
+   {
+    "year": "2017",
+    "text": "8月起，由醫師提供的這些療法成為正式給付項目。",
+    "src": [
+     "s1",
+     "s2"
+    ]
+   }
+  ],
+  "clinics": [
+   {
+    "text": "蘇黎世邦的說明指出，現行邦衛生法沒有為「中醫中心」這類針灸機構設立營運許可，執業許可是發給個人的。",
+    "as_of": "2023-11",
+    "src": [
+     "s5"
+    ]
+   },
+   {
+    "text": "在蘇黎世邦，持有針灸執業許可的人要兼做推拿、氣功或中醫食療，不必另外申請頭銜許可。",
+    "as_of": "2023-11",
+    "src": [
+     "s5"
+    ]
+   },
+   {
+    "text": "2025年底，具有針灸、中藥與中醫資格證明的執業醫師有482人。",
+    "as_of": "2025-12-31",
+    "src": [
+     "s4"
+    ]
+   }
+  ]
+ },
+ "numbers": [
+  {
+   "key": "acupuncturists",
+   "label_zh": "具針灸、中藥與中醫資格的執業醫師",
+   "value": 482,
+   "unit": "人",
+   "as_of": "2025-12-31",
+   "src": [
+    "s4"
+   ],
+   "note": "只算醫師；非醫師的針灸師與中醫自然療法師不在內"
+  },
+  {
+   "key": "other",
+   "label_zh": "經驗醫學登記處（EMR）認證的治療師",
+   "value": 24000,
+   "unit": "人",
+   "as_of": "2021-11",
+   "src": [
+    "s11"
+   ],
+   "note": "約數，涵蓋所有輔助療法，不是中醫人數"
+  }
+ ],
+ "check_licence": {
+  "name_zh": "聯邦醫事人員登記系統（MedReg）",
+  "url": "https://www.healthreg-public.admin.ch/medreg/search",
+  "how": "可查在瑞士執業的醫師，會顯示文憑、進修頭銜和各邦核發的執業許可。只含醫師、牙醫師、藥師等，不含非醫師的針灸師；後者要向所在邦的衛生機關查證。",
+  "src": [
+   "s13"
+  ]
+ },
+ "clinic_data": {
+  "availability": "none",
+  "text": "沒有找到全國性的中醫診所清單或可下載資料。醫師可在聯邦登記系統逐筆查詢；非醫師由各邦管理，沒有找到彙整名單。",
+  "url": "https://www.healthreg-public.admin.ch/medreg/search",
+  "src": [
+   "s13",
+   "s5"
+  ]
+ },
+ "sources": [
+  {
+   "id": "s1",
+   "title": "Ärztliche Komplementärmedizin",
+   "publisher": "Bundesamt für Gesundheit",
+   "url": "https://www.bag.admin.ch/de/arztliche-komplementaermedizin",
+   "type": "official",
+   "data_date": "2026-04"
+  },
+  {
+   "id": "s2",
+   "title": "KLV Anhang 1, Stand 1.7.2025",
+   "publisher": "Bundesamt für Gesundheit",
+   "url": "https://www.bag.admin.ch/dam/de/sd-web/1ybhiBuS162K/KLV_Anhang%201_per%201.7.2025_korr.pdf",
+   "type": "law",
+   "data_date": "2025-07-01"
+  },
+  {
+   "id": "s3",
+   "title": "Akupunktur – Chinesische Arzneitherapie – TCM (ASA), Fähigkeitsprogramm vom 1. Juli 2015",
+   "publisher": "SIWF / FMH",
+   "url": "https://www.siwf.ch/files/pdf19/fa_akupunktur_d.pdf",
+   "type": "official",
+   "data_date": "2017-06-23"
+  },
+  {
+   "id": "s4",
+   "title": "Berufstätige Ärzteschaft: Schwerpunkte und Ausweise; 2025",
+   "publisher": "FMH",
+   "url": "https://www.fmh.ch/files/pdf33/8-v2.pdf",
+   "type": "official",
+   "data_date": "2025-12-31"
+  },
+  {
+   "id": "s5",
+   "title": "Merkblatt Akupunktur, November 2023",
+   "publisher": "Kanton Zürich, Amt für Gesundheit",
+   "url": "https://www.zh.ch/content/dam/zhweb/bilder-dokumente/themen/gesundheit/gesundheitsberufe/merkblaetter_neu/merkblatt_akupunktur_nov_2023.pdf",
+   "type": "official",
+   "data_date": "2023-11"
+  },
+  {
+   "id": "s6",
+   "title": "FAQ Gesundheitspersonen",
+   "publisher": "Kanton Graubünden, Gesundheitsamt",
+   "url": "https://www.gr.ch/DE/institutionen/verwaltung/djsg/ga/aufsichtbewilligungen/Gesundheitsgesetz/FAQ%20Gesundheitspersonen_dt.pdf",
+   "type": "official",
+   "data_date": ""
+  },
+  {
+   "id": "s7",
+   "title": "Wegleitung zur Prüfungsordnung über die Höhere Fachprüfung für Naturheilpraktikerin und Naturheilpraktiker",
+   "publisher": "OdA AM（由學校網站提供）",
+   "url": "https://nhk.tocco.ch/campus/Schulinformationen/Allgemeine-Informationen/OdA-AM/QSK-NO-Wegleitung-AM-150428_DE.pdf",
+   "type": "other",
+   "data_date": "2015-04-28"
+  },
+  {
+   "id": "s8",
+   "title": "Asiatische Arzneimittel",
+   "publisher": "Swissmedic",
+   "url": "https://www.swissmedic.ch/de/market-access/complementary-herbal-medicines/asiatische-arzneimittel",
+   "type": "official",
+   "data_date": ""
+  },
+  {
+   "id": "s9",
+   "title": "Zulassung ohne Indikation aufgrund einer Meldung (Meldeverfahren)",
+   "publisher": "Swissmedic",
+   "url": "https://www.swissmedic.ch/de/market-access/complementary-herbal-medicines/asiatische-arzneimittel/zulassung-ohne-indikation-aufgrund-einer-meldung-meldeverfahren",
+   "type": "official",
+   "data_date": ""
+  },
+  {
+   "id": "s10",
+   "title": "EMR ErfahrungsMedizinisches Register（醫學登記清單）",
+   "publisher": "FMH",
+   "url": "https://register-schweiz.fmh.ch/medizinische-register/173/download",
+   "type": "other",
+   "data_date": ""
+  },
+  {
+   "id": "s11",
+   "title": "EMR KAM-Barometer",
+   "publisher": "ErfahrungsMedizinisches Register",
+   "url": "https://emr.ch/dl/misc/emr_kam-barometer.pdf",
+   "type": "other",
+   "data_date": "2021-11-25"
+  },
+  {
+   "id": "s12",
+   "title": "BGE 125 I 335",
+   "publisher": "Bundesgericht（伯恩大學判決資料庫）",
+   "url": "https://www.servat.unibe.ch/Dfr/bge/c1125335.html",
+   "type": "law",
+   "data_date": "1999-06-07"
+  },
+  {
+   "id": "s13",
+   "title": "Medizinalberuferegister MedReg",
+   "publisher": "Bundesamt für Gesundheit",
+   "url": "https://www.bag.admin.ch/de/medizinalberuferegister-medreg",
+   "type": "official",
+   "data_date": ""
+  }
+ ],
+ "primary": [
+  "具針灸、中藥與中醫資格的執業醫師"
+ ],
+ "cover": {
+  "level": "partial",
+  "text": "基本保險給付合格醫師的針灸與中藥；非醫師多靠附加保險"
+ },
+ "missing": [
+  "非醫師中醫治療師的人數。",
+  "只核對了蘇黎世與格勞賓登兩個邦的規定。"
+ ]
+}

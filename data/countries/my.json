@@ -1,0 +1,428 @@
+{
+ "id": "my",
+ "name_zh": "馬來西亞",
+ "name_en": "Malaysia",
+ "local_term": "傳統華人醫藥執業者（Traditional Chinese Medicine practitioner）；馬來文 Perubatan Tradisional Cina",
+ "status": "statutory",
+ "status_note": "《2016年傳統與輔助醫學法令》（第775號法令）把中醫列為七個認可領域之一，執業者必須註冊，適用於全國。",
+ "summary": "馬來西亞把中醫、馬來傳統醫學、印度傳統醫學等七個領域放在同一部法律下管理。過渡期在2025年2月底結束，之後沒有註冊就執業可以被檢控。衛生部有15間公立醫院設傳統與輔助醫學服務，私人中醫診所則由病人自費，政府正在研擬規管診所處所的新法。",
+ "regulator": [
+  {
+   "name_zh": "傳統與輔助醫學理事會",
+   "name_local": "Traditional and Complementary Medicine Council / Majlis Perubatan Tradisional dan Komplementari",
+   "url": "https://hq.moh.gov.my/tcm/en/index.php/membership-tcmcouncil",
+   "role": "審核執業者註冊、發出執業證書並處理紀律事務，由衛生總監擔任主席",
+   "src": [
+    "s9",
+    "s11",
+    "s3"
+   ]
+  },
+  {
+   "name_zh": "衛生部傳統與輔助醫學司",
+   "name_local": "Traditional and Complementary Medicine Division, Ministry of Health",
+   "url": "https://hq.moh.gov.my/tcm/en/",
+   "role": "制定政策、管理公立醫院的相關服務與執法",
+   "src": [
+    "s1",
+    "s6"
+   ]
+  }
+ ],
+ "sections": {
+  "legal": [
+   {
+    "text": "第775號法令在2016年公布，分三階段生效：2016年8月1日、2021年3月1日，以及2024年8月1日的執法條文。",
+    "as_of": "2024-08-01",
+    "src": [
+     "s1",
+     "s3"
+    ]
+   },
+   {
+    "text": "法令下有七個認可領域，中醫是其中之一，其他包括馬來傳統醫學、印度傳統醫學、順勢療法、脊骨神經醫學、整骨和伊斯蘭醫療。",
+    "as_of": "2017-08-01",
+    "src": [
+     "s2"
+    ]
+   },
+   {
+    "text": "過渡期到2025年2月28日為止。從2025年3月1日起，仍未註冊的執業者屬於違法，可以被採取法律行動。",
+    "as_of": "2025-03-01",
+    "src": [
+     "s3",
+     "s6"
+    ]
+   },
+   {
+    "text": "據衛生部官員向媒體說明，無註冊執業初犯最高罰3萬令吉或監禁兩年，或兩者並罰；再犯最高罰5萬令吉或監禁三年。",
+    "as_of": "2025-02-28",
+    "src": [
+     "s14"
+    ]
+   },
+   {
+    "text": "已註冊的人也要持有效的執業證書才能執業，證書過期仍執業會受紀律處分。",
+    "as_of": "2025",
+    "src": [
+     "s3"
+    ]
+   }
+  ],
+  "qualification": [
+   {
+    "text": "中醫的註冊範圍再分為中藥、針灸與艾灸、中式拔罐和推拿。",
+    "as_of": "",
+    "src": [
+     "s8"
+    ]
+   },
+   {
+    "text": "註冊以認可學歷為準，研究論文列出的中醫學歷包括中醫學士，以及針灸、艾灸與推拿學士。自2025年9月1日起，申請人必須持有法規附表所列的認可學歷，附表也同時更新。",
+    "as_of": "2025-09-01",
+    "src": [
+     "s5",
+     "s16"
+    ]
+   },
+   {
+    "text": "早年在15所指定本地中醫學院就讀的文憑畢業生，註冊指南視為具備等同學士的資格，但入學時間須在1955年至2009年之間。",
+    "as_of": "",
+    "src": [
+     "s8"
+    ]
+   },
+   {
+    "text": "過渡期內，沒有認可學歷的人可用經驗申請，註冊指南要求至少十年、經核實的中醫執業經驗。",
+    "as_of": "2025-02-28",
+    "src": [
+     "s8",
+     "s19"
+    ]
+   },
+   {
+    "text": "執業證書每年要續領一次，申請須在到期前至少30天提出。",
+    "as_of": "",
+    "src": [
+     "s9"
+    ]
+   }
+  ],
+  "insurance": [
+   {
+    "text": "衛生部醫院提供的傳統與輔助醫學服務有政府補貼；私人機構的服務則由病人自己付費。",
+    "as_of": "2020",
+    "src": [
+     "s16"
+    ]
+   },
+   {
+    "text": "部分衛生部醫院提供針灸、傳統按摩，以及給癌症病人的輔助草藥服務，視為配合主流治療的輔助服務。",
+    "as_of": "2024-12-31",
+    "src": [
+     "s6"
+    ]
+   }
+  ],
+  "history": [
+   {
+    "year": "1955",
+    "text": "全國性的華人醫藥總會創辦中醫學院，是當地早期的中醫教育機構。",
+    "src": [
+     "s17"
+    ]
+   },
+   {
+    "year": "2004",
+    "text": "衛生部在2月設立傳統與輔助醫學司。",
+    "src": [
+     "s1"
+    ]
+   },
+   {
+    "year": "2007",
+    "text": "檳城的 Kepala Batas 醫院成為首間提供傳統與輔助醫學服務的政府醫院。",
+    "src": [
+     "s1"
+    ]
+   },
+   {
+    "year": "2016",
+    "text": "第775號法令公布，8月1日開始分階段生效。",
+    "src": [
+     "s1"
+    ]
+   },
+   {
+    "year": "2017",
+    "text": "中醫等七個認可領域的命令在8月1日生效。",
+    "src": [
+     "s2"
+    ]
+   },
+   {
+    "year": "2021",
+    "text": "法規在3月1日生效，3月15日起接受執業者註冊。",
+    "src": [
+     "s1",
+     "s19"
+    ]
+   },
+   {
+    "year": "2025",
+    "text": "3月1日起全面執法；9月1日起實施修訂後的學歷附表與收費。",
+    "src": [
+     "s3",
+     "s5"
+    ]
+   }
+  ],
+  "clinics": [
+   {
+    "text": "現行法律管的是執業者，沒有專門規管私人中醫處所的法律。衛生部2024年推出設施與服務指南，屬於自願遵守。",
+    "as_of": "2025-11-10",
+    "src": [
+     "s13"
+    ]
+   },
+   {
+    "text": "衛生部在2025年10月29日至11月28日就規管私人傳統與輔助醫學設施諮詢公眾。報導指構想是所有私人處所都要領牌，並符合場地、設備和衛生的最低標準，當時仍在起草前階段。",
+    "as_of": "2025-11-28",
+    "src": [
+     "s12",
+     "s13"
+    ]
+   },
+   {
+    "text": "全國有15間衛生部醫院提供傳統與輔助醫學服務，包括檳城 Kepala Batas 醫院、布城醫院、國家癌症中心和雙溪毛糯醫院。這些單位不全是中醫服務。",
+    "as_of": "2024-12-31",
+    "src": [
+     "s6",
+     "s7"
+    ]
+   }
+  ]
+ },
+ "numbers": [
+  {
+   "key": "other",
+   "label_zh": "已註冊的傳統與輔助醫學執業者（七個領域合計）",
+   "value": 17000,
+   "unit": "人",
+   "as_of": "2026-01-08",
+   "src": [
+    "s15"
+   ],
+   "note": "原文為「超過17,000」，不是中醫單獨的人數，由衛生部官員在活動中說明"
+  },
+  {
+   "key": "other",
+   "label_zh": "已註冊的本地傳統與輔助醫學執業者（七個領域合計）",
+   "value": 13915,
+   "unit": "人",
+   "as_of": "2024-12-31",
+   "src": [
+    "s6"
+   ],
+   "note": "2021年3月15日起的累計核准數，另有外籍152人；不是中醫單獨的人數"
+  },
+  {
+   "key": "hospitals",
+   "label_zh": "提供傳統與輔助醫學服務的衛生部醫院",
+   "value": 15,
+   "unit": "間",
+   "as_of": "2024-12-31",
+   "src": [
+    "s6",
+    "s7"
+   ],
+   "note": "服務內容因醫院而異，不全是中醫"
+  },
+  {
+   "key": "visits",
+   "label_zh": "在衛生部醫院接受傳統與輔助醫學服務的病人",
+   "value": 60634,
+   "unit": "人",
+   "as_of": "2024",
+   "src": [
+    "s6"
+   ],
+   "note": "2023年為52,366；所有領域合計，不只中醫"
+  }
+ ],
+ "check_licence": {
+  "name_zh": "傳統與輔助醫學執業者註冊狀態查詢",
+  "url": "https://tcmonline.moh.gov.my/eStatus/pengamalInfo",
+  "how": "從傳統與輔助醫學司的「註冊執業者資訊」頁進入線上系統，核對對方是否已註冊，以及是否持有效執業證書（RPPC）或臨時執業證書（TPC）。輸入欄位沒有核實。",
+  "src": [
+   "s10"
+  ]
+ },
+ "clinic_data": {
+  "availability": "lookup_only",
+  "text": "沒有找到官方的中醫診所名單或總數，只有執業者註冊狀態的線上查詢。要索取登記冊的紀錄，須向理事會申請，每名執業者收費10令吉。",
+  "url": "https://hq.moh.gov.my/tcm/en/index.php/info-pengamal-berdaftar",
+  "src": [
+   "s10",
+   "s18"
+  ]
+ },
+ "sources": [
+  {
+   "id": "s1",
+   "title": "Background",
+   "publisher": "馬來西亞衛生部傳統與輔助醫學司",
+   "url": "https://hq.moh.gov.my/tcm/en/index.php/profil/background",
+   "type": "official",
+   "data_date": "2022"
+  },
+  {
+   "id": "s2",
+   "title": "Recognized Practice Areas",
+   "publisher": "馬來西亞衛生部傳統與輔助醫學司",
+   "url": "https://hq.moh.gov.my/tcm/en/index.php/akta-pt-k-2016/recognizedpracticeareas",
+   "type": "official",
+   "data_date": "2017-08-01"
+  },
+  {
+   "id": "s3",
+   "title": "Enforcement FAQ",
+   "publisher": "馬來西亞衛生部傳統與輔助醫學司",
+   "url": "https://hq.moh.gov.my/tcm/en/index.php/enforcement-faq",
+   "type": "official",
+   "data_date": "2025"
+  },
+  {
+   "id": "s5",
+   "title": "Traditional and Complementary Medicine (Amendment) Regulations 2025, P.U. (A) 324",
+   "publisher": "馬來西亞衛生部傳統與輔助醫學司／聯邦政府憲報",
+   "url": "https://hq.moh.gov.my/tcm/en/index.php/policy/sct-tcm-2016/tcm-regulation-amendment-2025",
+   "type": "law",
+   "data_date": "2025-09-01"
+  },
+  {
+   "id": "s6",
+   "title": "Annual Report 2024",
+   "publisher": "馬來西亞衛生部傳統與輔助醫學司",
+   "url": "https://hq.moh.gov.my/tcm/en/index.php/annual-report2024",
+   "type": "official",
+   "data_date": "2024-12-31"
+  },
+  {
+   "id": "s7",
+   "title": "Annual Report 2023",
+   "publisher": "馬來西亞衛生部傳統與輔助醫學司",
+   "url": "https://hq.moh.gov.my/tcm/en/index.php/annual-report2023",
+   "type": "official",
+   "data_date": "2023-12-31"
+  },
+  {
+   "id": "s8",
+   "title": "Garis Panduan Pendaftaran Pengamal: Perubatan Tradisional Cina（中醫執業者註冊指南）",
+   "publisher": "馬來西亞衛生部傳統與輔助醫學司",
+   "url": "https://hq.moh.gov.my/tcm/ms/index.php/gp-ptc",
+   "type": "official",
+   "data_date": ""
+  },
+  {
+   "id": "s9",
+   "title": "Registration guideline: local practitioners",
+   "publisher": "馬來西亞衛生部傳統與輔助醫學司",
+   "url": "https://hq.moh.gov.my/tcm/en/index.php/registration/rg-local",
+   "type": "official",
+   "data_date": ""
+  },
+  {
+   "id": "s10",
+   "title": "Information: registered practitioners",
+   "publisher": "馬來西亞衛生部傳統與輔助醫學司",
+   "url": "https://hq.moh.gov.my/tcm/en/index.php/info-pengamal-berdaftar",
+   "type": "official",
+   "data_date": ""
+  },
+  {
+   "id": "s11",
+   "title": "Membership of the T&CM Council (1 August 2025 to 31 July 2027)",
+   "publisher": "馬來西亞衛生部傳統與輔助醫學司",
+   "url": "https://hq.moh.gov.my/tcm/en/index.php/membership-tcmcouncil",
+   "type": "official",
+   "data_date": "2025-08-01"
+  },
+  {
+   "id": "s12",
+   "title": "Public consultation on the proposed regulation of private T&CM healthcare facilities and services",
+   "publisher": "馬來西亞衛生部傳統與輔助醫學司",
+   "url": "https://hq.moh.gov.my/tcm/en/index.php/public-consultation-on-the-proposed-regulation-of-private-traditional-and-complementary-medicine-healthcare-facilities-and-services",
+   "type": "official",
+   "data_date": "2025-10-29"
+  },
+  {
+   "id": "s13",
+   "title": "Bill to regulate private TCM facilities",
+   "publisher": "The Star",
+   "url": "https://www.thestar.com.my/news/nation/2025/11/10/bill-to-regulate-private-tcm-facilities",
+   "type": "other",
+   "data_date": "2025-11-10"
+  },
+  {
+   "id": "s14",
+   "title": "Unregistered traditional medicine practitioners to face fines, jail from tomorrow, says MOH",
+   "publisher": "Malay Mail",
+   "url": "https://www.malaymail.com/news/malaysia/2025/02/28/unregistered-traditional-medicine-practitioners-to-face-fines-jail-from-tomorrow-says-moh/168277",
+   "type": "other",
+   "data_date": "2025-02-28"
+  },
+  {
+   "id": "s15",
+   "title": "T&CM engagement programme, 8 January 2026",
+   "publisher": "BERNAMA",
+   "url": "https://www.bernama.com/tv/news.php?id=2510427",
+   "type": "other",
+   "data_date": "2026-01-08"
+  },
+  {
+   "id": "s16",
+   "title": "PMC8788105（BMC Health Services Research 2022，馬來西亞傳統與輔助醫學研究論文）",
+   "publisher": "PubMed Central",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8788105",
+   "type": "academic",
+   "data_date": "2020"
+  },
+  {
+   "id": "s17",
+   "title": "The Current Studies of Education for Traditional and Complementary Medicine in Malaysia",
+   "publisher": "PubMed Central",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5871307",
+   "type": "academic",
+   "data_date": ""
+  },
+  {
+   "id": "s18",
+   "title": "Guide for inspection or making of a copy or extraction of an entry from the register",
+   "publisher": "馬來西亞衛生部傳統與輔助醫學司",
+   "url": "https://hq.moh.gov.my/tcm/en/index.php/guideline/extraction-register",
+   "type": "official",
+   "data_date": ""
+  },
+  {
+   "id": "s19",
+   "title": "FAQ: Registration",
+   "publisher": "馬來西亞衛生部傳統與輔助醫學司",
+   "url": "https://hq.moh.gov.my/tcm/en/index.php/faqregistration",
+   "type": "official",
+   "data_date": ""
+  }
+ ],
+ "primary": [
+  "已註冊的本地傳統與輔助醫學執業者（七個領域合計）"
+ ],
+ "cover": {
+  "level": "partial",
+  "text": "15間公立醫院的傳統與輔助醫學服務有補貼，私人診所自費"
+ },
+ "missing": [
+  "中醫執業者的單獨人數：官方只找到七個領域的合計。",
+  "罰則來自媒體引述衛生部官員，沒有讀到法令原文。",
+  "私人中醫診所總數。"
+ ]
+}

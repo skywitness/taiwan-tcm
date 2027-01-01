@@ -1,0 +1,497 @@
+{
+ "id": "ca",
+ "name_zh": "加拿大",
+ "name_en": "Canada",
+ "local_term": "安大略省稱 Traditional Chinese Medicine Practitioner（R.TCMP，中醫師）與 Acupuncturist（R.Ac，針灸師）；亞伯達省稱 Acupuncturist（針灸師）",
+ "status": "subnational",
+ "status_note": "由各省自行立法並設立管理機構，沒有全國性的中醫執照。",
+ "summary": "加拿大沒有全國性的中醫執照，由各省自己管理。卑詩、安大略、亞伯達、魁北克、紐芬蘭與拉布拉多五省有法定主管機構，各省管理的職稱和範圍不同，有的只管針灸。",
+ "regulator": [
+  {
+   "name_zh": "卑詩省輔助醫療專業人員管理局",
+   "name_local": "College of Complementary Health Professionals of British Columbia (CCHPBC)",
+   "url": "https://cchpbc.ca/",
+   "role": "管理卑詩省中醫師、針灸師和其他專業的執照",
+   "src": [
+    "s1",
+    "s2"
+   ]
+  },
+  {
+   "name_zh": "安大略省中醫師及針灸師管理局",
+   "name_local": "College of Traditional Chinese Medicine Practitioners and Acupuncturists of Ontario (CTCMPAO)",
+   "url": "https://www.ctcmpao.on.ca/",
+   "role": "管理安大略省中醫師和針灸師的註冊",
+   "src": [
+    "s3",
+    "s4"
+   ]
+  },
+  {
+   "name_zh": "亞伯達省針灸師管理局",
+   "name_local": "College of Acupuncturists of Alberta (CAA)",
+   "url": "https://www.acupuncturealberta.ca/",
+   "role": "管理亞伯達省針灸師的註冊和考試",
+   "src": [
+    "s5",
+    "s6"
+   ]
+  },
+  {
+   "name_zh": "紐芬蘭與拉布拉多省中醫師及針灸師管理局",
+   "name_local": "College of Traditional Chinese Medicine Practitioners and Acupuncturists of Newfoundland and Labrador (CTCMPANL)",
+   "url": "",
+   "role": "辦理該省針灸師註冊",
+   "src": [
+    "s7"
+   ]
+  },
+  {
+   "name_zh": "魁北克針灸師公會",
+   "name_local": "Ordre des acupuncteurs du Québec (OAQ)",
+   "url": "https://www.o-a-q.org/",
+   "role": "管理魁北克省針灸師的註冊",
+   "src": [
+    "s9"
+   ]
+  }
+ ],
+ "sections": {
+  "legal": [
+   {
+    "text": "安大略省的《2006年傳統中醫法》規定，只有管理局會員可以使用「中醫師」或「針灸師」職稱，改用縮寫或其他語言的同義詞也不行。初犯最高罰2萬5千加元，再犯最高5萬加元。",
+    "as_of": "2021-06-03",
+    "src": [
+     "s4"
+    ]
+   },
+   {
+    "text": "安大略省會員可以在執照條件內施行針灸，並依中醫理論告知身體系統失調的診斷。",
+    "as_of": "2021-06-03",
+    "src": [
+     "s4"
+    ]
+   },
+   {
+    "text": "亞伯達省依《醫療專業法》和針灸師專業規章管理針灸。要在該省執業，必須先向針灸師管理局註冊。",
+    "as_of": "",
+    "src": [
+     "s5"
+    ]
+   },
+   {
+    "text": "卑詩省的新法《醫療專業與職業法》在2026年4月1日生效，中醫師是同時調整業務範圍的專業之一。",
+    "as_of": "2026-04-01",
+    "src": [
+     "s8"
+    ]
+   },
+   {
+    "text": "魁北克省有專門的《針灸法》。法律把針灸定義為用針等方式刺激身體特定部位，以改善健康或減輕疼痛；名列針灸師公會名冊的人才是法律上的針灸師。",
+    "as_of": "2026-10-15",
+    "src": [
+     "s9"
+    ]
+   }
+  ],
+  "qualification": [
+   {
+    "text": "亞伯達省要求申請人持有認可課程的文憑或同等資格，並通過該省的針灸師註冊考試。",
+    "as_of": "",
+    "src": [
+     "s5"
+    ]
+   },
+   {
+    "text": "亞伯達省的考試包含泛加拿大考試。管理局在2025/26年度另外核准美國全國認證和加州執照考試作為註冊考試。",
+    "as_of": "2026-03-31",
+    "src": [
+     "s6"
+    ]
+   },
+   {
+    "text": "安大略省採用泛加拿大考試，針灸師和中醫師分開考。2026年春季有198人應考，其中143人考針灸師、55人考中醫師。",
+    "as_of": "2026",
+    "src": [
+     "s3"
+    ]
+   },
+   {
+    "text": "安大略省另設法規課程測驗和安全課程測驗。執照每年更新一次。",
+    "as_of": "2026-05-21",
+    "src": [
+     "s3"
+    ]
+   },
+   {
+    "text": "已在加拿大其他省註冊且狀況良好的針灸師，若業務範圍和能力相近，可以申請亞伯達省註冊。",
+    "as_of": "",
+    "src": [
+     "s5"
+    ]
+   }
+  ],
+  "insurance": [
+   {
+    "text": "卑詩省的醫療服務計畫（MSP）對低收入等符合資格的人，每次補助23加元。針灸和整脊、按摩、物理治療等項目合計，每年最多10次。",
+    "as_of": "2026-06-15",
+    "src": [
+     "s11"
+    ]
+   },
+   {
+    "text": "許多這類從業者沒有加入省的計畫，病人可能要在補助之外另付費用。治療前，從業者必須先說明補助多少、病人還要付多少。",
+    "as_of": "2026-06-15",
+    "src": [
+     "s11"
+    ]
+   },
+   {
+    "text": "魁北克針灸師協會在2026年的意見書中說，當地民眾使用針灸主要靠私人部門。",
+    "as_of": "2026",
+    "src": [
+     "s10"
+    ]
+   }
+  ],
+  "history": [
+   {
+    "year": "1994",
+    "text": "魁北克省通過《針灸法》，成立針灸師公會。",
+    "src": [
+     "s9"
+    ]
+   },
+   {
+    "year": "2006",
+    "text": "安大略省通過《傳統中醫法》。",
+    "src": [
+     "s4"
+    ]
+   },
+   {
+    "year": "2024",
+    "text": "亞伯達省3月底有972名註冊針灸師。",
+    "src": [
+     "s6"
+    ]
+   },
+   {
+    "year": "2026",
+    "text": "4月1日卑詩省新的醫療專業法生效，中醫師的業務範圍一併調整。",
+    "src": [
+     "s8"
+    ]
+   },
+   {
+    "year": "2026",
+    "text": "6月安大略省管理局預定向衛生廳送出「醫師（Doctor）」職稱的規章提案。",
+    "src": [
+     "s3"
+    ]
+   }
+  ],
+  "clinics": []
+ },
+ "numbers": [
+  {
+   "key": "practitioners",
+   "label_zh": "安大略省註冊中醫師與針灸師",
+   "value": 3241,
+   "unit": "人",
+   "as_of": "2026-05-21",
+   "src": [
+    "s3"
+   ],
+   "note": "一般執業2,993人、停業235人、學生13人"
+  },
+  {
+   "key": "practitioners",
+   "label_zh": "安大略省一般執業中醫師",
+   "value": 1447,
+   "unit": "人",
+   "as_of": "2026-05-21",
+   "src": [
+    "s3"
+   ],
+   "note": "R.TCMP 一般類別"
+  },
+  {
+   "key": "acupuncturists",
+   "label_zh": "安大略省一般執業針灸師",
+   "value": 1546,
+   "unit": "人",
+   "as_of": "2026-05-21",
+   "src": [
+    "s3"
+   ],
+   "note": "R.Ac 一般類別"
+  },
+  {
+   "key": "practitioners",
+   "label_zh": "卑詩省中醫與針灸持照者",
+   "value": 2978,
+   "unit": "人",
+   "as_of": "2025/26年度",
+   "src": [
+    "s1"
+   ],
+   "note": "年報沒有寫明確的基準日，也沒有寫出各類別人數"
+  },
+  {
+   "key": "practitioners",
+   "label_zh": "卑詩省執業中的中醫與針灸註冊者（前一年）",
+   "value": 2484,
+   "unit": "人",
+   "as_of": "2025-03-31",
+   "src": [
+    "s2"
+   ],
+   "note": "同表另有非執業101人、學生587人、停權1人，合計3,173人"
+  },
+  {
+   "key": "acupuncturists",
+   "label_zh": "亞伯達省註冊針灸師",
+   "value": 1148,
+   "unit": "人",
+   "as_of": "2026-03-31",
+   "src": [
+    "s6"
+   ],
+   "note": "一般1,108人、非執業40人；同一份年報的財務段落寫1,146人"
+  },
+  {
+   "key": "acupuncturists",
+   "label_zh": "紐芬蘭與拉布拉多省註冊針灸師",
+   "value": 36,
+   "unit": "人",
+   "as_of": "2021",
+   "src": [
+    "s7"
+   ],
+   "note": "資料較舊，年報沒有寫確切日期"
+  },
+  {
+   "key": "acupuncturists",
+   "label_zh": "魁北克省註冊針灸師",
+   "value": 1032,
+   "unit": "人",
+   "as_of": "2025-03-31",
+   "src": [
+    "s10"
+   ],
+   "note": "公會名冊人數，由針灸師協會引用省職業管理局的資料"
+  }
+ ],
+ "check_licence": {
+  "name_zh": "各省主管機構名冊（以安大略省為例）",
+  "url": "https://www.ctcmpao.on.ca/publicregistersrc/",
+  "how": "加拿大沒有全國名冊，要到執業所在省的主管機構查。安大略、卑詩、魁北克三省的官網都有公開查詢頁，連結列在下方各省表。",
+  "src": [
+   "s12",
+   "s13",
+   "s14"
+  ]
+ },
+ "clinic_data": {
+  "availability": "lookup_only",
+  "text": "沒有找到官方的中醫診所名單。各省管理的是個人執照，可以查人，不能查診所總數。",
+  "url": "https://www.ctcmpao.on.ca/publicregistersrc/",
+  "src": [
+   "s12"
+  ]
+ },
+ "jurisdictions": [
+  {
+   "name_zh": "卑詩省",
+   "name_en": "British Columbia",
+   "regulated": true,
+   "regulator": "College of Complementary Health Professionals of British Columbia",
+   "lookup_url": "https://cchpbc.ca/public/practitioner-search/",
+   "practitioners": 2978,
+   "as_of": "2025/26年度",
+   "src": [
+    "s1"
+   ]
+  },
+  {
+   "name_zh": "安大略省",
+   "name_en": "Ontario",
+   "regulated": true,
+   "regulator": "College of Traditional Chinese Medicine Practitioners and Acupuncturists of Ontario",
+   "lookup_url": "https://www.ctcmpao.on.ca/publicregistersrc/",
+   "practitioners": 3241,
+   "as_of": "2026-05-21",
+   "src": [
+    "s3",
+    "s4"
+   ]
+  },
+  {
+   "name_zh": "亞伯達省",
+   "name_en": "Alberta",
+   "regulated": true,
+   "regulator": "College of Acupuncturists of Alberta",
+   "lookup_url": "",
+   "practitioners": 1148,
+   "as_of": "2026-03-31",
+   "src": [
+    "s5",
+    "s6"
+   ]
+  },
+  {
+   "name_zh": "魁北克省",
+   "name_en": "Québec",
+   "regulated": true,
+   "regulator": "Ordre des acupuncteurs du Québec",
+   "lookup_url": "https://www.o-a-q.org/",
+   "practitioners": 1032,
+   "as_of": "2025-03-31",
+   "src": [
+    "s9",
+    "s10"
+   ]
+  },
+  {
+   "name_zh": "紐芬蘭與拉布拉多省",
+   "name_en": "Newfoundland and Labrador",
+   "regulated": true,
+   "regulator": "College of Traditional Chinese Medicine Practitioners and Acupuncturists of Newfoundland and Labrador",
+   "lookup_url": "",
+   "practitioners": 36,
+   "as_of": "2021",
+   "src": [
+    "s7"
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "id": "s1",
+   "title": "2025-2026 CCHPBC Annual Report",
+   "publisher": "College of Complementary Health Professionals of British Columbia",
+   "url": "https://cchpbc.ca/wp-content/uploads/2026/07/2025_2026_CCHPBC_Annual_Report.pdf",
+   "type": "official",
+   "data_date": "2025/26"
+  },
+  {
+   "id": "s2",
+   "title": "2024-2025 CCHPBC Annual Report",
+   "publisher": "College of Complementary Health Professionals of British Columbia",
+   "url": "https://cchpbc.ca/wp-content/uploads/2025/08/2024-2025-CCHPBC-Annual-Report.pdf",
+   "type": "official",
+   "data_date": "2025-03-31"
+  },
+  {
+   "id": "s3",
+   "title": "Council Meeting Agenda, June 10, 2026",
+   "publisher": "College of Traditional Chinese Medicine Practitioners and Acupuncturists of Ontario",
+   "url": "https://www.ctcmpao.on.ca/about-us/committees/Council_Meeting_Agenda_June10_2026.pdf",
+   "type": "official",
+   "data_date": "2026-05-21"
+  },
+  {
+   "id": "s4",
+   "title": "Traditional Chinese Medicine Act, 2006, S.O. 2006, c. 27",
+   "publisher": "Government of Ontario, e-Laws",
+   "url": "https://www.ontario.ca/laws/statute/06t27",
+   "type": "law",
+   "data_date": "2021-06-03"
+  },
+  {
+   "id": "s5",
+   "title": "Acupuncturist: certifications in Alberta",
+   "publisher": "alis, Government of Alberta",
+   "url": "https://alis.alberta.ca/occinfo/certifications-in-alberta/acupuncturist",
+   "type": "official",
+   "data_date": ""
+  },
+  {
+   "id": "s6",
+   "title": "Annual Report, April 1, 2025 to March 31, 2026",
+   "publisher": "College of Acupuncturists of Alberta",
+   "url": "https://www.acupuncturealberta.ca/wp-content/uploads/2026/10/AnnualReport25-26WEB.pdf",
+   "type": "official",
+   "data_date": "2026-03-31"
+  },
+  {
+   "id": "s7",
+   "title": "Newfoundland and Labrador Council of Health Professionals Annual Report 2021-2022",
+   "publisher": "Government of Newfoundland and Labrador",
+   "url": "https://www.gov.nl.ca/hcs/files/Newfoundland-and-Labrador-Council-of-Health-Professionals-Annual-Report-2021-2022.pdf",
+   "type": "official",
+   "data_date": "2021"
+  },
+  {
+   "id": "s8",
+   "title": "News release 2026HLTH0033-000347",
+   "publisher": "Government of British Columbia",
+   "url": "https://news.gov.bc.ca/releases/2026HLTH0033-000347",
+   "type": "official",
+   "data_date": "2026"
+  },
+  {
+   "id": "s9",
+   "title": "Loi sur l'acupuncture (RLRQ, c. A-5.1)",
+   "publisher": "魁北克省法規庫 LégisQuébec",
+   "url": "https://legisquebec.gouv.qc.ca/fr/pdf/lc/A-5.1.pdf",
+   "type": "law",
+   "data_date": "2026-10-15"
+  },
+  {
+   "id": "s10",
+   "title": "Consultation SMID 2026 意見書",
+   "publisher": "魁北克針灸師協會（省政府網站刊載）",
+   "url": "https://cdn-contenu.quebec.ca/cdn-contenu/sante/documents/consultation-quebec/sante-mentale-itinerance-dependance/association-acupuncteurs-quebec.pdf",
+   "type": "other",
+   "data_date": "2026"
+  },
+  {
+   "id": "s11",
+   "title": "Supplementary Benefits",
+   "publisher": "卑詩省政府",
+   "url": "https://www2.gov.bc.ca/gov/content/health/health-drug-coverage/msp/bc-residents/benefits/services-covered-by-msp/supplementary-benefits",
+   "type": "official",
+   "data_date": "2026-06-15"
+  },
+  {
+   "id": "s12",
+   "title": "首頁（Find a Practitioner）",
+   "publisher": "CTCMPAO",
+   "url": "https://www.ctcmpao.on.ca/",
+   "type": "official",
+   "data_date": ""
+  },
+  {
+   "id": "s13",
+   "title": "首頁（Registry）",
+   "publisher": "CCHPBC",
+   "url": "https://cchpbc.ca/",
+   "type": "official",
+   "data_date": ""
+  },
+  {
+   "id": "s14",
+   "title": "首頁（Trouver un acupuncteur）",
+   "publisher": "魁北克針灸師公會 OAQ",
+   "url": "https://www.o-a-q.org/",
+   "type": "official",
+   "data_date": ""
+  }
+ ],
+ "primary": [
+  "安大略省註冊中醫師與針灸師",
+  "卑詩省中醫與針灸持照者"
+ ],
+ "cover": {
+  "level": "narrow",
+  "text": "沒有找到全國性的給付；卑詩省對低收入等符合資格者每次補助23加元"
+ },
+ "missing": [
+  "全國總人數：各省定義不同，不能直接相加。",
+  "紐芬蘭與拉布拉多省只有2021年的數字。",
+  "其他省和地區的規定還沒有查證。",
+  "診所設立規定和診所數。"
+ ]
+}

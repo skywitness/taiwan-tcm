@@ -1,0 +1,393 @@
+{
+ "id": "za",
+ "name_zh": "南非",
+ "name_en": "South Africa",
+ "local_term": "Chinese Medicine and Acupuncture Practitioner（中醫與針灸從業者）、Acupuncturist（針灸師）",
+ "status": "statutory",
+ "status_note": "依1982年輔助醫療專業法，中醫與針灸從業者必須向輔助醫療專業委員會註冊才能執業。",
+ "summary": "南非把中醫與針灸列為法定醫療專業，由輔助醫療專業委員會管理，沒有註冊就收費執業是違法的。註冊人數不多，國內的中醫學位教育集中在西開普大學。",
+ "regulator": [
+  {
+   "name_zh": "南非輔助醫療專業委員會",
+   "name_local": "Allied Health Professions Council of South Africa (AHPCSA)",
+   "url": "https://ahpcsa.co.za/",
+   "role": "法定機構，負責註冊、考試、繼續教育與懲戒",
+   "src": [
+    "s1",
+    "s2"
+   ]
+  },
+  {
+   "name_zh": "南非衛生部",
+   "name_local": "National Department of Health",
+   "url": "https://www.gov.za/documents/notices/allied-health-professions-act-regulations-profession-traditional-chinese",
+   "role": "發布中醫與針灸的執業規定",
+   "src": [
+    "s3",
+    "s4"
+   ]
+  },
+  {
+   "name_zh": "南非健康產品管理局",
+   "name_local": "South African Health Products Regulatory Authority (SAHPRA)",
+   "url": "https://sahpra.org.za/wp-content/uploads/2021/08/7.01_CMs_SE_DS_Jun20_v3_1.pdf",
+   "role": "管理輔助醫學藥品，中醫藥是六個主要類別之一",
+   "src": [
+    "s5"
+   ]
+  }
+ ],
+ "sections": {
+  "legal": [
+   {
+    "text": "委員會說明，從事所管專業的人都必須註冊，並提醒民眾只找已註冊的從業者。",
+    "as_of": "",
+    "src": [
+     "s1"
+    ]
+   },
+   {
+    "text": "2000年的修法規定，未註冊而以受規範的專業收費執業屬於犯罪，可處罰金或六個月以下徒刑，或兩者併罰。",
+    "as_of": "2000-12-01",
+    "src": [
+     "s6"
+    ]
+   },
+   {
+    "text": "2025年8月22日公布的中醫與針灸專業規定，列出從業者可做的事，包括依中醫理論診察、安排檢查，以及針灸、拔罐、艾灸、推拿和使用中藥。",
+    "as_of": "2025-08-22",
+    "src": [
+     "s4",
+     "s3"
+    ]
+   },
+   {
+    "text": "2026年5月8日，政府公報又登出針灸執業範圍的規定；沒有讀到公報內文，不確定是草案還是定案。",
+    "as_of": "2026-05-08",
+    "src": [
+     "s7"
+    ]
+   },
+   {
+    "text": "中醫藥屬於D類輔助藥品，由健康產品管理局訂定安全與品質資料的要求。",
+    "as_of": "2020-06",
+    "src": [
+     "s5"
+    ]
+   }
+  ],
+  "qualification": [
+   {
+    "text": "註冊為中醫與針灸從業者，需要中醫與針灸的輔助醫學學士學位（南非資歷架構第8級），並通過委員會考試。委員會說明，訓練包含三年基礎醫學與兩年專業課程。",
+    "as_of": "2026-03-10",
+    "src": [
+     "s8",
+     "s2"
+    ]
+   },
+   {
+    "text": "只做針灸的人另有「針灸師」類別，需要針灸研究所文憑。約翰尼斯堡大學開設兩年在職課程，對象是已有醫療背景的人。",
+    "as_of": "2026",
+    "src": [
+     "s9",
+     "s10"
+    ]
+   },
+   {
+    "text": "從業者每兩年要累積40點繼續教育點數，其中一半須與本專業相關。",
+    "as_of": "2025",
+    "src": [
+     "s9"
+    ]
+   },
+   {
+    "text": "持外國學歷者要做學歷評估、提出原註冊國的良好執業證明與工作許可，並通過規定的評估。",
+    "as_of": "",
+    "src": [
+     "s2",
+     "s11"
+    ]
+   },
+   {
+    "text": "2026年11月，委員會廢止2018年起實施的畢業生考試辦法；先前沒考或沒通過的人，改依新的能力評估程序申請。",
+    "as_of": "2026-11-20",
+    "src": [
+     "s12"
+    ]
+   }
+  ],
+  "insurance": [
+   {
+    "text": "西開普大學的中醫與針灸教學門診只收現金，不接受醫療保險；諮詢免費，治療或配藥收固定費用。",
+    "as_of": "",
+    "src": [
+     "s13"
+    ]
+   },
+   {
+    "text": "較早的媒體說明指出，私人醫療保險計畫是否支付輔助療法，關鍵之一是從業者有沒有向醫療出資者協會（BHF）登記。該文沒有提到中醫，也沒有說明給付額度。",
+    "as_of": "2008-10",
+    "src": [
+     "s14"
+    ]
+   }
+  ],
+  "history": [
+   {
+    "year": "1982",
+    "text": "國會通過第63號法律，成為輔助醫療專業的管理依據。",
+    "src": [
+     "s9"
+    ]
+   },
+   {
+    "year": "2000",
+    "text": "修法把中醫與針灸納入受規範的專業。",
+    "src": [
+     "s6"
+    ]
+   },
+   {
+    "year": "2001",
+    "text": "中醫與針灸等專業的註冊名冊開放登記。",
+    "src": [
+     "s15"
+    ]
+   },
+   {
+    "year": "2002",
+    "text": "西開普的自然醫學院成立，開始提供中醫訓練。",
+    "src": [
+     "s15"
+    ]
+   },
+   {
+    "year": "2015",
+    "text": "委員會公布外國學歷者註冊中醫與針灸的標準。",
+    "src": [
+     "s11"
+    ]
+   },
+   {
+    "year": "2018",
+    "text": "公布中醫與針灸畢業生註冊前須通過的委員會考試。",
+    "src": [
+     "s16"
+    ]
+   },
+   {
+    "year": "2025",
+    "text": "公布中醫與針灸專業的新規定。",
+    "src": [
+     "s3",
+     "s4"
+    ]
+   },
+   {
+    "year": "2026",
+    "text": "廢止2018年的考試辦法，改採過渡期能力評估。",
+    "src": [
+     "s12"
+    ]
+   }
+  ],
+  "clinics": [
+   {
+    "text": "沒有找到中醫診所專屬的設立執照規定；目前能確認的是從業者本人必須註冊，並依法投保公共責任險。",
+    "as_of": "",
+    "src": [
+     "s1"
+    ]
+   },
+   {
+    "text": "西開普大學的中醫與針灸教學門診設在米切爾平原的倫特格醫院院區，採預約制，服務項目包括中藥、針灸、拔罐與推拿。",
+    "as_of": "",
+    "src": [
+     "s13"
+    ]
+   }
+  ]
+ },
+ "numbers": [
+  {
+   "key": "practitioners",
+   "label_zh": "註冊中醫與針灸從業者",
+   "value": 132,
+   "unit": "人",
+   "as_of": "2025",
+   "src": [
+    "s9"
+   ],
+   "note": "男84人、女48人；表格未標統計日，年份取自報告"
+  },
+  {
+   "key": "acupuncturists",
+   "label_zh": "註冊針灸師（只做針灸的類別）",
+   "value": 62,
+   "unit": "人",
+   "as_of": "2025",
+   "src": [
+    "s9"
+   ],
+   "note": "男27人、女35人；與中醫與針灸從業者分開登記。表格未標統計日，年份取自報告"
+  }
+ ],
+ "check_licence": {
+  "name_zh": "輔助醫療專業委員會（以聯絡方式查詢）",
+  "url": "https://ahpcsa.co.za/faqs/",
+  "how": "常見問題頁請民眾直接聯絡委員會，確認某位從業者是否註冊，也可索取所在地區的註冊者資料。沒有找到線上查詢頁。",
+  "src": [
+   "s1"
+  ]
+ },
+ "clinic_data": {
+  "availability": "none",
+  "text": "沒有找到官方的中醫診所清單、數量或可下載資料。要找從業者，委員會請民眾直接聯絡詢問。",
+  "url": "https://ahpcsa.co.za/faqs/",
+  "src": [
+   "s1"
+  ]
+ },
+ "sources": [
+  {
+   "id": "s1",
+   "title": "FAQs",
+   "publisher": "Allied Health Professions Council of South Africa",
+   "url": "https://ahpcsa.co.za/faqs/",
+   "type": "official",
+   "data_date": ""
+  },
+  {
+   "id": "s2",
+   "title": "Registration Requirements",
+   "publisher": "Allied Health Professions Council of South Africa",
+   "url": "https://ahpcsa.co.za/registration-requirements/",
+   "type": "official",
+   "data_date": ""
+  },
+  {
+   "id": "s3",
+   "title": "Allied Health Professions Act: Regulations: Profession of Traditional Chinese Medicines and Acupuncture",
+   "publisher": "South African Government",
+   "url": "https://www.gov.za/documents/notices/allied-health-professions-act-regulations-profession-traditional-chinese",
+   "type": "law",
+   "data_date": "2025-08-22"
+  },
+  {
+   "id": "s4",
+   "title": "Regulations Relating to the Profession of Traditional Chinese Medicine and Acupuncture, 2025: 2. Acts specifically pertaining to the profession",
+   "publisher": "Acts Online",
+   "url": "https://api.acts.co.za/allied-health-professions-act-1982/n6538_2__acts_specifically_per.php",
+   "type": "law",
+   "data_date": "2025-08-22"
+  },
+  {
+   "id": "s5",
+   "title": "7.01 Complementary Medicines: Discipline-Specific Safety and Efficacy, v3_1",
+   "publisher": "SAHPRA",
+   "url": "https://sahpra.org.za/wp-content/uploads/2021/08/7.01_CMs_SE_DS_Jun20_v3_1.pdf",
+   "type": "official",
+   "data_date": "2020-06"
+  },
+  {
+   "id": "s6",
+   "title": "Chiropractors, Homeopaths and Allied Health Service Professions Second Amendment Act, 2000 (Act 50 of 2000)",
+   "publisher": "South African Government",
+   "url": "https://www.gov.za/sites/default/files/gcis_document/201409/a50-000.pdf",
+   "type": "law",
+   "data_date": "2000-12-01"
+  },
+  {
+   "id": "s7",
+   "title": "Allied Health Professions Act: Regulations: Scope of Practice of Acupunture",
+   "publisher": "South African Government",
+   "url": "https://www.gov.za/documents/notices/allied-health-professions-act-regulations-scope-practice-acupunture-08-may-2026",
+   "type": "law",
+   "data_date": "2026-05-08"
+  },
+  {
+   "id": "s8",
+   "title": "Registered Chinese Medicine and Acupuncture Practitioner (Designation 463)",
+   "publisher": "South African Qualifications Authority",
+   "url": "https://pbdesig.saqa.org.za/viewProfessionalDesignation.php?id=463",
+   "type": "official",
+   "data_date": "2026-03-10"
+  },
+  {
+   "id": "s9",
+   "title": "AHPCSA recognition desktop report",
+   "publisher": "South African Qualifications Authority",
+   "url": "https://www.saqa.org.za/wp-content/uploads/2025/10/JN.AHPCSA-QAed-recognition-desktop-report-for-TM-14-05-2025.JN-Final-TM-28-08-2025-ZC-BG-Publishing-003-v1v2.pdf",
+   "type": "official",
+   "data_date": "2025"
+  },
+  {
+   "id": "s10",
+   "title": "Postgraduate Diploma in Acupuncture",
+   "publisher": "University of Johannesburg",
+   "url": "https://www.uj.ac.za/university-courses/postgraduate-diploma-in-acupuncture",
+   "type": "official",
+   "data_date": "2026"
+  },
+  {
+   "id": "s11",
+   "title": "Board Notice 147 of 2015",
+   "publisher": "AHPCSA / Government Gazette No. 39074",
+   "url": "https://www.gov.za/sites/default/files/gcis_document/201509/39074bn147.pdf",
+   "type": "law",
+   "data_date": "2015-08-07"
+  },
+  {
+   "id": "s12",
+   "title": "Board Notice 1014 of 2026: Revocation of Board Notice 10 of 2018",
+   "publisher": "AHPCSA / Government Gazette No. 55756",
+   "url": "https://www.gov.za/sites/default/files/gcis_document/202611/55756bn1014.pdf",
+   "type": "law",
+   "data_date": "2026-11-20"
+  },
+  {
+   "id": "s13",
+   "title": "School of Natural Medicine: Clinics",
+   "publisher": "University of the Western Cape",
+   "url": "https://www.uwc.ac.za/study/all-areas-of-study/schools/school-of-natural-medicine/clinics",
+   "type": "official",
+   "data_date": ""
+  },
+  {
+   "id": "s14",
+   "title": "Traditional healing and med schemes",
+   "publisher": "Health24 / News24",
+   "url": "https://www.news24.com/health24/Natural/Natural-living/Traditional-healing-and-med-schemes-20120721",
+   "type": "other",
+   "data_date": "2008-10"
+  },
+  {
+   "id": "s15",
+   "title": "An overview of the history and development of naturopathy in South Africa",
+   "publisher": "PubMed Central",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6917424",
+   "type": "academic",
+   "data_date": "2018-07-31"
+  },
+  {
+   "id": "s16",
+   "title": "Board Notice 10 of 2018",
+   "publisher": "AHPCSA / Government Gazette No. 41419",
+   "url": "https://www.gov.za/sites/default/files/gcis_document/201802/41419bn10.pdf",
+   "type": "law",
+   "data_date": "2018-02-02"
+  }
+ ],
+ "primary": [
+  "註冊中醫與針灸從業者"
+ ],
+ "cover": {
+  "level": "unknown",
+  "text": "沒有找到官方的給付資料"
+ },
+ "missing": [
+  "註冊人數的確切統計日。",
+  "公共體系與私人保險的給付現況。",
+  "中醫診所數，以及是否有線上名冊。"
+ ]
+}
