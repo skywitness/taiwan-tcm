@@ -1,2 +1,2 @@
 <!DOCTYPE html><meta charset="utf-8"><title>手機寬度檢查</title><style>body{margin:0;display:flex;gap:16px;background:#777}iframe{width:390px;height:960px;border:0;background:#fff;flex:none}</style>
-<script>const h=location.hash.slice(1).split(',');for(const x of h){const f=document.createElement('iframe');const [a,y]=x.split('@');f.src='../index.html#'+a;document.body.append(f);if(y)f.onload=()=>setTimeout(()=>f.contentWindow.scrollTo(0,+y),1200)}</script>
+<body><script>const h=location.hash.slice(1).split(',');for(const x of h){const f=document.createElement('iframe');const [a,y]=x.split('@');f.src='../index.html#'+a;document.body.append(f);if(y)f.onload=()=>setTimeout(()=>f.contentWindow.scrollTo(0,+y),1200)}</script>
