@@ -73,11 +73,11 @@ practitioners() {
 },
 clinics() {
   const tw = by('tw'), hk = by('hk'), B = [...tw.by_county].sort((a, b) => b.clinics - a.clinics), m = B[0].clinics;
-  return `<section class="band"><h1>中醫診所</h1><p>能下載的官方診所清單很少。這裡先列出每個地方查得到什麼，再放台灣各縣市家數和香港的公營診所。沒有收錄商業診所的推薦或評價。</p>
-<ul class="groups">${Object.keys(AVAIL).map(k => C.filter(c => c.clinic_data.availability === k).map((c, i) => `<li><div>${i ? '' : `<h3>${AVAIL[k]}</h3>`}</div><div><p><b>${link(c)}</b>　${esc(c.clinic_data.text)}<span class="meta">${cite(c.clinic_data.src, c.sources)}</span></p>${safe(c.clinic_data.url) ? `<p>${ext(c.clinic_data.url, '打開官方頁面')}</p>` : ''}</div></li>`).join('')).join('')}</ul></section>
+  return `<section class="band"><h1>中醫診所</h1><p>這裡有台灣各縣市的中醫診所數、各國查得到的官方名單，還有香港18區公營中醫診所的地址。沒有收錄商業診所的推薦或評價。</p></section>
 <section class="band cel"><h2>台灣4,270家中醫診所，三成多在臺中和臺北</h2><p>2025年底各縣市家數。連江縣是0家。<span class="meta">${cite(tw.by_county_src, tw.sources)}</span></p><ul class="bars">${B.map(x => `<li><span>${esc(x.county)}</span><div><i style="width:${x.clinics / m * 100}%"></i></div><b>${x.clinics}</b></li>`).join('')}</ul><p><small>數字來自衛生福利部《114年醫事機構服務量統計年報》，由老喬報〈台灣中醫診所數量〉整理；22縣市加總與全國數相符。</small></p></section>
-<section class="band"><h2>香港18區公營中醫診所</h2><p>名稱和地址取自醫院管理局開放資料。收費和預約方式請看${ext('https://cmk.ha.org.hk/zh-cht/services/GovtSubsidisedCMServices', '醫院管理局的說明')}。</p><table class="stack"><thead><tr><th>地區</th><th>地址</th></tr></thead><tbody>${hk.public_clinics.map(x => `<tr><th>${esc(x.district)}</th><td data-l="地址">${esc(x.address)}</td></tr>`).join('')}</tbody></table><p><small>資料來源：香港醫院管理局，經資料一線通（DATA.GOV.HK）提供。智慧財產權屬香港特別行政區政府及相關機構。<span class="meta">${cite(['s12'], hk.sources)}</span></small></p></section>
-<section class="band cel"><h2>開診所的規定</h2><ul class="groups">${C.filter(c => c.sections.clinics.length).map(c => `<li><div><h3>${link(c)}</h3></div><div>${items(c.sections.clinics.slice(0, 1), c.sources)}</div></li>`).join('')}</ul></section>`;
+<section class="band"><h2>各國有沒有官方診所名單</h2><p>能整份下載的很少，多數地方只能逐筆查。</p><ul class="groups">${Object.keys(AVAIL).map(k => C.filter(c => c.clinic_data.availability === k).map((c, i) => `<li><div>${i ? '' : `<h3>${AVAIL[k]}</h3>`}</div><div><p><b>${link(c)}</b>　${esc(c.clinic_data.text)}<span class="meta">${cite(c.clinic_data.src, c.sources)}</span></p>${safe(c.clinic_data.url) ? `<p>${ext(c.clinic_data.url, '打開官方頁面')}</p>` : ''}</div></li>`).join('')).join('')}</ul></section>
+<section class="band cel"><h2>香港18區公營中醫診所</h2><p>名稱和地址取自醫院管理局開放資料。收費和預約方式請看${ext('https://cmk.ha.org.hk/zh-cht/services/GovtSubsidisedCMServices', '醫院管理局的說明')}。</p><table class="stack"><thead><tr><th>地區</th><th>地址</th></tr></thead><tbody>${hk.public_clinics.map(x => `<tr><th>${esc(x.district)}</th><td data-l="地址">${esc(x.address)}</td></tr>`).join('')}</tbody></table><p><small>資料來源：香港醫院管理局，經資料一線通（DATA.GOV.HK）提供。智慧財產權屬香港特別行政區政府及相關機構。<span class="meta">${cite(['s12'], hk.sources)}</span></small></p></section>
+<section class="band"><h2>開診所的規定</h2><ul class="groups">${C.filter(c => c.sections.clinics.length).map(c => `<li><div><h3>${link(c)}</h3></div><div>${items(c.sections.clinics.slice(0, 1), c.sources)}</div></li>`).join('')}</ul></section>`;
 },
 evidence() {
   const S = D.sources;
@@ -108,7 +108,7 @@ ${sources(S)}<div class="band pn"><a href="#c-${p.id}">上一個：${esc(p.name_
 }};
 
 const people = c => primary(c).map(n => `${esc(n.label_zh)} ${fmt(n.value)}${esc(n.unit)}<small>（${date(n.as_of)}）</small>`).join('<br>');
-const rows = [['管理方式', c => STATUS[c.status][0] + '。' + esc(c.status_note)], ['主要數字', people], ['公共保險', c => `${COVER[c.cover.level]}。${esc(c.cover.text)}`], ['查執照', c => c.check_licence ? ext(c.check_licence.url, c.check_licence.name_zh) : '沒有找到公開查詢頁'], ['診所名單', c => AVAIL[c.clinic_data.availability]], ['完整介紹', c => `<a href="#c-${c.id}">看${esc(c.name_zh)}</a>`]];
+const rows = [['管理方式', c => STATUS[c.status][0] + '。' + esc(c.status_note)], ['主要數字', people], ['公共保險', c => (c.cover.level === 'unknown' ? '' : COVER[c.cover.level] + '。') + esc(c.cover.text)], ['查執照', c => c.check_licence ? ext(c.check_licence.url, c.check_licence.name_zh) : '沒有找到公開查詢頁'], ['診所名單', c => AVAIL[c.clinic_data.availability]], ['完整介紹', c => `<a href="#c-${c.id}">看${esc(c.name_zh)}</a>`]];
 const pair = () => { const a = by($('#cmp-a').value), b = by($('#cmp-b').value); $('#pair').innerHTML = `<table class="pair"><thead><tr><th></th><th>${link(a)}</th><th>${link(b)}</th></tr></thead><tbody>${rows.map(([t, f]) => `<tr><th>${t}</th><td>${f(a)}</td><td>${f(b)}</td></tr>`).join('')}</tbody></table>`; };
 const list = () => {
   const q = $('#q').value.trim().toLowerCase(), f = $('[data-f][aria-pressed=true]').dataset.f;
